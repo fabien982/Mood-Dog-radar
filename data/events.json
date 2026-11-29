@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-28T22:07:19+00:00",
- "count": 89,
- "new_count": 0,
+ "updated": "2026-11-29T14:12:50+00:00",
+ "count": 81,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 19,
+   "found": 17,
    "errors": []
   }
  },
@@ -39,15 +39,15 @@
   {
    "id": "b8f359b9a89e",
    "title": "La Grave (05) : Appel à candidatures food truck hiver 2026-2027",
-   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 28 novembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-6 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à midi",
+   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 29 novembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-5 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à midi",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-grave-appel-a-candidatures-food-truck-hiver-2026-2027",
    "organizer": "Wikifoodtruck – appels à candidatures des mairies",
-   "city": "Marseille",
+   "city": "Aubagne",
    "dept": "13",
-   "lat": 43.282,
-   "lon": 5.405,
+   "lat": 43.30189,
+   "lon": 5.56389,
    "approx": false,
    "deadline": "2026-12-04",
    "event_date": null,
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-11-24T15:51:06+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-28"
+   "lien_ok": "2026-11-29"
   },
   {
    "id": "8c46bbc574b8",
@@ -109,6 +109,49 @@
    "hors_zone": null,
    "score": 100,
    "found_at": "2026-11-10T13:26:53+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "73f1185ecefc",
+   "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 29 novembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-22 La ville d'Aubagne lance un appel à manifestation d'intérêt pour six emplacements de food trucks. Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir l'appel officiel → Règlement (PDF) Pas de mail ? Rejoign",
+   "type": "Appel à candidatures",
+   "source": "Page surveillée",
+   "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
+   "organizer": "Wikifoodtruck – appels à candidatures des mairies",
+   "city": "Aubagne",
+   "dept": "13",
+   "lat": 43.30189,
+   "lon": 5.56389,
+   "approx": false,
+   "deadline": "2026-12-21",
+   "event_date": null,
+   "published": null,
+   "contact": {
+    "emails": [
+     "service.emplacements@aubagne.fr"
+    ],
+    "phones": [],
+    "forms": [
+     "https://wikifoodtruck.fr/appels-food-truck/la-grave-appel-a-candidatures-food-truck-hiver-2026-2027",
+     "https://wikifoodtruck.fr/appels-food-truck/nice-food-truck-sur-campus-trotabas-2026",
+     "https://wikifoodtruck.fr/appels-food-truck/marseille-food-truck-solidaire-noel-au-palais-2026"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à manifestation d'intérêt",
+    "emplacement",
+    "food truck",
+    "food trucks",
+    "foodtruck"
+   ],
+   "fiable": true,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-11-29T14:12:50+00:00",
+   "lien_ok": "2026-11-29",
    "contact_checked": true
   },
   {
@@ -148,7 +191,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-28"
+   "lien_ok": "2026-11-29"
   },
   {
    "id": "4e4177315de4",
@@ -644,42 +687,6 @@
    "contact_checked": true
   },
   {
-   "id": "d13d392f318f",
-   "title": "Soirée cabaret",
-   "summary": "28 Nov 2026 Soirée cabaret Soirée organisée par le Comité d'Animation d'Agay. Agay",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-cabaret-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "06 61 82 06 25",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "animation",
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-11-21T13:26:44+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "43741c8aa2f0",
    "title": "Fréjus Urban Trail",
    "summary": "06 Dec 2026 Fréjus Urban Trail Le Fréjus Urban trail est une expérience sportive unique qui allie course à pied et découverte du patrimoine historique de la ville. Fréjus",
@@ -862,82 +869,6 @@
    "found_at": "2026-10-31T10:54:29+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-31"
-  },
-  {
-   "id": "856742fa8f75",
-   "title": "Fête de Saint André Aix-en-Provence 2026 : date, horaires, programme, tarifs",
-   "summary": "Manifestations, événements et animations, le 28 novembre 2026, à Aix-en-Provence (Bouches du Rhône) - horaires, tarifs, renseignements. Fête patronale de Saint-André sur la place du Val Saint-André. Venez préparer l’Avent et découvrir Marseille Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gastron",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAEShgEBxCJF15p0nOoHgAcARryZAnnnCihPXQ5qAGZxI79s9aRatcQ41dCU9kmicbiC9AggFUIlciPm0MEkGeQynOfG-5QFmuxYA8dkRE64IS5inJhu9LdyFUs6hqcJBnkrQpqSkaD9TQeomBghAGR5Nc9bBf6rGLOKeFCv5vYJJ7mTdynwgYmqTQ&gsessionid=nZ7u4PDUlHIovikDT1x7NVyfljOhcisZ3TPz21cmouMxYhFq2_DMnQ",
-   "organizer": null,
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "nda.paroisse@gmail.com"
-    ],
-    "phones": [],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=13&list=1"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "fête",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 80,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "1e3f7a88488f",
-   "title": "Agenda 2026 Brocantes et vide-greniers dans le Var (83) ce week-end",
-   "summary": "Consultez l'agenda 2026 des brocantes et vide-greniers dans le Var (83) : toutes les dates, villes et événements pour chiner aujourd’hui, ce week-end et tout au long du mois. Ce week-end en PACA Var (83) Agenda 2026 des brocantes Samedi 28 novembre 2026 Hyères 83400 Puces Saint-Nicolas Marché aux puces Hebdomadaire Dimanche 29 novembre 2026 Hyères 83400 Puces Saint-Nicolas Marché aux puces Hebdomadaire Samedi 5 décembre 2026 Hyères 83400 Puces Saint-Nicolas Marché aux puces Hebdomadaire Toulon 83000 Brocante vide-greniers du Mourillon Vide-grenier Mensuel Dimanche 6 décembre 2026 Hyères 83400",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.francebrocante.fr/brocante-83-var",
-   "organizer": null,
-   "city": "Hyères",
-   "dept": "83",
-   "lat": 43.11673,
-   "lon": 6.20255,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "agendafrancebrocante@gmail.com"
-    ],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "brocante",
-    "vide-grenier",
-    "vide-greniers"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 80,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
   },
   {
    "id": "7381e1ff81d7",
@@ -1246,43 +1177,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "9b57dd3fdf9b",
-   "title": "FESTIVAL DU MAS D'HIVER",
-   "summary": "06 Nov 2026 au 28 Nov 2026 FESTIVAL DU MAS D'HIVER Recurring festival every year at the same time with different artists! Puget-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/festival-du-mas-dhiver/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Puget-sur-Argens",
-   "dept": "83",
-   "lat": 43.47045,
-   "lon": 6.68553,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "info@lemas-concert.com"
-    ],
-    "phones": [
-     "04 94 55 51 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "festival"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-11T05:27:20+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "d9f1846347c9",
    "title": "Chœur de l'Opéra de Toulon X Sacrée Musique",
    "summary": "04 Dec 2026 Chœur de l'Opéra de Toulon X Sacrée Musique Concert de Noël Fréjus",
@@ -1427,40 +1321,6 @@
    "contact_checked": true
   },
   {
-   "id": "58a387640868",
-   "title": "Sacrée musique : Chœur d’enfants – Grand concert de Noël",
-   "summary": "11 Dec 2026 Sacrée musique : Chœur d’enfants – Grand concert de Noël Soixante voix d’enfants angéliques entonneront les plus beaux chants de Noël à Fréjus… Une soirée qui promet de vous émerveiller ! Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/sacree-musique-choeur-denfants-grand-concert-de-noel/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "fa535172c79a",
    "title": "Chœur d'enfants X Sacrée Musique",
    "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
@@ -1494,6 +1354,40 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-10-26T05:42:56+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "58a387640868",
+   "title": "Sacrée musique : Chœur d’enfants – Grand concert de Noël",
+   "summary": "11 Dec 2026 Sacrée musique : Chœur d’enfants – Grand concert de Noël Soixante voix d’enfants angéliques entonneront les plus beaux chants de Noël à Fréjus… Une soirée qui promet de vous émerveiller ! Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/sacree-musique-choeur-denfants-grand-concert-de-noel/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-11",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-11-23T15:56:15+00:00",
    "contact_checked": true
   },
   {
@@ -2162,79 +2056,6 @@
    "contact_checked": true
   },
   {
-   "id": "31225759a500",
-   "title": "La journée des collectionneurs au Village Made in France",
-   "summary": "28 Nov 2026 La journée des collectionneurs au Village Made in France 5ème édition de la journée des collectionneurs au Musée du Jouet Puget-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/la-journee-des-collectionneurs-au-village-made-in-france-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Puget-sur-Argens",
-   "dept": "83",
-   "lat": 43.47045,
-   "lon": 6.68553,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "collectionbienjouet@gmail.com"
-    ],
-    "phones": [
-     "09 83 69 31 63",
-     "09 88 07 32 41",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "journée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-25T15:34:17+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "53e7959ec811",
-   "title": "Théâtre \"Veille de Noël à Coursegude\"",
-   "summary": "29 Nov 2026 Théâtre \"Veille de Noël à Coursegude\" Boulouris Animation a le plaisir d'accueillir l'association La Rafelenco le Dimanche 29 novembre à 17h salle Blondelet à Boulouris pour la présentation de leur pièce de théatre en provençal \" Veille de Noël à Coursegude \". Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/theatre-veille-de-noel-a-coursegude-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-29",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "06 78 65 48 70",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "animation"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-25T15:34:17+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "bc08bb6fb4d4",
    "title": "Inauguration foire aux santons",
    "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
@@ -2303,6 +2124,42 @@
    "contact_checked": true
   },
   {
+   "id": "ddd3bba2e6c3",
+   "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
+   "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/le-choeur-du-sud-au-forum-de-frejus-happyhandy-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [
+     "contact@happyhandy.fr"
+    ],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-11-27T15:01:50+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "ce203c348b37",
    "title": "Soirée années 80",
    "summary": "12 Dec 2026 Soirée années 80 Fréjus",
@@ -2337,42 +2194,6 @@
    "hors_zone": null,
    "score": 70,
    "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "ddd3bba2e6c3",
-   "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
-   "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/le-choeur-du-sud-au-forum-de-frejus-happyhandy-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "contact@happyhandy.fr"
-    ],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-27T15:01:50+00:00",
    "contact_checked": true
   },
   {
@@ -2510,44 +2331,6 @@
     "forms": [
      "https://www.correns.fr/fr/rb/1818559/formulaires-7"
     ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-10-07T05:29:12+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "9219cda357a3",
-   "title": "Marché de Noël",
-   "summary": "Animations pour les enfants, animations musicales, Crèche vivantes et visites du Père Noël vous attendent pour cette chaleureuse journée. Marché de Noël Fêtes et manifestations Place du Grand jardin 83670 Pontevès J’y vais en train Le 28 novembre 2026 Pontevès Accès libre. Retour | / Marché de Noël Marché de Noël Place du Grand jardin 83670 Pontevès J’y vais en train 06 78 50 05 96 Présentation Animations pour les enfants, animations musicales, Crèche vivantes et visites du Père Noël vous attendent pour cette chaleureuse journée. Langues parlées Horaires & tarifs Horaires Samedi 28 novembre 20",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.visitvar.fr/fiche/marche-de-noel-8018717",
-   "organizer": null,
-   "city": "Barjols",
-   "dept": "83",
-   "lat": 43.55271,
-   "lon": 5.99729,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "pro@provenceverte.fr"
-    ],
-    "phones": [
-     "06 78 50 05 96"
-    ],
-    "forms": []
    },
    "mode": "evenements",
    "via": null,
@@ -2745,43 +2528,6 @@
    "lien_ok": "2026-11-24"
   },
   {
-   "id": "611249ad962e",
-   "title": "Election de Miss Golfe de Saint -Tropez | Fête locale Ramatuelle | Golfe de Saint-Tropez Destination",
-   "summary": "ÉLECTION DE MISS GOLFE DE SAINT-TROPEZ Retour à la liste Ramatuelle Samedi 28 novembre 2026 à 12h Ajouter à mon agenda ÉLECTION DE MISS GOLFE DE SAINT-TROPEZ Avec le comité Miss France Mannequin et Féminin Pluriel Activités %% prestaItem.prestaVO.regiondo.duration_values_display %% %% prestaItem.prestaVO.regiondo.duration_type_display %% A part. de %% prestaItem.prestaVO.regiondo.base_price_display %% € %% prestaItem.prestaVO.regiondo.original_price_display %%€ A part. de %% formatRegiondoPrix(prestaItem.prestaVO.donneesPrivees.regiondo_prix) %% € %% prestaItem.prestaVO.tarifsMinMax.tarifMax %",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESywEBxCJF12bLJ-OBjdKSriSWJKkzsoauc0Lj37sxORgawsEXft8aaAk9Uvay3V3aM-NjvuFR5Ro68GTyvbHbm7BFcjeFvNfPIUzEFM7vbXCX6JFj-JjFREP6sAaoio47JeghUxDXSFb0mHy2ZEh5mLP8zUZv4pkFUEU-nQ7cs5tZJ9cFh4sDTh4q6Dy1JkYAJhOIi0qFLqRNN9pmUuelAtLIXABiescbvqYoQo5OG4CSLHcB4hux1K5IGYbdFOIlP0vIyvBn05HFe96CeQ",
-   "organizer": null,
-   "city": "Saint-Tropez",
-   "dept": "83",
-   "lat": 43.26495,
-   "lon": 6.65812,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [
-     "info@visitgolfe.com"
-    ],
-    "phones": [
-     "04 98 12 64 00"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-11-07T11:42:37+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-07"
-  },
-  {
    "id": "71f31f5fb5a4",
    "title": "Babel Minots sur Instagram: \"Sortez vos agendas ! Babel Minots est de retour avec les beaux jours, rendez-vous du 17 au 26 mars 2027 à Marseille pour la 13e édition du festival ! ☀️ Côté pro, nous vous accueillerons du 1",
    "summary": "18 likes, 1 comments - babelminots le November 6, 2026: \"Sortez vos agendas ! Babel Minots est de retour avec les beaux jours, rendez-vous du 17 au 26 mars 2027 à Marseille pour la 13e édition du festival ! ☀️ Côté pro, nous vous accueillerons du 17 au 19 mars pour trois jours de rencontres et d’échanges autour du futur de nos minots ! 👀 Comme vous le savez, le festival vous donne également rendez-vous au-delà des frontières phocéennes avec : Babel Mômes du 22 au 29 mars 2027 en Seine-Saint-Denis et dans le Grand Paris Ty’ Babel du 24 au 28 mars 2027 à Saint-Nazaire Rendez-vous très bientôt po",
@@ -2846,40 +2592,6 @@
    "hors_zone": null,
    "score": 60,
    "found_at": "2026-10-21T05:39:46+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "b976b70c0ee1",
-   "title": "Marché de Noël de Valderoure - Valderoure (06)",
-   "summary": "10h-18h Retour | Provence-Alpes-Côte d'Azur > Alpes-Maritimes > Valderoure Nov. 28 Samedi 28 Novembre 2026 Valderoure (06) Marché de Noël de Valderoure Partager Infos Accès Exposants Contact Informations générales Événement annuel 10h-18h Entrée gratuite 45 exposants attendus En extérieur Restauration • Buvette • Parking • Toilettes Accès La ferrière, rue principale - Alpes-Maritimes , Valderoure Itinéraire Google Maps Apple maps Open Street map Bing maps Waze Informations exposants 45 exposants maximum Contact Marlène ORTAGGIO Contacter par téléphone Connectez-vous pour pouvoir envoyer un mes",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://noel.org/evenement/1025993",
-   "organizer": null,
-   "city": null,
-   "dept": "06",
-   "lat": 43.94,
-   "lon": 7.18,
-   "approx": true,
-   "deadline": null,
-   "event_date": "2026-11-28",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "exposants",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-10-14T05:39:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   },
