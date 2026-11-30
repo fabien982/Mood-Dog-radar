@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-29T22:08:12+00:00",
- "count": 81,
- "new_count": 0,
+ "updated": "2026-11-30T16:52:15+00:00",
+ "count": 80,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 17,
+   "found": 18,
    "errors": []
   }
  },
@@ -39,7 +39,7 @@
   {
    "id": "b8f359b9a89e",
    "title": "La Grave (05) : Appel à candidatures food truck hiver 2026-2027",
-   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 29 novembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-5 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à midi",
+   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 30 novembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-4 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à midi",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-grave-appel-a-candidatures-food-truck-hiver-2026-2027",
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-11-24T15:51:06+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-29"
+   "lien_ok": "2026-11-30"
   },
   {
    "id": "8c46bbc574b8",
@@ -114,7 +114,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 29 novembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-22 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 30 novembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-21 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -152,7 +152,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-29"
+   "lien_ok": "2026-11-30"
   },
   {
    "id": "c7913201862d",
@@ -191,7 +191,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-29"
+   "lien_ok": "2026-11-30"
   },
   {
    "id": "4e4177315de4",
@@ -518,6 +518,41 @@
    "found_at": "2026-10-28T13:18:09+00:00",
    "contact_checked": true,
    "lien_ok": "page source"
+  },
+  {
+   "id": "58a387640868",
+   "title": "Sacrée musique : Chœur d’enfants – Grand concert de Noël",
+   "summary": "11 Dec 2026 Sacrée musique : Chœur d’enfants – Grand concert de Noël Soixante voix d’enfants angéliques entonneront les plus beaux chants de Noël à Fréjus… Une soirée qui promet de vous émerveiller ! Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/sacree-musique-choeur-denfants-grand-concert-de-noel/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-11",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert",
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 90,
+   "found_at": "2026-11-23T15:56:15+00:00",
+   "contact_checked": true
   },
   {
    "id": "a2b93978dc18",
@@ -1357,40 +1392,6 @@
    "contact_checked": true
   },
   {
-   "id": "58a387640868",
-   "title": "Sacrée musique : Chœur d’enfants – Grand concert de Noël",
-   "summary": "11 Dec 2026 Sacrée musique : Chœur d’enfants – Grand concert de Noël Soixante voix d’enfants angéliques entonneront les plus beaux chants de Noël à Fréjus… Une soirée qui promet de vous émerveiller ! Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/sacree-musique-choeur-denfants-grand-concert-de-noel/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "244cfad5340a",
    "title": "Concert Concert de Noël: Vivaldi les 4 saisons à Fréjus 2026 - Basilique Notre Dame De La Victoire Saint-Raphaël : places, billetterie, dates, réservations...",
    "summary": "Concerts de Noël / du Nouvel An, le 30 décembre 2026, Basilique Notre Dame De La Victoire, eglise, à Saint-Raphaël (Var) - horaires, tarifs, renseignements. Programme : Antonio Vivaldi : Les Quatre Saisons Corelli : Concerto pour la Nuit de Fréjus Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gast",
@@ -2019,43 +2020,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "3da93ae43a24",
-   "title": "Palais Gourmand Fair",
-   "summary": "27 Nov 2026 au 29 Nov 2026 Palais Gourmand Fair From November 27 to November 29, 2026, the Salon Gastronomie in Saint-Raphaël will transform the Palais des Congrès into a true temple of taste. Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/palais-gourmand-fair/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-29",
-   "published": null,
-   "contact": {
-    "emails": [
-     "wareorganisation83@gmail.com"
-    ],
-    "phones": [
-     "04 94 52 80 80",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "salon"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-14T12:09:28+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "bc08bb6fb4d4",
    "title": "Inauguration foire aux santons",
    "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
@@ -2124,6 +2088,43 @@
    "contact_checked": true
   },
   {
+   "id": "ce203c348b37",
+   "title": "Soirée années 80",
+   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [
+     "tourisme@frejus.fr"
+    ],
+    "phones": [
+     "04 94 51 83 83",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-11-23T15:56:15+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "ddd3bba2e6c3",
    "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
    "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
@@ -2160,12 +2161,12 @@
    "contact_checked": true
   },
   {
-   "id": "ce203c348b37",
-   "title": "Soirée années 80",
-   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
+   "id": "ee4611fb47ce",
+   "title": "Spectacle Les Canailles",
+   "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles-4/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -2173,14 +2174,12 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-12",
+   "event_date": "2026-12-19",
    "published": null,
    "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
+    "emails": [],
     "phones": [
-     "04 94 51 83 83",
+     "06 14 43 37 41",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -2193,7 +2192,7 @@
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-11-23T15:56:15+00:00",
+   "found_at": "2026-11-30T16:52:15+00:00",
    "contact_checked": true
   },
   {
@@ -2630,46 +2629,6 @@
    "found_at": "2026-09-30T10:17:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "5e15154e0f1a",
-   "title": "Marché de Noël à la Bulle à rêves - GOLFE SAINT TROPEZ",
-   "summary": "Le marché de Noël se déroule à La Bulle à Rêves, située au 14 Rue Saint-Exupéry à Cogolin, le dimanche 29 novembre 2026. Des artisans... Marché de Noël à la Bulle à rêves Date et heure 29-11-26 @ 11:00 ⇒ 29-11-26 @ 18:00 Commune Cogolin 14 Rue Saint-Exupéry, 83310 Cogolin 📍 Voir sur la carte Catégorie d'événement Marchés & Brocantes Le marché de Noël se déroule à La Bulle à Rêves, située au 14 Rue Saint-Exupéry à Cogolin, le dimanche 29 novembre 2026 . Des artisans locaux présentent leurs créations et des activités pour les enfants sont organisées. L’événement est accessible de 11h à 18h . L’e",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESkAEBxCJF1-HnRJR5nco6GDIIY7ZyTrin_urQJg9f7lT6UyI-9QXcSBu2zuTvnFTl-9H_pNU3FTvSqVSmpAK9GXMDgo1pwXWioQDI8Z_Ube_gpSHBEhJVDy-65j5QceDK4YuRXC5b9GVA87Ewl_5RpTrDFMi6zAIGz5kyLMA4szsP6cxacUd1s4pdFouePlKWmXY&gsessionid=tsiEKpMjCAVQsLveXSUvKYrfME_DHgx2Tf91LnVh0OwK-oVZass-LQ",
-   "organizer": null,
-   "city": "Cogolin",
-   "dept": "83",
-   "lat": 43.25117,
-   "lon": 6.53876,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-11-29",
-   "published": null,
-   "contact": {
-    "emails": [
-     "contact@monmeilleuranniversaire.com"
-    ],
-    "phones": [
-     "07 66 50 97 44"
-    ],
-    "forms": [
-     "https://golfe-saint-tropez.com/formulaire-de-contact-golfe-saint-tropez-com/",
-     "https://golfe-saint-tropez.com/formulaire-de-proposition-dun-evenement-dans-le-golfe-de-saint-tropez/"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
   },
   {
    "id": "1aa1e3d64f98",
