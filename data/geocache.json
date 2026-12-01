@@ -1971,5 +1971,131 @@
   "lon": 6.28743,
   "city": "La Grave",
   "dept": "05"
- }
+ },
+ "zone:sete": null,
+ "zone:noel de saint-jeannet": null,
+ "zone:latour-de": null,
+ "zone:allauch": {
+  "lat": 43.34102,
+  "lon": 5.48538,
+  "city": "Allauch",
+  "dept": "13"
+ },
+ "zone:montolivet": null,
+ "zone:st aubin le cloud": null,
+ "zone:fumoir du cantal": null,
+ "zone:saint-saury": null,
+ "zone:vaulnaveys-le-bas officiel": null,
+ "zone:seine-port": null,
+ "zone:doudeville": null,
+ "zone:caux": null,
+ "zone:villars sur var": {
+  "lat": 43.93756,
+  "lon": 7.08443,
+  "city": "Villars-sur-Var",
+  "dept": "06"
+ },
+ "zone:biot": {
+  "lat": 43.62782,
+  "lon": 7.08162,
+  "city": "Biot",
+  "dept": "06"
+ },
+ "zone:londinieres": null,
+ "zone:t-shirt": null,
+ "zone:verdon": {
+  "lat": 43.72885,
+  "lon": 5.812,
+  "city": "Vinon-sur-Verdon",
+  "dept": "83"
+ },
+ "zone:rouainette": null,
+ "zone:touyet": null,
+ "zone:laval": null,
+ "zone:monde": null,
+ "zone:cruejouls": null,
+ "zone:sainte": {
+  "lat": 43.31927,
+  "lon": 6.63529,
+  "city": "Sainte-Maxime",
+  "dept": "83"
+ },
+ "trans-en-provence": {
+  "lat": 43.50379,
+  "lon": 6.48507,
+  "city": "Trans-en-Provence",
+  "dept": "83"
+ },
+ "zone:festival d'aix": null,
+ "zone:pierrevert": {
+  "lat": 43.81319,
+  "lon": 5.72694,
+  "city": "Pierrevert",
+  "dept": "04"
+ },
+ "zone:parc expo de saint-etienne": null,
+ "zone:noel du sud": null,
+ "zone:noel du barcares": null,
+ "zone:saint-martin-du-var": {
+  "lat": 43.81696,
+  "lon": 7.19849,
+  "city": "Saint-Martin-du-Var",
+  "dept": "06"
+ },
+ "zone:noe": null,
+ "zone:saint-remy-de-provence": {
+  "lat": 43.79626,
+  "lon": 4.8367,
+  "city": "Saint-Rémy-de-Provence",
+  "dept": "13"
+ },
+ "zone:noel de morges du": null,
+ "zone:noel des alpes": null,
+ "zone:noel de grenoble ouvert": null,
+ "zone:noel d'aix en provence": null,
+ "zone:nans": {
+  "lat": 43.37969,
+  "lon": 5.79418,
+  "city": "Nans-les-Pins",
+  "dept": "83"
+ },
+ "zone:vous": null,
+ "zone:noel des alpes de haute provence": null,
+ "zone:allos": {
+  "lat": 44.25719,
+  "lon": 6.6036,
+  "city": "Allos",
+  "dept": "04"
+ },
+ "zone:noel de grenoble": null,
+ "zone:lattre-de-tassigny": null,
+ "zone:jardin secret": null,
+ "zone:nyons": null,
+ "fayence": {
+  "lat": 43.61682,
+  "lon": 6.68562,
+  "city": "Fayence",
+  "dept": "83"
+ },
+ "zone:boulogne-sur-mer": null,
+ "zone:l'embarcadere": null,
+ "zone:beaulieu": null,
+ "zone:l'escarene": {
+  "lat": 43.83023,
+  "lon": 7.36531,
+  "city": "L'Escarène",
+  "dept": "06"
+ },
+ "zone:monde de gemenos": null,
+ "zone:briancon": {
+  "lat": 44.89619,
+  "lon": 6.63723,
+  "city": "Briançon",
+  "dept": "05"
+ },
+ "zone:la foux": null,
+ "zone:the big blues theory": null,
+ "zone:cours": null,
+ "zone:jenifer": null,
+ "zone:val": null
 }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T16:52:15+00:00",
- "count": 80,
- "new_count": 1,
+ "updated": "2026-12-01T05:44:31+00:00",
+ "count": 104,
+ "new_count": 29,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 14
+   "found": 10
   },
   "Alertes Google": {
    "ok": true,
@@ -13,8 +13,7 @@
   },
   "Recherche web": {
    "ok": true,
-   "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "found": 86
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,23 +22,23 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 18,
+   "found": 16,
    "errors": []
   }
  },
  "web_runs": {
-  "Candidatures": "2026-11-24",
-  "Instagram": "2026-11-24",
-  "Fêtes et festivals": "2026-11-24",
-  "Mairies de ma zone": "2026-11-24",
-  "Festivals, domaines et châteaux": "2026-11-24",
-  "Festivals suivis": "2026-11-24"
+  "Candidatures": "2026-12-01",
+  "Instagram": "2026-12-01",
+  "Fêtes et festivals": "2026-12-01",
+  "Mairies de ma zone": "2026-12-01",
+  "Festivals, domaines et châteaux": "2026-12-01",
+  "Festivals suivis": "2026-12-01"
  },
  "events": [
   {
    "id": "b8f359b9a89e",
    "title": "La Grave (05) : Appel à candidatures food truck hiver 2026-2027",
-   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 30 novembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-4 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à midi",
+   "summary": "La Grave : Appel à candidatures food truck hiver 2026-2027. Date limite : 4 décembre 2026 à 12h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Grave 📢 Appels à candidatures La Grave Appel à candidatures food truck hiver 2026-2027 Mis à jour le 1er décembre 2026 Date limite : 4 décembre 2026 à 12h00 Ouvert, J-3 La commune de La Grave propose un emplacement pour un food truck sur l'aire de pique-nique du Chazelet pour la saison d'hiver 2026-2027. Les candidatures doivent être envoyées par mail avant le 4 décembre 2026 à mid",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-grave-appel-a-candidatures-food-truck-hiver-2026-2027",
@@ -76,7 +75,7 @@
    "score": 100,
    "found_at": "2026-11-24T15:51:06+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-30"
+   "lien_ok": "2026-12-01"
   },
   {
    "id": "8c46bbc574b8",
@@ -114,7 +113,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 30 novembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-21 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 1er décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-20 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Vo",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -152,7 +151,173 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-30"
+   "lien_ok": "2026-12-01"
+  },
+  {
+   "id": "cfbe3520be67",
+   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
+   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXXTsmRKkqueEk1hj5HjfvyC6_uU2c6onR8QBN4crPL_REQ0qWAJ-u6IKaDcUC_fznpVGWSEA-PPlVfbDAxNSd2rV6Z6SPA3s_9cr9WdJYy85o4iLTN4clwznA3gFFWxMY&gsessionid=dqW8r-r7QzAJnY-qJm9zfQKSZ-Wh6uu6JHo1H-rP1b6JATlArIixUA",
+   "organizer": null,
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-09-26",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à candidatures",
+    "candidature",
+    "emplacement",
+    "exposants",
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherchons"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "ce92bc9b7734",
+   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
+   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.instagram.com/p/DfkXwhsM3hU/",
+   "organizer": null,
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-09-26",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "demandes",
+   "via": "Instagram",
+   "keywords": [
+    "appel à candidatures",
+    "candidature",
+    "emplacement",
+    "exposants",
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherchons"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "2a822549c76d",
+   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
+   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXXrEuQeT38XwkG2Scfwqzc5rbNxN2D43ZkkIFgvlS_tJbhs2hXZL62c5BUZQ0lUT1dTo64ZjbgYiY0rfiuAhvXHbusD0FCaIUhNPduE_bDlH0WU1qK_V6wHYkGIb2PmK8&gsessionid=nDGbCkcz28ULSqndloetWAhEKKHKdF0CUsdRAv-KfrheV5ELCb73og",
+   "organizer": null,
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-09-26",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à candidatures",
+    "candidature",
+    "emplacement",
+    "exposants",
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherchons"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "25a4e68cc56b",
+   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
+   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXX-zPUaqNnxHU7FWqZAtrdvl4tm6YcBfe7pCjFIf2YhheEQg_u1BiLPLVzmasb8ejtNJfDRbvOwkiX4J1eFztmt2-7QDhz67Sq2NtEYnGPUuChdhhbDa-a0fRsQTaQOFA&gsessionid=yfkNLpcY_gqn0MQIVo6bckBMZjXefYGOHvYjSXZXbUDY02JDXepHOw",
+   "organizer": null,
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-09-26",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à candidatures",
+    "candidature",
+    "emplacement",
+    "exposants",
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherchons"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
   },
   {
    "id": "c7913201862d",
@@ -191,45 +356,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-11-30"
-  },
-  {
-   "id": "4e4177315de4",
-   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
-   "summary": "40 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
-   "type": "Appel à candidatures",
-   "source": "Recherche web",
-   "url": "https://www.instagram.com/p/DfkXwhsM3hU/",
-   "organizer": null,
-   "city": null,
-   "dept": "83",
-   "lat": 43.46,
-   "lon": 6.22,
-   "approx": true,
-   "deadline": null,
-   "event_date": "2027-09-26",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": "Instagram",
-   "keywords": [
-    "appel à candidatures",
-    "emplacement",
-    "exposants",
-    "food truck",
-    "food trucks",
-    "recherchons"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 100,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
+   "lien_ok": "2026-12-01"
   },
   {
    "id": "e71b788ab233",
@@ -350,6 +477,86 @@
    "found_at": "2026-11-24T02:09:42+00:00",
    "contact_checked": true,
    "lien_ok": "2026-11-24"
+  },
+  {
+   "id": "62dd8de3e3fc",
+   "title": "Concert Sacrée Musique",
+   "summary": "05 Dec 2026 Concert Sacrée Musique À l’approche des fêtes de Noël, la Ville de Saint-Raphaël accueille le Festival Sacrée Musique pour un concert à la bougie à la basilique Notre-Dame de la Victoire. Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/concert-sacree-musique/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-05",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert",
+    "festival",
+    "fêtes"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 95,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "48f2a9fad6a1",
+   "title": "Appels à candidatures food truck : emplacements et AMI | WikiFoodtruck",
+   "summary": "10 appel(s) à candidatures ouvert(s) pour food trucks : emplacements, AOT, appels à manifestation d'intérêt des communes et collectivités, réunis en un seul endroit et mis à jour chaque jour. Accueil › Outils › Appels à candidatures food truck 📢 Appels à candidatures Appels à candidatures food truck Cette page réunit les appels à candidatures publiés par les communes, intercommunalités, départements, régions et établissements publics pour accueillir des food trucks : emplacements à l'année, saisons, événements. Une veille les repère chaque matin, chaque appel est relu avant publication, et cha",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://wikifoodtruck.fr/appels-food-truck",
+   "organizer": null,
+   "city": null,
+   "dept": "10",
+   "lat": null,
+   "lon": null,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-01",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://wikifoodtruck.fr/modele-appel-candidatures-food-truck",
+     "https://wikifoodtruck.fr/trouver-un-food-truck/inscription",
+     "https://wikifoodtruck.fr/appels-food-truck/lyon-appel-a-candidature-marche-de-noel-2026"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "AOT",
+    "appel à candidature",
+    "appel à candidatures",
+    "candidature",
+    "emplacement",
+    "food truck",
+    "food trucks",
+    "foodtruck"
+   ],
+   "fiable": false,
+   "hors_zone": true,
+   "score": 95,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
   },
   {
    "id": "ef595cb9277c",
@@ -594,38 +801,6 @@
    "contact_checked": true
   },
   {
-   "id": "284fedaf572b",
-   "title": "Convention d’autorisation d’occupation temporaire du domaine public à destination d’une activité de restauration.",
-   "summary": "Avis de marché. Prestations de services",
-   "type": "Marché public",
-   "source": "BOAMP",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105162",
-   "organizer": "CA DU PAYS DE GRASSE",
-   "city": "Grasse",
-   "dept": "06",
-   "lat": 43.65406,
-   "lon": 6.93776,
-   "approx": false,
-   "deadline": "2026-11-30",
-   "event_date": null,
-   "published": "2026-10-30",
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "restauration"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-10-30T05:52:02+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "f77555a55a73",
    "title": "TRAVAUX DE RESTAURATION DU CLOS COUVERT, ASSAINISSEMENT ET RESTAURATION DES INTERIEURS DE L'EGLISE DE LA MADELEINE SISE A AIX-EN-PROVENCE (13LOTS)",
    "summary": "Avis de marché. Electricité (travaux), Maçonnerie, Voirie et réseaux divers, Plomberie (travaux), Charpente",
@@ -722,12 +897,12 @@
    "contact_checked": true
   },
   {
-   "id": "43741c8aa2f0",
-   "title": "Fréjus Urban Trail",
-   "summary": "06 Dec 2026 Fréjus Urban Trail Le Fréjus Urban trail est une expérience sportive unique qui allie course à pied et découverte du patrimoine historique de la ville. Fréjus",
+   "id": "07178733324a",
+   "title": "Noël à Saint-Raphaël",
+   "summary": "05 Dec 2026 au 03 Jan 2027 Noël à Saint-Raphaël À compter du 5 décembre, Saint-Raphaël s’illuminera pour célébrer les fêtes de fin d’année. Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/frejus-urban-trail-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-a-saint-raphael-5/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -735,28 +910,151 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-06",
+   "event_date": "2026-12-05",
    "published": null,
    "contact": {
     "emails": [
-     "christophe.demajean13@orange.fr"
+     "information@saint-raphael.com",
+     "mediatheque@ville-saintraphael.fr",
+     "contact@jaimesaintraphael.fr"
     ],
     "phones": [
-     "06 80 00 08 11",
-     "04 94 19 10 60"
+     "04 94 19 52 52",
+     "04 98 11 89 00",
+     "04 98 11 89 25"
     ],
     "forms": []
    },
    "mode": "evenements",
    "via": null,
    "keywords": [
-    "course",
-    "trail"
+    "fêtes"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 85,
-   "found_at": "2026-11-27T15:01:50+00:00",
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "68c88bcef407",
+   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! ",
+   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
+   "type": "Recherche un food truck",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXXr3trABBWZoZY7ZNZxQ2Kk-aW0ah8Y20ErZdaMFLglvlvJ-yhMyKjB8G4PwUFmo9GBZEUfleSHxX0RjGtQlqoVX5OxflTpdlVAchaT28toGAE4hqGgZuanXKxwVITXr8&gsessionid=x9nZUJOgRu_2BBa0ggOHt3h3dWCAMs_X4amdRQmpncHmURzNnd76Xg",
+   "organizer": null,
+   "city": "Chaudon-Norante",
+   "dept": "04",
+   "lat": 43.97838,
+   "lon": 6.31346,
+   "approx": false,
+   "deadline": null,
+   "event_date": null,
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherche"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "2838ab59b6f7",
+   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! ",
+   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
+   "type": "Recherche un food truck",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXXfw5Q1uiMCF5E8dszORuJZwkcQIfUxyRQY4zGwAbejyNAwIpfcvQ_TtoOsLTNbAhdOrsI8MERMg4D4lezBLYhBvIh7NXX7mROY-jDrwEI6UDViGIQT1u5BKMxYt2apEk&gsessionid=Xna7q3MtE5DQ8hRJjTYnGfooMrujv1cAcqInawLLJCFXsZ6CrFlehA",
+   "organizer": null,
+   "city": "Chaudon-Norante",
+   "dept": "04",
+   "lat": 43.97838,
+   "lon": 6.31346,
+   "approx": false,
+   "deadline": null,
+   "event_date": null,
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "food truck",
+    "food trucks",
+    "foodtruck",
+    "recherche"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "e05f4ae78b4f",
+   "title": "Marché de Noël et animations de décembre au Plan de la Tour",
+   "summary": "🎄 Du 1er décembre au 31 décembre 2026, Le Plan de la Tour célèbre Noël avec marchés, spectacles, ateliers et rencontres avec le Père Noël. Traditions provençales garanties au Bureau du Plan de la Tour ! Je choisis ma ville Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Artistes en tournée Publier sur JDS Vos idées sorties Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gastronomie Jeux Interactives & immersives Manifesta",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.jds.fr/actu/marche-de-noel-et-animations-de-decembre-au-plan-de-la-tour-1871588_A",
+   "organizer": null,
+   "city": "Plan-de-Cuques",
+   "dept": "13",
+   "lat": 43.34967,
+   "lon": 5.46331,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-31",
+   "published": null,
+   "contact": {
+    "emails": [
+     "leplandelatour@golfe-sainttropez-tourisme.fr"
+    ],
+    "phones": [
+     "04 94 43 28 27"
+    ],
+    "forms": [
+     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "carnaval",
+    "concert",
+    "festival",
+    "fête",
+    "fête de la musique",
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
    "contact_checked": true
   },
   {
@@ -904,6 +1202,78 @@
    "found_at": "2026-10-31T10:54:29+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-31"
+  },
+  {
+   "id": "ff6c3f8a284d",
+   "title": "Brocante et vide-grenier Cagnes-sur-Mer (06800) - Brocabrac",
+   "summary": "Cagnes-sur-Mer (06800) - Agenda des brocantes et des vide-greniers à Cagnes-sur-Mer dans votre département. Vous aimez chiner ? Ne ratez aucun événement cagnois avec le calendrier Brocabrac ! Vide-greniers, brocantes et autres déballages... Cagnes-sur-Mer Sélectionner une date Type d'événement Créer une alerte Choisir un lieu Cagnes-sur-Mer Suggestion de lieux Provence-Alpes-Côte d'Azur 06 - Alpes-Maritimes Callian Sospel Montauroux Valbonne Villeneuve-Loubet Grasse Créer une alerte Valider Choisir une date Toutes les dates Aujourd'hui Demain Ce week-end Cette semaine Le week-end prochain Déce",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESYwHEIkXXjsP90fkAQl16aSRbb5GyQ91ELdqstFpCxQMZmyvSWivgXtkCH6MFwh2NuK6vFUgiODruqExCftYIB65L4ekWnHFIVFM-nJ2Kcoxm-saKwu98D4rU3zKMedo53mKJ9w&gsessionid=Gv5Jntsgf2hAiLQGR3fjGMBOs7H4xPEEjJp0IQ3BT83WEA2HAcc2Tg",
+   "organizer": null,
+   "city": "Cagnes-sur-Mer",
+   "dept": "06",
+   "lat": 43.67564,
+   "lon": 7.15009,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-01",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "brocante",
+    "marché de noël",
+    "vide-grenier",
+    "vide-greniers"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 80,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "4772c527ea17",
+   "title": "Brocante et vide-grenier Puget-sur-Argens (83480) - Brocabrac",
+   "summary": "Puget-sur-Argens (83480) - Agenda des brocantes et des vide-greniers à Puget-sur-Argens dans votre département. Vous aimez chiner ? Ne ratez aucun événement pugétois avec le calendrier Brocabrac ! Vide-greniers, brocantes et autres déballages... Puget-sur-Argens Sélectionner une date Type d'événement Créer une alerte Choisir un lieu Puget-sur-Argens Suggestion de lieux Provence-Alpes-Côte d'Azur 83 - Var Callian Salernes Grimaud Le Cannet-des-Maures Montauroux Les Arcs Créer une alerte Valider Choisir une date Toutes les dates Aujourd'hui Demain Ce week-end Cette semaine Le week-end prochain D",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://brocabrac.fr/83/puget-sur-argens/",
+   "organizer": null,
+   "city": "Le Cannet-des-Maures",
+   "dept": "83",
+   "lat": 43.40189,
+   "lon": 6.3545,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-05",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "brocante",
+    "marché de noël",
+    "vide-grenier",
+    "vide-greniers"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 80,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
   },
   {
    "id": "7381e1ff81d7",
@@ -1212,6 +1582,80 @@
    "lien_ok": "2026-10-28"
   },
   {
+   "id": "1f9a10df8776",
+   "title": "Fête des Bormettes - La Londe-les-Maures",
+   "summary": "La Fête traditionnelle des Bormettes a lieu du 14 au 17 mai 2027 à l'occasion du week-end de Pentecôte. Accueil Que faire ? Sorties & Agenda Toutes les sorties Fête des Bormettes Description Tarifs Horaires Localisation Avis Description La Fête traditionnelle des Bormettes a lieu du 14 au 17 mai 2027 à l'occasion du week-end de Pentecôte. Retrouvez le goût d'une vraie fête de village avec des animations pour adultes et enfants : fête foraine avec manèges, auto tamponneuses, stand de tirs, spectacles, bals, retraite aux flambeaux, réveil en fanfare, concours de pétanque, super aïoli géant",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAEStwEBxCJF14S9trXBLvo3vHIPJ19XKySGdwKL_TgBVzEGLxYcn7msPQ1CimOA1OId904ohv_cxi44dMrtiLlHK900pMpWfDkAWPlMCtk_D6j_CUuLPSj9Sbtl9CpDQiWKi0b2kbzoHrTjykcW8j0pluPUpPxL3UIb8GPSYvfIvGc2iH7Zm6ORN9B6uDQW3XBtnTIf49iX0Udb5fktyoq6VhF83w-vm_nzYfpwQoQZu91ZtKPok9UUvac&gsessionid=UKfrJ2Ya3bwuqxErGGddp0YyWDIbylVJvmJYmGyorHeScPe2TQlnOw",
+   "organizer": null,
+   "city": "La Londe-les-Maures",
+   "dept": "83",
+   "lat": 43.14765,
+   "lon": 6.2513,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-05-17",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 01 53 10"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "bal",
+    "fête"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "840fd469cfbb",
+   "title": "Appel à manifestation d’intérêt – Food truck – Site de la ville d’Aubagne",
+   "summary": "Exporter la page au format PDF (1,5Mo environ) Partager cette page Facebook LinkedIn Twitter E-mail Pour six emplacements situés sur le territoire de la Ville d’Aubagne à compter du 25 janvier 2027. Candidatures ouvertes du 30 novembre au 21 décembre 2026. Télécharger Appel à manifestation d’intérêt – Food truck PDF 2,3 Mo Télécharger",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.aubagne.fr/actualite/appel-a-manifestation-dinteret-food-truck/",
+   "organizer": null,
+   "city": "Aubagne",
+   "dept": "13",
+   "lat": 43.30189,
+   "lon": 5.56389,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-01-25",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 42 18 19 19"
+    ],
+    "forms": [
+     "https://www.aubagne.fr/newsletter-1/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à manifestation d'intérêt",
+    "food truck"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
    "id": "d9f1846347c9",
    "title": "Chœur de l'Opéra de Toulon X Sacrée Musique",
    "summary": "04 Dec 2026 Chœur de l'Opéra de Toulon X Sacrée Musique Concert de Noël Fréjus",
@@ -1278,6 +1722,269 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-10-25T05:38:16+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "fa535172c79a",
+   "title": "Chœur d'enfants X Sacrée Musique",
+   "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/choeur-denfants-x-sacree-musique-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-11",
+   "published": null,
+   "contact": {
+    "emails": [
+     "billetterie@sacreemusique.fr"
+    ],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-10-26T05:42:56+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "27b5b925c6a3",
+   "title": "ARTEM 83 #21 - PAUGAM TRIO",
+   "summary": "10 Dec 2026 ARTEM 83 #21 - PAUGAM TRIO L'association ARTEM 83 présente : PAUGAM TRIO en concert gratuit. Venez profiter d’un live inédit ! Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/artem-83-21-paugam-trio-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-10",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "06 12 42 87 34",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "ebbd653a53ad",
+   "title": "Samedi 12 décembre 2026 - Marché de Noël et Téléthon à Saint-Martin-du-Var",
+   "summary": "Le Comité des Fêtes, l’Association des Parents d’Elèves et la Municipalité vous invitent au MARCHE DE NOËL et au TELEHON Le samedi 12 décembre 2026 à partir de 10h sur la place du village. De nombreux exposants vous attendront : stands, chorale, photos avec le père Noël, tombola, buvette sur place et Samedi 12 décembre 2026 – Marché de Noël et Téléthon à Saint-Martin-du-Var Le Comité des Fêtes , l’Association des Parents d’Elèves et la Municipalité vous invitent au MARCHE DE NOËL et au TELEHON Le samedi 12 décembre 2026 à partir de 10h sur la place du village. De nombreux exposants vous attend",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESgQEBxCJF1w36QV33rFvMQkv-7MUxiknmnSvUau2QD_g6DBgXT8IN7XX2B_WVWESeDldt38SDUVjce_auRbFgnfLBbdzoFQtTlDgjOd-_EgWCDjDCMdeWQbges3IYExsOVCQHkmw9N2YqYGEDUFMEox88De16z03i_7MLBslbn4V9vAU&gsessionid=807-wdm4L_9Lhqzx3pE_-etMCeYKLsnGZYV2PaKkGmE2OmxWoxrRbQ",
+   "organizer": null,
+   "city": "Saint-Martin-du-Var",
+   "dept": "06",
+   "lat": 43.81696,
+   "lon": 7.19849,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [
+     "urba@saintmartinduvar.fr"
+    ],
+    "phones": [
+     "04 92 08 21 40",
+     "04 92 08 21 50",
+     "04 92 08 21 59"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "exposants",
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "cd8bea2a872e",
+   "title": "Aix-en-Provence sur Instagram: \"🎄 Noël à Aix-en-Provence 2026 : les festivités approchent ! Du 13 novembre 2026 au 10 janvier 2027, Aix-en-Provence célèbre Noël ! Marché de Noël, illuminations, traditions provençales et ",
+   "summary": "709 likes, 17 comments - aixenprovencetourism le November 4, 2026: \"🎄 Noël à Aix-en-Provence 2026 : les festivités approchent ! Du 13 novembre 2026 au 10 janvier 2027, Aix-en-Provence célèbre Noël ! Marché de Noël, illuminations, traditions provençales et animations pour petits et grands… La ville vous donne rendez-vous pour partager toute la magie des fêtes de fin d’année. ✨ Envie de connaître les sorties, les rendez-vous incontournables et les animations à ne pas manquer ? Découvrez le programme complet de Noël à Aix-en-Provence sur aixenprovencetourism.com et, prochainement, à l’accueil de ",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZAHEIkXX0dQiYwFSvIyxICNgjds8qoikFV1HZeQb6AKXUDQJfoFpvtMqyScpJ6P3-OnC9bx6U4nITwrHFyq67TVPBwyzWhrN9_xERpLrE5F1gRwJxQpDiOJBzn01IbLvVjxecwM&gsessionid=3Hayv0jzR10r7UoxcJt1qDFJ_Lu9WEuTIksigEtbK9RYEdXp4LSZQg",
+   "organizer": null,
+   "city": "Aix-en-Provence",
+   "dept": "13",
+   "lat": 43.54137,
+   "lon": 5.40612,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-01-10",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "festival",
+    "festivités",
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "3cc6d2b2c29b",
+   "title": "Les marchés et vide-greniers - Blanche Serre-Ponçon",
+   "summary": "Marché de producteurs et vide-greniers à Seyne, Montclar, Chabanon, Selonnet, le Vernet, Auzet, Verdaches, Barles. Carte Liste Filtres 0 1 à 3 résultat(s) sur 3 Partager | Exporter Partagez votre recherche Le lien a été copié dans votre presse papier. Copier le lien Messenger Whatsapp Partager avec… Télécharger pdf Afficher la carte Affinez la recherche Période Sélectionnez… Aujourd’hui Demain Cette semaine Ce week-end Ces 3 prochains jours Indiquez vos dates Du Au Commune Sélectionnez… Montclar Seyne Filtres Réinitialiser Afficher les 3 résultats Marché à Seyne les Alpes Gratuit Seyne Jeudi 0",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESiAEBxCJF198eN34o9mbIHp3FqvyymULOTBJufQcOsItt0VC9QCap2y_w8r3GRtlcguVyyPdcBCxHAlzO17Xc6hpANBT0QO_T4c4lBstq4GNSsuo3vVSrXc66__eA7peAGYspgvT0131KpuguNbKU6NPZs1gJqhVukzPrnMs888Pg1I1MZ_PFw5Yh&gsessionid=irTWVc8fDJp2TqRYSku4eQDSfeQ5sqrN28b2HWjyFHcZapik5lcu3Q",
+   "organizer": null,
+   "city": "Seyne",
+   "dept": "04",
+   "lat": 44.34362,
+   "lon": 6.36867,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-31",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "foire",
+    "marché de producteurs",
+    "recherche",
+    "vide-greniers"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "84fcbf0d22f4",
+   "title": "Grande soirée du nouvel an | Estérel Côte d'Azur",
+   "summary": "Galerie Description **Grande soirée du Nouvel An : Fréjus vous donne rendez-vous pour un réveillon spectaculaire !** Le **31 décembre**, retrouvons-nous sur la place Formigé pour terminer l’année en beauté et accueillir **2027** dans une ambiance survoltée ! **Show danseurs, robot LED et effets spéciaux** : préparez-vous à une soirée pleine d’énergie et de surprises au cœur historique de Fréjus. Entre amis ou en famille, venez danser, faire la fête et partager le grand compte à rebours de minuit ! **Du 31 décembre 2026 à 18h au 1er janvier 2027 à 2h** **Place Formigé – Cœur historique de Fréju",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESgAEBxCJF13HVdkzPaJWxGUyxLNRSPGHMMWV4-fuwortcnV_kV7tiHg05pKTdxZ-O4es0desYcxpIW9lvr34KRBpeAQEssou1TaPueBOw1CkECaPKiw54oNEO_1uwDZaeog35v0R03b1bxBI1m_RAa8oiHMO0JfyuWFV0XJv4x8SR9Q&gsessionid=2yyALrKS7TamqULpSYzJV_9YzjagB-kS5feeU4F_8S0THvCD7QBSRw",
+   "organizer": null,
+   "city": "Fréjus",
+   "dept": "83",
+   "lat": 43.44566,
+   "lon": 6.77051,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-31",
+   "published": null,
+   "contact": {
+    "emails": [
+     "tourisme@frejus.fr"
+    ],
+    "phones": [
+     "04 94 51 83 83",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fête",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "68294af3f321",
+   "title": "Les villages et marchés de Noël des Alpes-Maritimes",
+   "summary": "Mis à jour le 23/11/2026 Image Introduction Marchés de Noël, villages illuminés, gourmandises et animations pour les enfants… Préparez vos sorties de Noël 2026 dans les Alpes-Maritimes ! De Nice à Cannes, des villages de l’arrière-pays jusqu’à Monaco, Kidiklik rassemble les rendez-vous à partager en famille. Article en cours de mise à jour pour Noël 2026. Les dates et les programmes sont complétés au fil des annonces des organisateurs. Paragraphes LES COUPS DE ♡ DE NOËL DE KIDIKLIK Description Dans notre belle ville de Nice , dans un village provençal ou un centre shopping ... la magie de Noël",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://cotedazur.kidiklik.fr/articles/334953-les-villages-et-marches-de-noel-des-alpes-maritimes.html",
+   "organizer": null,
+   "city": "Valbonne",
+   "dept": "06",
+   "lat": 43.62734,
+   "lon": 7.01656,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-24",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://cotedazur.kidiklik.fr/newsletter.html",
+     "https://www.cannes.com/fr/dossiers-cannes-com/annee-2026/noel-a-cannes-2026.html",
+     "https://journaldemonaco.gouv.mc/Journaux/2026/Journal-8785/Appel-a-candidature-pour-l-exploitation-des-chalets-de-vente-pour-la-demande-d-emplacements-pour-des-structures-foraines-alimentaires-privees-avec-ou-sans-terrasse-pour-des-boutiques-de-vente-au-detail-privees-et-pour-des-maneges-ou-attractions-au-s"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fête",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
    "contact_checked": true
   },
   {
@@ -1353,42 +2060,6 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "fa535172c79a",
-   "title": "Chœur d'enfants X Sacrée Musique",
-   "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/choeur-denfants-x-sacree-musique-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [
-     "billetterie@sacreemusique.fr"
-    ],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-26T05:42:56+00:00",
    "contact_checked": true
   },
   {
@@ -2020,12 +2691,48 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "bc08bb6fb4d4",
-   "title": "Inauguration foire aux santons",
-   "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
+   "id": "bc7af0266ead",
+   "title": "Marché de Noël",
+   "summary": "Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans et créateurs vous feront découvrir leurs créations, objets originaux, décorations et petites merveilles à offrir ou à s'offrir. Marché de Noël Fêtes et manifestations Noël 83120 Le Plan de la Tour J’y vais en train Le 12 décembre 2026 Le Plan de la Tour Entrée libre. Retour | / Marché de Noël Marché de Noël 83120 Le Plan de la Tour J’y vais en train +33 (0)6 07 53 22 88 Présentation Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans ",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAEScAHEIkXXFb82_LCTAjsAvkmJ0nDSzP-fiZzv8wJqjtC4ENTAPm8H5IOBCV5K6lZqCICBZoONvPvKit9GJaeqbv5qzYeDID7m9-QqaM_rOSXXnCNWotLQ2p9-6MShfdmcMYfLK_OkLqq57kxpPChvUFg&gsessionid=PYMYvdM_1wD8u9s_MbaGYbNG2fN5D0mvkuVPfBx7w8mwmPZTx1sQbg",
+   "organizer": null,
+   "city": "Sainte-Maxime",
+   "dept": "83",
+   "lat": 43.31927,
+   "lon": 6.63529,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [
+     "dsery@golfe-sainttropez.fr"
+    ],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "b8b5833a5cd7",
+   "title": "Lancement des festivités de Noël",
+   "summary": "05 Dec 2026 Lancement des festivités de Noël Rendez-vous pour le lancement des festivités de Noël ! Départ de la parade devant le Centre culturel, puis direction la basilique pour la projection et le Jardin Bonaparte pour le feu d'artifice ! Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/inauguration-foire-aux-santons/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/lancement-des-festivites-de-noel-4/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -2033,11 +2740,14 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-06",
+   "event_date": "2026-12-05",
    "published": null,
    "contact": {
-    "emails": [],
+    "emails": [
+     "information@saint-raphael.com"
+    ],
     "phones": [
+     "04 94 19 52 52",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -2045,12 +2755,50 @@
    "mode": "evenements",
    "via": null,
    "keywords": [
-    "foire"
+    "festivités"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-11-11T12:41:39+00:00",
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "b6c82741962e",
+   "title": "Noël dans les quartiers",
+   "summary": "05 Dec 2026 au 03 Jan 2027 Noël dans les quartiers Agay, Le Dramont, Boulouris, Place Lmartine, découvrez les animation de Noël dans les quartiers de Saint-Raphaël. Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-05",
+   "published": null,
+   "contact": {
+    "emails": [
+     "information@saint-raphael.com"
+    ],
+    "phones": [
+     "04 94 19 52 52",
+     "06 41 92 58 86",
+     "07 82 01 72 48"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "animation"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true
   },
   {
@@ -2088,79 +2836,6 @@
    "contact_checked": true
   },
   {
-   "id": "ce203c348b37",
-   "title": "Soirée années 80",
-   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
-    "phones": [
-     "04 94 51 83 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "ddd3bba2e6c3",
-   "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
-   "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/le-choeur-du-sud-au-forum-de-frejus-happyhandy-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "contact@happyhandy.fr"
-    ],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-27T15:01:50+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "ee4611fb47ce",
    "title": "Spectacle Les Canailles",
    "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
@@ -2193,6 +2868,151 @@
    "hors_zone": null,
    "score": 70,
    "found_at": "2026-11-30T16:52:15+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "da01d89de155",
+   "title": "Marchés de Noël 2026 dans le Var : les plus beaux villages et animations en famille",
+   "summary": "Mis à jour le 23/11/2026 Image Introduction Où trouver un marché de Noël dans le Var ? Découvrez notre sélection de villages féeriques , marchés artisanaux et animations pour profiter de la magie de Noël avec les enfants ! Envie de plonger dans la magie de Noël ? Dès le mois de novembre , les villes et villages du Var se parent de leurs plus belles décorations pour accueillir les marchés de Noël , les chalets gourmands et les animations festives . Entre villages illuminés, artisans, spectacles, patinoires, balades en famille et rencontres avec le Père Noël , les occasions de s'émerveiller ne m",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://cotedazur.kidiklik.fr/articles/335285-le-top-des-villages-et-marches-de-noel-dans-le-var.html",
+   "organizer": null,
+   "city": "Vars",
+   "dept": "05",
+   "lat": 44.59117,
+   "lon": 6.68776,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-27",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://cotedazur.kidiklik.fr/newsletter.html",
+     "https://le-lavandou.fr/les-candidatures-pour-le-marche-de-noel-2025-sont-ouvertes/"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "d0b77daa6481",
+   "title": "Marché de Noël Salon-de-Provence 2026 : dates, accès",
+   "summary": "Marché de Noël de Salon-de-Provence place Morgan : chalets gourmands, grande roue, santons et treize desserts. Gratuit, du 28 novembre au 30 décembre 2026. Marché de Noël de Salon-de-Provence Le marché de Noël de Salon-de-Provence, la Magie de Noël, réunit ses chalets gourmands place Morgan, une grande roue de 36 m et la foire aux santons. Du 28 novembre au 30 décembre 2026. Visuel d’illustration Ouvert · jusqu’au 30 déc. Sortie à la journée Authentique Familial Gourmand Moyen (30 à 100 chalets) Mis à jour le 27 novembre 2026 Où dormir près du Marché de Noël de Salon-de-Provence Hôtels, appart",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAEScQHEIkXXJF9sdX7DxcPVvVLaq-hD8egHa05Jrzjuv3uGDk2NIkKp7Tw0a5cGiG4y9KIN-N6LANEvGKLPdYgUB20Hoigv5atxHYUb2qAj-1RxcCJVIWy9_755lRfe2soxeIj6JtP4rFsvQUVOrV4NDG8S&gsessionid=3Hayv0jzR10r7UoxcJt1qDFJ_Lu9WEuTIksigEtbK9RYEdXp4LSZQg",
+   "organizer": null,
+   "city": "Salon-de-Provence",
+   "dept": "13",
+   "lat": 43.6377,
+   "lon": 5.06204,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-30",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "foire",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "039cbeb00ead",
+   "title": "Noël sur la Côte d'Azur : marchés, illuminations et animations - Expérience Côte d'Azur",
+   "summary": "Vivez la magie de Noël sur la Côte d’Azur : marchés et illuminations féériques vous attendent. Découvrez le programme complet des animations de décembre ! Pas besoin de vous creuser la tête pour trouver toutes les infos sur les animations et illuminations de Noël sur la Côte d’Azur ! Nous avons concocté un guide pratique pour vous simplifier la vie et vous permettre de profiter pleinement des fêtes de fin d’année. De Menton à Saint-Tropez, partez avec nous à la découverte des grandes villes côtières : dates d’ouverture des marchés de Noël, lieux incontournables des illuminations… tout y est ! ",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESlAEBxCJF10fF1B2PiXlzkDHIWKLFfcUqBUxTKFmixS5GM5xzAP90D6fu7AIi3wk8APIT0EWFCVsCy3m0ehR_Cvb9kiOKGt9qvg_jcksJ0XaMXYlZv1yBobO8wLxkf419TSlBwVSYLP4T3Kb3uz46Z1ajRaRdtq8GH2UCxpjBkqlcMd_oXh3awkMRkm4PRz5NgRrmxan7&gsessionid=ARrXCVEZFOmFw7qeSh0BplrP0M__aj4sQi6XNs2BKldYumEy0wKYbg",
+   "organizer": null,
+   "city": "Saint-Tropez",
+   "dept": "83",
+   "lat": 43.26495,
+   "lon": 6.65812,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-04",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60",
+     "04 94 19 10 64"
+    ],
+    "forms": [
+     "https://www.google.com/faq#anchorContactFaq",
+     "https://www.google.com/demande-devis-groupe"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes",
+    "marché de noël"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "bc08bb6fb4d4",
+   "title": "Inauguration foire aux santons",
+   "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/inauguration-foire-aux-santons/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-06",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "foire"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-11-11T12:41:39+00:00",
    "contact_checked": true
   },
   {
@@ -2377,6 +3197,75 @@
    "found_at": "2026-09-30T10:17:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
+  },
+  {
+   "id": "12f288bb2081",
+   "title": "Aix en provence - Festival d'Aix - Le Festival International d'Art Lyrique d'Aix-en-Provence - Edition 2027 - Festival d'Aix-en-Provence - The Place TO be",
+   "summary": "Avec The Place TO be, trouvez toutes les informations concernant Festival d'Aix - Le Festival International d'Art Lyrique d'Aix-en-Provence - Edition 2027 - Festival d'Aix-en-Provence à Aix en provence Du 01/07/2027 au 20/07/2027 Billetterie Page Web Tarif : 35€ Convient aux enfants : oui Festival international d’art lyrique d’Aix-en-Provence 2027 Du 1 er au 20 juillet 2027 Le rendez-vous estival des amateurs d’opéra et de musique classique en Provence Lieu : Aix-en-Provence – les lieux et horaires de chaque représentation seront précisés dans la programmation 2027. Programme et tarifs : à ven",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESegHEIkXX7iSSj6XYW_XoKJia7OAu4GMtfrL8swDECXKRjoO51dSw_Zp-IgCIDOtIgDlBfIhIkqLC002jvkR0DcuN5FFlOrWyYKLUvebjEsg8PgVyZzcD5uzXNSthn328WXCsxnwd-3lXtWZrWqkSmhpyeqNp6My3HZJi&gsessionid=yNDvAr-VuelLsUF73AV-Xy-WeYLnAwQj_u2SIsRuwO6uRLuUEZY4Jw",
+   "organizer": null,
+   "city": "Aix-en-Provence",
+   "dept": "13",
+   "lat": 43.54137,
+   "lon": 5.40612,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-07-01",
+   "published": null,
+   "contact": {
+    "emails": [
+     "hello@the-place-to-be.fr"
+    ],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "festival"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 60,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
+  },
+  {
+   "id": "7a4aed5349ce",
+   "title": "Vide Grenier - Saint-Martin-du-Var (06)",
+   "summary": "7h-17h30 Contacter les organisateurs par téléphone ou par mail Retour | Provence-Alpes-Côte d'Azur > Alpes-Maritimes > Saint-Martin-du-Var Mai 23 Dimanche 23 Mai 2027 Saint-Martin-du-Var (06) Vide Grenier Vide-greniers et marché aux puces Partager Infos Accès Exposants Contact Informations générales 7h-17h30 Entrée gratuite 50 exposants attendus En extérieur Restauration • Buvette • Parking • Toilettes • Accès PMR • Distributeur de billets 1 | Accès Place Alexis Maiffredi - Alpes-Maritimes , Saint-Martin-du-Var Itinéraire Google Maps Apple maps Open Street map Bing maps Waze Informations expos",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESZgHEIkXXppoVQZPwCGUCl_nbhY1SnPuHxOpAL1iwMCwr-FAbJwgQ8YxVyICg4GWjt4xEuSFbcQiS-sMItB6Ux0byDLLRZGwxU98QXlyCqwMD1xObnOWCp8f7Qqo35SC37LT7BRUNyQ&gsessionid=63DL7Zrjwr0l4Ac-YES6qaknisVF9A4f5rWUbszFyq9Y0rcDIZ99Xg",
+   "organizer": null,
+   "city": null,
+   "dept": "06",
+   "lat": 43.94,
+   "lon": 7.18,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-05-23",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "exposants",
+    "vide-greniers"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 60,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
   },
   {
    "id": "8e47511bcbd9",
@@ -2946,6 +3835,41 @@
    "found_at": "2026-10-14T05:39:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
+  },
+  {
+   "id": "220130b800bf",
+   "title": "Un concert exceptionnel de Jenifer pour lancer la saison du ski au Val d’Allos",
+   "summary": "Jenifer en concert exceptionnel pour lancer la saison du ski au Val d’Allos Article réservé aux abonnés Jenifer en concert exceptionnel pour lancer la saison du ski au Val d’Allos Par Thomas BLANCHON Publié le 19/11/26 à 18:30 - Mis à jour le 19/11/26 à 18:33 Commenter Enregistrer l'article Partager Ajouter La Provence à vos sources préférées S'abonner pour écouter l'article 3 min de lecture audio . Si vous êtes déjà abonné, connectez-vous . S'abonner La chanteuse se produira en plein air dans la station de ski de La Foux d’Allos pour un concert offert par l’office de tourisme, le samedi 12 dé",
+   "type": "Événement",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAES2QEBxCJF104JvUVLt7gJEzkJtUwlIcVusMqrIxlsxASRnIfYdWYdAjlzukt41gl7HJ4rz7F09snsjimEiSOIgeGBKkSb2lP5smhWugikJN4OrerOsBw6rv-Kqpe3DeTAu8JOMJtk4ufN6bHsE3OPyvdg6Lau43sK-2OJCaU6RvkVdFSWWbeVUsXh4tbdDTq7KX-Fd261s-9GKfD3or5T7AUJQWKL_V5Im5YYzDDYrX2Gk2ClgcTvzkBzzq0CVLzHUfOjjgK9rQdOGSthscAXMSu0pgi3J3iBWRTv&gsessionid=Qt68ujWAO7kF0KlkdQhlXzA44AYszGzg-tTeQ2iTy0hQPivxqx41Mg",
+   "organizer": null,
+   "city": null,
+   "dept": null,
+   "lat": null,
+   "lon": null,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/dossiers"
+    ]
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 50,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "lien_ok": "2026-12-01",
+   "contact_checked": true
   },
   {
    "id": "1e094e4d05fd",
