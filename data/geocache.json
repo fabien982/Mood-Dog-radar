@@ -2097,5 +2097,12 @@
  "zone:the big blues theory": null,
  "zone:cours": null,
  "zone:jenifer": null,
- "zone:val": null
+ "zone:val": null,
+ "zone:geve": null,
+ "saint-martin-du-var": {
+  "lat": 43.81696,
+  "lon": 7.19849,
+  "city": "Saint-Martin-du-Var",
+  "dept": "06"
+ }
 }
