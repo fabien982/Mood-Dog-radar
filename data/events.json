@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-01T23:49:06+00:00",
+ "updated": "2026-12-02T13:04:04+00:00",
  "count": 97,
- "new_count": 0,
+ "new_count": 3,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 10
+   "found": 11
   },
   "Alertes Google": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 16,
+   "found": 18,
    "errors": []
   }
  },
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-11-24T15:51:06+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-01"
+   "lien_ok": "2026-12-02"
   },
   {
    "id": "8c46bbc574b8",
@@ -152,7 +152,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-01"
+   "lien_ok": "2026-12-02"
   },
   {
    "id": "c7913201862d",
@@ -191,7 +191,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-01"
+   "lien_ok": "2026-12-02"
   },
   {
    "id": "cfbe3520be67",
@@ -846,6 +846,38 @@
    "contact_checked": true
   },
   {
+   "id": "01c0cc24ca31",
+   "title": "TRAVAUX DE RESTAURATION DU CLOS COUVERT, ASSAINISSEMENT ET RESTAURATION DES INTERIEURS DE L'EGLISE DE LA MADELEINE SISE A AIX-EN-PROVENCE (13LOTS)",
+   "summary": "Avis de marché. Electricité (travaux), Maçonnerie, Voirie et réseaux divers, Plomberie (travaux), Charpente",
+   "type": "Marché public",
+   "source": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115869",
+   "organizer": "Mairie d'Aix-en-Provence",
+   "city": "Aix-en-Provence",
+   "dept": "13",
+   "lat": 43.54137,
+   "lon": 5.40612,
+   "approx": false,
+   "deadline": "2026-12-14",
+   "event_date": null,
+   "published": "2026-12-02",
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "restauration"
+   ],
+   "fiable": true,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-02T13:04:04+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "07178733324a",
    "title": "Noël à Saint-Raphaël",
    "summary": "05 Dec 2026 au 03 Jan 2027 Noël à Saint-Raphaël À compter du 5 décembre, Saint-Raphaël s’illuminera pour célébrer les fêtes de fin d’année. Saint-Raphaël",
@@ -883,6 +915,44 @@
    "hors_zone": null,
    "score": 85,
    "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "43741c8aa2f0",
+   "title": "Fréjus Urban Trail",
+   "summary": "06 Dec 2026 Fréjus Urban Trail Le Fréjus Urban trail est une expérience sportive unique qui allie course à pied et découverte du patrimoine historique de la ville. Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/frejus-urban-trail-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-06",
+   "published": null,
+   "contact": {
+    "emails": [
+     "christophe.demajean13@orange.fr"
+    ],
+    "phones": [
+     "06 80 00 08 11",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "course",
+    "trail"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-02T13:04:04+00:00",
    "contact_checked": true
   },
   {
@@ -1522,26 +1592,27 @@
    "contact_checked": true
   },
   {
-   "id": "fa535172c79a",
-   "title": "Chœur d'enfants X Sacrée Musique",
-   "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
+   "id": "900e30fce8cf",
+   "title": "Gospel de Noël",
+   "summary": "06 Dec 2026 Gospel de Noël Participez à un concert gospel au sein d'un lieu enchanteur, l'Eglise Saint-Pierre Saint-Paul située dans le cœur du village médiéval à Roquebrune-sur-Argens, où musique et voix humaine se marient pour créer une expérience sensorielle inoubliable. Roquebrune-sur-Argens",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/choeur-denfants-x-sacree-musique-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/gospel-de-noel/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
+   "city": "Roquebrune-sur-Argens",
    "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
+   "lat": 43.42692,
+   "lon": 6.66176,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-11",
+   "event_date": "2026-12-06",
    "published": null,
    "contact": {
     "emails": [
-     "billetterie@sacreemusique.fr"
+     "village@roquebrunesurargens.fr"
     ],
     "phones": [
+     "04 94 19 89 89",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -1554,7 +1625,45 @@
    "fiable": false,
    "hors_zone": null,
    "score": 75,
-   "found_at": "2026-10-26T05:42:56+00:00",
+   "found_at": "2026-11-01T11:49:25+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "d4bda3afd1f0",
+   "title": "Fête de la Saint-Nicolas",
+   "summary": "06 Dec 2026 Fête de la Saint-Nicolas Tradition de la nuit du premier week-end de décembre, Saint-Nicolas, sur son âne, se rend dans les maisons des enfants. La tradition Saint-Nicolas se perpétue à Roquebrune-sur-Argens. Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/fete-de-la-saint-nicolas/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-06",
+   "published": null,
+   "contact": {
+    "emails": [
+     "village@roquebrunesurargens.fr"
+    ],
+    "phones": [
+     "04 94 19 89 89",
+     "07 75 78 47 23",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fête"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-11-01T11:49:25+00:00",
    "contact_checked": true
   },
   {
@@ -1590,6 +1699,42 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "fa535172c79a",
+   "title": "Chœur d'enfants X Sacrée Musique",
+   "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/choeur-denfants-x-sacree-musique-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-11",
+   "published": null,
+   "contact": {
+    "emails": [
+     "billetterie@sacreemusique.fr"
+    ],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-10-26T05:42:56+00:00",
    "contact_checked": true
   },
   {
@@ -1710,81 +1855,6 @@
    "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "d4bda3afd1f0",
-   "title": "Fête de la Saint-Nicolas",
-   "summary": "06 Dec 2026 Fête de la Saint-Nicolas Tradition de la nuit du premier week-end de décembre, Saint-Nicolas, sur son âne, se rend dans les maisons des enfants. La tradition Saint-Nicolas se perpétue à Roquebrune-sur-Argens. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/fete-de-la-saint-nicolas/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "07 75 78 47 23",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "900e30fce8cf",
-   "title": "Gospel de Noël",
-   "summary": "06 Dec 2026 Gospel de Noël Participez à un concert gospel au sein d'un lieu enchanteur, l'Eglise Saint-Pierre Saint-Paul située dans le cœur du village médiéval à Roquebrune-sur-Argens, où musique et voix humaine se marient pour créer une expérience sensorielle inoubliable. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/gospel-de-noel/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
   },
   {
    "id": "244cfad5340a",
@@ -2452,12 +2522,12 @@
    "contact_checked": true
   },
   {
-   "id": "b6c82741962e",
-   "title": "Noël dans les quartiers",
-   "summary": "05 Dec 2026 au 03 Jan 2027 Noël dans les quartiers Agay, Le Dramont, Boulouris, Place Lmartine, découvrez les animation de Noël dans les quartiers de Saint-Raphaël. Saint-Raphaël",
+   "id": "bc08bb6fb4d4",
+   "title": "Inauguration foire aux santons",
+   "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/inauguration-foire-aux-santons/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -2465,28 +2535,24 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-05",
+   "event_date": "2026-12-06",
    "published": null,
    "contact": {
-    "emails": [
-     "information@saint-raphael.com"
-    ],
+    "emails": [],
     "phones": [
-     "04 94 19 52 52",
-     "06 41 92 58 86",
-     "07 82 01 72 48"
+     "04 94 19 10 60"
     ],
     "forms": []
    },
    "mode": "evenements",
    "via": null,
    "keywords": [
-    "animation"
+    "foire"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-12-01T05:44:31+00:00",
+   "found_at": "2026-11-11T12:41:39+00:00",
    "contact_checked": true
   },
   {
@@ -2524,12 +2590,12 @@
    "contact_checked": true
   },
   {
-   "id": "ee4611fb47ce",
-   "title": "Spectacle Les Canailles",
-   "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
+   "id": "ce203c348b37",
+   "title": "Soirée années 80",
+   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -2537,12 +2603,14 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-19",
+   "event_date": "2026-12-12",
    "published": null,
    "contact": {
-    "emails": [],
+    "emails": [
+     "tourisme@frejus.fr"
+    ],
     "phones": [
-     "06 14 43 37 41",
+     "04 94 51 83 83",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -2555,7 +2623,7 @@
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-11-30T16:52:15+00:00",
+   "found_at": "2026-12-02T13:04:04+00:00",
    "contact_checked": true
   },
   {
@@ -2664,40 +2732,6 @@
    "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "bc08bb6fb4d4",
-   "title": "Inauguration foire aux santons",
-   "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/inauguration-foire-aux-santons/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "foire"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-11T12:41:39+00:00",
-   "contact_checked": true
   },
   {
    "id": "37a6017fd667",
@@ -3442,46 +3476,6 @@
    "hors_zone": null,
    "score": 55,
    "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "6e2aec29550f",
-   "title": "\"Décembre à Moustiers\" : Marché de Noël couvert ! - Office de tourisme de Moustiers-Sainte-Marie",
-   "summary": "Mardi 1 décembre 2026 à 10h Prochaines dates : 2 décembre 2026 3 décembre 2026 4 décembre 2026 5 décembre 2026 Plus d’informations Galerie de l'Ancien Presbytère – Centre village Ajouter à mon agenda Galerie de l'Ancien Presbytère OT MSM OT MSM OT MSM OT MSM Voir toutes les images \"Décembre à Moustiers\", c'est le rendez-vous de l'hiver pour des cadeaux de Noël locaux et originaux ! Du 1er au 30 décembre 2026, une expo-vente autour de l'art et artisanat local se tiendra à la Galerie de l'Ancien Presbytère : venez vous faire plaisir Pour cette nouvelle édition de Décembre à Moustiers, nous vous",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.moustiers.fr/fiche/decembre-a-moustiers-marche-de-noel-couvert/",
-   "organizer": null,
-   "city": "Moustiers-Sainte-Marie",
-   "dept": "04",
-   "lat": 43.83697,
-   "lon": 6.21711,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-01",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 92 78 06 03",
-     "04 92 74 61 64",
-     "04 92 74 67 84"
-    ],
-    "forms": [
-     "https://www.moustiers.fr/inscription-newsletter/",
-     "https://www.moustiers.fr/formulaire-contact/"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-10-21T05:39:46+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   },
