@@ -2104,5 +2104,11 @@
   "lon": 7.19849,
   "city": "Saint-Martin-du-Var",
   "dept": "06"
- }
+ },
+ "zone:ivry": null,
+ "zone:lessines": null,
+ "zone:chazelet": null,
+ "zone:landeda": null,
+ "zone:saint- tropez hotel la": null,
+ "zone:fondettes": null
 }
