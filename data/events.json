@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T04:58:04+00:00",
+ "updated": "2026-12-03T17:14:54+00:00",
  "count": 100,
- "new_count": 3,
+ "new_count": 0,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -13,7 +13,8 @@
   },
   "Recherche web": {
    "ok": true,
-   "found": 26
+   "found": 0,
+   "note": "recherche web faite le matin seulement (économise le quota)"
   },
   "Festivals PACA": {
    "ok": true,
@@ -154,48 +155,6 @@
    "lien_ok": "2026-12-03"
   },
   {
-   "id": "d400976886d8",
-   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
-   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
-   "type": "Appel à candidatures",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESYwHEIkXXgTJhe-9vJ8VKbY_dHsUemYZtptB1EpfZUREWmkiqQzBfSuuI42pgg2FRaRfuRSUTvJVz35-IU011WHvhz_wJpTyRyOTgcQ9Q3cNFpgpYo7nKlbnwiBB14IH6Gd1mHQ&gsessionid=yer5nLnad1wqHHI1wc7JwTkAmb7H1rcXq4oyd2OBile1bh7B3v_rKg",
-   "organizer": null,
-   "city": null,
-   "dept": "83",
-   "lat": 43.46,
-   "lon": 6.22,
-   "approx": true,
-   "deadline": null,
-   "event_date": "2027-09-26",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.google.com/accounts/emailsignup/"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "appel à candidatures",
-    "candidature",
-    "emplacement",
-    "exposants",
-    "food truck",
-    "food trucks",
-    "foodtruck",
-    "recherchons"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 100,
-   "found_at": "2026-12-03T04:58:04+00:00",
-   "lien_ok": "2026-12-03",
-   "contact_checked": true
-  },
-  {
    "id": "c7913201862d",
    "title": "Appel à candidatures food truck : modèle gratuit pour mairie",
    "summary": "Modèle gratuit d'appel à candidatures foodtruck pour commune et organisateur : avis, règlement, cahier des charges, formulaire. Personnalisable, export Word. Ce que contient le dossier L'avis d'appel à candidatures : le texte à publier sur votre site, au recueil des actes ou dans la presse locale. Le règlement de la consultation , en 9 articles : objet, cadre juridique, pièces à fournir, critères pondérés, calendrier, remise des dossiers, liste complémentaire. Le cahier des charges , en 13 articles : emplacements, durée, redevance d'occupation, véhicule, installations gaz et électrique, eau, d",
@@ -231,6 +190,46 @@
    "hors_zone": null,
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
+   "contact_checked": true,
+   "lien_ok": "2026-12-03"
+  },
+  {
+   "id": "d400976886d8",
+   "title": "Entre Plumes et Pages sur Instagram: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 f",
+   "summary": "41 likes, 7 comments - entreplumesetpages le November 10, 2026: \"APPEL À CANDIDATURES – FOOD TRUCKS ! Pour la deuxième édition du Salon Entre Plumes et Pages, qui se tiendra les 25 et 26 septembre 2027 à Pierrefeu-du-Var (83), nous recherchons 2 food trucks pour régaler nos visiteurs et exposants tout au long du week-end ! Deux emplacements sont disponibles : • 1 food truck entièrement autonome en électricité. • 1 food truck nécessitant un branchement électrique. Quelques informations importantes : ✦ Présence obligatoire les deux jours. ✦ Emplacement payant directement auprès de la municipalit",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.google.com/goto?url=CAESYwHEIkXXgTJhe-9vJ8VKbY_dHsUemYZtptB1EpfZUREWmkiqQzBfSuuI42pgg2FRaRfuRSUTvJVz35-IU011WHvhz_wJpTyRyOTgcQ9Q3cNFpgpYo7nKlbnwiBB14IH6Gd1mHQ&gsessionid=yer5nLnad1wqHHI1wc7JwTkAmb7H1rcXq4oyd2OBile1bh7B3v_rKg",
+   "organizer": null,
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": null,
+   "event_date": "2027-09-26",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": [
+     "https://www.google.com/accounts/emailsignup/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à candidatures",
+    "emplacement",
+    "exposants",
+    "food truck",
+    "food trucks",
+    "recherchons"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-03T04:58:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-03"
   },
@@ -1250,8 +1249,8 @@
    "hors_zone": null,
    "score": 80,
    "found_at": "2026-12-03T04:58:04+00:00",
-   "lien_ok": "2026-12-03",
-   "contact_checked": true
+   "contact_checked": true,
+   "lien_ok": "2026-12-03"
   },
   {
    "id": "48f2a9fad6a1",
@@ -1599,44 +1598,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "840fd469cfbb",
-   "title": "Appel à manifestation d’intérêt – Food truck – Site de la ville d’Aubagne",
-   "summary": "Exporter la page au format PDF (1,5Mo environ) Partager cette page Facebook LinkedIn Twitter E-mail Pour six emplacements situés sur le territoire de la Ville d’Aubagne à compter du 25 janvier 2027. Candidatures ouvertes du 30 novembre au 21 décembre 2026. Télécharger Appel à manifestation d’intérêt – Food truck PDF 2,3 Mo Télécharger",
-   "type": "Appel à candidatures",
-   "source": "Recherche web",
-   "url": "https://www.aubagne.fr/actualite/appel-a-manifestation-dinteret-food-truck/",
-   "organizer": null,
-   "city": "Aubagne",
-   "dept": "13",
-   "lat": 43.30189,
-   "lon": 5.56389,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2027-01-25",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 42 18 19 19"
-    ],
-    "forms": [
-     "https://www.aubagne.fr/newsletter-1/"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "appel à manifestation d'intérêt",
-    "food truck"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-03"
-  },
-  {
    "id": "d9f1846347c9",
    "title": "Chœur de l'Opéra de Toulon X Sacrée Musique",
    "summary": "04 Dec 2026 Chœur de l'Opéra de Toulon X Sacrée Musique Concert de Noël Fréjus",
@@ -1850,6 +1811,44 @@
    "score": 75,
    "found_at": "2026-10-26T05:42:56+00:00",
    "contact_checked": true
+  },
+  {
+   "id": "840fd469cfbb",
+   "title": "Appel à manifestation d’intérêt – Food truck – Site de la ville d’Aubagne",
+   "summary": "Exporter la page au format PDF (1,5Mo environ) Partager cette page Facebook LinkedIn Twitter E-mail Pour six emplacements situés sur le territoire de la Ville d’Aubagne à compter du 25 janvier 2027. Candidatures ouvertes du 30 novembre au 21 décembre 2026. Télécharger Appel à manifestation d’intérêt – Food truck PDF 2,3 Mo Télécharger",
+   "type": "Appel à candidatures",
+   "source": "Recherche web",
+   "url": "https://www.aubagne.fr/actualite/appel-a-manifestation-dinteret-food-truck/",
+   "organizer": null,
+   "city": "Aubagne",
+   "dept": "13",
+   "lat": 43.30189,
+   "lon": 5.56389,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-01-25",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 42 18 19 19"
+    ],
+    "forms": [
+     "https://www.aubagne.fr/newsletter-1/"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "appel à manifestation d'intérêt",
+    "food truck"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-01T05:44:31+00:00",
+   "contact_checked": true,
+   "lien_ok": "2026-12-03"
   },
   {
    "id": "e05f4ae78b4f",
