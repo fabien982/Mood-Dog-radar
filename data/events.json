@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T22:21:05+00:00",
- "count": 88,
- "new_count": 0,
+ "updated": "2026-12-07T16:56:42+00:00",
+ "count": 79,
+ "new_count": 4,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 12,
+   "found": 13,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 6 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-15 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 7 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-14 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-06"
+   "lien_ok": "2026-12-07"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-06"
+   "lien_ok": "2026-12-07"
   },
   {
    "id": "4e4177315de4",
@@ -677,6 +677,44 @@
    "contact_checked": true
   },
   {
+   "id": "243ab74460e9",
+   "title": "Noël dans les quartiers - Boulouris",
+   "summary": "13 Dec 2026 Noël dans les quartiers - Boulouris Festivités de Noël à Boulouris, en présence du Père Noël - le 13 décembre de 9h à 17h30 (vide-grenier, bar à huitres, balade en poney, chocolat, spectacle de magie à 17h30) - le 17 décembre à partir de 16h (chants de Noël, artistes de rue) Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-boulouris/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-13",
+   "published": null,
+   "contact": {
+    "emails": [
+     "information@saint-raphael.com"
+    ],
+    "phones": [
+     "04 94 19 52 52",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "festivités",
+    "vide-grenier"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 90,
+   "found_at": "2026-12-04T05:55:28+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "a2b93978dc18",
    "title": "Objet de l’occupation : 1 foodtruck",
    "summary": "Objet de l’occupation : 1 foodtruck",
@@ -713,44 +751,6 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "243ab74460e9",
-   "title": "Noël dans les quartiers - Boulouris",
-   "summary": "13 Dec 2026 Noël dans les quartiers - Boulouris Festivités de Noël à Boulouris, en présence du Père Noël - le 13 décembre de 9h à 17h30 (vide-grenier, bar à huitres, balade en poney, chocolat, spectacle de magie à 17h30) - le 17 décembre à partir de 16h (chants de Noël, artistes de rue) Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-boulouris/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [
-     "information@saint-raphael.com"
-    ],
-    "phones": [
-     "04 94 19 52 52",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "festivités",
-    "vide-grenier"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 90,
-   "found_at": "2026-12-04T05:55:28+00:00",
    "contact_checked": true
   },
   {
@@ -882,12 +882,12 @@
    "contact_checked": true
   },
   {
-   "id": "43741c8aa2f0",
-   "title": "Fréjus Urban Trail",
-   "summary": "06 Dec 2026 Fréjus Urban Trail Le Fréjus Urban trail est une expérience sportive unique qui allie course à pied et découverte du patrimoine historique de la ville. Fréjus",
+   "id": "95b8f494e3db",
+   "title": "Noël dans les quartiers - Agay",
+   "summary": "19 Dec 2026 Noël dans les quartiers - Agay À l’occasion des fêtes de Noël, Agay s’animera autour d’un après-midi festif et convivial, avec la participation des associations et commerçants du quartier. Agay",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/frejus-urban-trail-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay-4/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -895,14 +895,14 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-06",
+   "event_date": "2026-12-19",
    "published": null,
    "contact": {
     "emails": [
-     "christophe.demajean13@orange.fr"
+     "information@saint-raphael.com"
     ],
     "phones": [
-     "06 80 00 08 11",
+     "04 94 19 52 52",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -910,13 +910,12 @@
    "mode": "evenements",
    "via": null,
    "keywords": [
-    "course",
-    "trail"
+    "fêtes"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 85,
-   "found_at": "2026-12-06T14:22:36+00:00",
+   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {
@@ -1484,43 +1483,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "900e30fce8cf",
-   "title": "Gospel de Noël",
-   "summary": "06 Dec 2026 Gospel de Noël Participez à un concert gospel au sein d'un lieu enchanteur, l'Eglise Saint-Pierre Saint-Paul située dans le cœur du village médiéval à Roquebrune-sur-Argens, où musique et voix humaine se marient pour créer une expérience sensorielle inoubliable. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/gospel-de-noel/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "27b5b925c6a3",
    "title": "ARTEM 83 #21 - PAUGAM TRIO",
    "summary": "10 Dec 2026 ARTEM 83 #21 - PAUGAM TRIO L'association ARTEM 83 présente : PAUGAM TRIO en concert gratuit. Venez profiter d’un live inédit ! Saint-Raphaël",
@@ -1592,28 +1554,27 @@
    "contact_checked": true
   },
   {
-   "id": "d4bda3afd1f0",
-   "title": "Fête de la Saint-Nicolas",
-   "summary": "06 Dec 2026 Fête de la Saint-Nicolas Tradition de la nuit du premier week-end de décembre, Saint-Nicolas, sur son âne, se rend dans les maisons des enfants. La tradition Saint-Nicolas se perpétue à Roquebrune-sur-Argens. Roquebrune-sur-Argens",
+   "id": "8d4d5ec97530",
+   "title": "Concert du coeur du Sud",
+   "summary": "20 Dec 2026 Concert du coeur du Sud Les voix du Choeur du Sud résonneront au Jardin Bonaparte à l’occasion d’un concert de Noël dirigé par Jean-Luc Costa, dans une ambiance chaleureuse et festive. Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/fete-de-la-saint-nicolas/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/concert-du-coeur-du-sud-4/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
+   "city": "Saint-Raphaël",
    "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
+   "lat": 43.44268,
+   "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-06",
+   "event_date": "2026-12-20",
    "published": null,
    "contact": {
     "emails": [
-     "village@roquebrunesurargens.fr"
+     "information@saint-raphael.com"
     ],
     "phones": [
-     "04 94 19 89 89",
-     "07 75 78 47 23",
+     "04 94 19 52 52",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -1621,12 +1582,12 @@
    "mode": "evenements",
    "via": null,
    "keywords": [
-    "fête"
+    "concert"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 75,
-   "found_at": "2026-11-01T11:49:25+00:00",
+   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {
@@ -1862,76 +1823,6 @@
    "lien_ok": "2026-11-24"
   },
   {
-   "id": "993dac53cc4f",
-   "title": "Créateurices sur Instagram: \"☃️ Il est encore temps de postuler dans les marchés et boutiques de créateur·ices pour les fêtes de fin d'années. Ne tarde pas à envoyer ta candidature ! ⏰ © Photo de couverture : @oeilpapill",
-   "summary": "111 likes, 3 comments - createurices le October 20, 2026: \"☃️ Il est encore temps de postuler dans les marchés et boutiques de créateur·ices pour les fêtes de fin d'années. Ne tarde pas à envoyer ta candidature ! ⏰ © Photo de couverture : @oeilpapillon pour @roseframboise__ ✌️ 13 (Bouches-du-Rhône) Marseille 2e - Marché de Noël par Shlag Market - du 4 au 6 décembre 2026, au @docksvillage - Date limite des candidatures non connue - Plus d'infos avec 👉 @shlagmarket ✌️ 13 (Bouches-du-Rhône) Marseille 6e - Marché de Noël par Shlag Market - du 18 au 20 décembre 2026, à la @brasserie_zoumai - Date l",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESZQHEIkXXTTgXFkckZgBKHbVmVHR_QIiNNyyWgMN0pzFd2SXJVINsSYr8xQIUu90aj1gbGFgc67Q7-csj57U3fMxTwnqgXmP9Ah-H0tjj2mL9BVCovXw9S_9kvuaUCE0Z51FeEJit",
-   "organizer": null,
-   "city": "Marseille",
-   "dept": "13",
-   "lat": 43.282,
-   "lon": 5.405,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "candidature",
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-07T11:42:37+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-07"
-  },
-  {
-   "id": "6b0b6725eb10",
-   "title": "Créateurices sur Instagram: \"☃️ Il est encore temps de postuler dans les marchés et boutiques de créateur·ices pour les fêtes de fin d'années. Ne tarde pas à envoyer ta candidature ! ⏰ © Photo de couverture : @oeilpapill",
-   "summary": "107 likes, 3 comments - createurices le October 20, 2026: \"☃️ Il est encore temps de postuler dans les marchés et boutiques de créateur·ices pour les fêtes de fin d'années. Ne tarde pas à envoyer ta candidature ! ⏰ © Photo de couverture : @oeilpapillon pour @roseframboise__ ✌️ 13 (Bouches-du-Rhône) Marseille 2e - Marché de Noël par Shlag Market - du 4 au 6 décembre 2026, au @docksvillage - Date limite des candidatures non connue - Plus d'infos avec 👉 @shlagmarket ✌️ 13 (Bouches-du-Rhône) Marseille 6e - Marché de Noël par Shlag Market - du 18 au 20 décembre 2026, à la @brasserie_zoumai - Date l",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.instagram.com/p/DeyI5JFjqlb/",
-   "organizer": null,
-   "city": "Marseille",
-   "dept": "13",
-   "lat": 43.282,
-   "lon": 5.405,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": "Instagram",
-   "keywords": [
-    "candidature",
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
    "id": "2dc9f4fbbaa4",
    "title": "Fête de la musique à Aix en Provence",
    "summary": "Lundi 21 juin 2027 · Aix-en-Provence menu 21 juin 2027 Programme en préparation Fête de la musique 2027 à Aix-en-Provence programme des concerts La Fête de la musique 2027 à Aix-en-Provence aura lieu du 20 au 21 juin 2027. Découvrez les concerts à Aix-en-Provence au programme de la Fête de la musique à Aix-en-Provence avec les lieux et horaires des concerts gratuits ainsi que les infos de circulation. De nombreux artistes et groupes de musique se produiront pour l'occasion dans les rues, les bars et les lieux culturels de la ville. Parcourez également le programme de la Fête de la Musique 2027",
@@ -2038,115 +1929,6 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "153aad3e29c4",
-   "title": "Gospel de Noël",
-   "summary": "06 Dec 2026 Gospel de Noël Participez à un concert gospel au sein d'un lieu enchanteur, l'Eglise Saint-Pierre Saint-Paul située dans le cœur du village médiéval à Roquebrune-sur-Argens, où musique et voix humaine se marient pour créer une expérience sensorielle inoubliable. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/gospel-de-noel-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-25T05:38:16+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "ac34a274cd33",
-   "title": "Fête de la Saint-Nicolas",
-   "summary": "06 Dec 2026 Fête de la Saint-Nicolas Tradition de la nuit du premier week-end de décembre, Saint-Nicolas, sur son âne, se rend dans les maisons des enfants. La tradition Saint-Nicolas se perpétue à Roquebrune-sur-Argens. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/fete-de-la-saint-nicolas-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "07 75 78 47 23",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-25T05:38:16+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "4110b59cc290",
-   "title": "Marché de Noël Draguignan 2026 : dates, accès, santons",
-   "summary": "Le marché de Noël de Draguignan : santonniers, treize desserts, patinoire et fête de la glisse. Du 6 décembre 2026 au 3 janvier 2027, à confirmer. Visuel d’illustration Ouvre le 6 décembre Marché de Noël de Draguignan Le marché de Noël de Draguignan anime le boulevard Clemenceau et le centre ancien avec ses santonniers, ses treize desserts, sa patinoire et la fête de la glisse. Rendez-vous local Authentique Familial Gourmand Moyen (30 à 100 chalets) Mis à jour le 5 octobre 2026 Localisation du Marché de Noël de Draguignan Voir les marchés alentour Les points forts du Marché de Noël de Draguign",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://marches-de-noel.fr/marches/draguignan/",
-   "organizer": null,
-   "city": "Draguignan",
-   "dept": "83",
-   "lat": 43.53234,
-   "lon": 6.46034,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-14T05:39:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   },
@@ -2262,40 +2044,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "bc08bb6fb4d4",
-   "title": "Inauguration foire aux santons",
-   "summary": "06 Dec 2026 Inauguration foire aux santons Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/inauguration-foire-aux-santons/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "foire"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-11T12:41:39+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "613410980cf9",
    "title": "Tennis de table : AMSL de Fréjus VS Courbevoie",
    "summary": "11 Dec 2026 Tennis de table : AMSL de Fréjus VS Courbevoie Match de tennis de table de la Pro B, saison 2026-2027, journée 5, opposant l'AMSL Fréjus à Courbevoie. L'entrée est gratuite. Fréjus",
@@ -2330,12 +2078,12 @@
    "contact_checked": true
   },
   {
-   "id": "ce203c348b37",
-   "title": "Soirée années 80",
-   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
+   "id": "ddd3bba2e6c3",
+   "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
+   "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/le-choeur-du-sud-au-forum-de-frejus-happyhandy-4/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -2347,10 +2095,9 @@
    "published": null,
    "contact": {
     "emails": [
-     "tourisme@frejus.fr"
+     "contact@happyhandy.fr"
     ],
     "phones": [
-     "04 94 51 83 83",
      "04 94 19 10 60"
     ],
     "forms": []
@@ -2363,7 +2110,42 @@
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-12-02T13:04:04+00:00",
+   "found_at": "2026-12-07T16:56:42+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "ee4611fb47ce",
+   "title": "Spectacle Les Canailles",
+   "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-19",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "06 14 43 37 41",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {
@@ -2510,41 +2292,6 @@
    "lien_ok": "2026-11-24"
   },
   {
-   "id": "f16487c0e10e",
-   "title": "Ville de Châteaurenard",
-   "summary": "🎄 𝗟𝗮 𝗺𝗮𝗴𝗶𝗲 𝗱𝗲 𝗡𝗼𝗲̈𝗹 𝗮𝗿𝗿𝗶𝘃𝗲 𝗮̀ 𝗖𝗵𝗮̂𝘁𝗲𝗮𝘂𝗿𝗲𝗻𝗮𝗿𝗱 ! Rendez-vous les 4, 5 et 6 décembre 2026 pour le traditionnel Marché de Noël et la Foire aux santons ! Trois jours de festivités, de féerie et de...",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAES1AQBxCJF1-hs5j_cNHNPuKdgUDZdyaqGK5JGhOBiGqOCY4ZKKVYeMOpuHtRkbuW4ObkhT3dnbVQvsZTKRWxLeCOh-o6lnl3eB3z_BA3Xy5UzuYeXtMt_HsCMjRGMhTe3up_lcMXgxAqvljeVBsMvK0QRJiaWkaUifEccCfbIczlbluf42PJ1V14nGCH-gePXCP-8_Cp-2yfG3s7HDsxBK0FRvoaJ6jtyU8YuQPeRZZ0VxgvIWV-SnNomAjB2mqi5I5CK0LRmBzV8dM_mruzj6RbQfv2dXHHJIYVefqVHoZPUqYyiezkBnyKsYKhjZneo_n1nuGlFOr9yWPo8EOvTdwmKw1YIyRzJQNEyy4OK366eiH-oNIVJqb9yyV_WqjxbHwYM8nkaOkVB9OcKtHfBLev1Fn4Z7ebxsJn4q4HjGY5YCM5Sqw7kG9fdRlWAfb-CubaScqeS2v3knJfqu-HyLW8ShlrM8wIX1480pbT5_5BTl5wHfmyetvAl7MvRheafvcPrK7LKrGj-BT0pC5oPwp7kj5xiwVS8T2Ad1iFcwic_lLaye6Al-IS44hcDdElEV9YqwdYMRhik-v0Z5bAdTonsJI7WT50t6asYRlreuP-cU6kefE549jfFeXUfJG19Ljx3tTGL_9eZRj_ivgRcl6ORVW3vWuMbCNi3W5PEw0FysyCXQgRYJSBERaKe18BmuydQ62vRVSE2ySDgh6I49EboMaow4W4hvJDIlcf663TIsUZO4DcW3ekdGBwqhDSf2T7rKcCKJmqdmf0-rdodnfwggp9qnQ&gsessionid=xYb3LdOJ1tDoAuXlUfSqlwcQm1ELQyU3hJmAMeU7BJhehU0edyuwAQ",
-   "organizer": null,
-   "city": "Châteaurenard",
-   "dept": "13",
-   "lat": 43.8812,
-   "lon": 4.83364,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "festivités",
-    "foire",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
    "id": "099aec8d0d51",
    "title": "L'enquête magique des lutins",
    "summary": "23 Dec 2026 L'enquête magique des lutins Le 23 décembre à 14h30, partez en famille à la chasse aux énigmes de Noël dans le village médiéval de Roquebrune-sur-Argens et sauvez la magie des fêtes ! Roquebrune-sur-Argens",
@@ -2580,47 +2327,6 @@
    "score": 70,
    "found_at": "2026-11-01T11:49:25+00:00",
    "contact_checked": true
-  },
-  {
-   "id": "1b232e787372",
-   "title": "Marché de Noël",
-   "summary": "Marché événementiel date_range 06 Décembre 2026 (10:00) room Correns 83570 France account_balance_wallet Gratuit Organisateur : - Marché de Noël organisé le dimanche 06 décembre 2026 par le comité des fêtes de Correns de 10h00 à 18h00 suivi du feu d'artifice . Coordonnées du lieu Lieu La Place Adresse Place Général de Gaulle 83570 Correns Téléphone +33 4 96 17 57 26 Adresse email - Site Internet - Signaler une erreur sur ce lieu × Contacter l'organisateur de l'événement Le message a bien été envoyé à son destinataire. Merci. × Contacter le lieu La Place Le message a bien été envoyé à son desti",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.correns.fr/fr/ev/1870481/1995671/marche-de-noel-159",
-   "organizer": null,
-   "city": "Carcès",
-   "dept": "83",
-   "lat": 43.47032,
-   "lon": 6.18124,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "mairie@correns.fr"
-    ],
-    "phones": [
-     "04 96 17 57 26",
-     "04 94 37 21 95"
-    ],
-    "forms": [
-     "https://www.correns.fr/fr/rb/1818559/formulaires-7"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-10-07T05:29:12+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
   },
   {
    "id": "40499ad22c7b",
@@ -3183,44 +2889,6 @@
    "hors_zone": null,
    "score": 55,
    "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "ba6d3aecf6e0",
-   "title": "Marché de Noël - GOLFE SAINT TROPEZ",
-   "summary": "Le marché de Noël se tient au Château Saint-Maur, 535 route de Collobrières, 83310 Cogolin, du samedi 5 au dimanche 6 décembre 2026. Des artisans... Marché de Noël Date et heure 05-12-26 @ 10:00 ⇒ 06-12-26 @ 17:00 Commune Cogolin 535 route de Collobrières, 83310 Cogolin 📍 Voir sur la carte Catégorie d'événement Marchés & Brocantes Le marché de Noël se tient au Château Saint-Maur, 535 route de Collobrières, 83310 Cogolin, du samedi 5 au dimanche 6 décembre 2026. Des artisans et commerçants locaux proposent leurs créations et des idées cadeaux. Du vin chaud est disponible sur place. L’événement",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://golfe-saint-tropez.com/evenement/cogolin/marche-de-noel/",
-   "organizer": null,
-   "city": "Cogolin",
-   "dept": "83",
-   "lat": 43.25117,
-   "lon": 6.53876,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-06",
-   "published": null,
-   "contact": {
-    "emails": [
-     "chateausaintmaur@zannier.com"
-    ],
-    "phones": [],
-    "forms": [
-     "https://golfe-saint-tropez.com/formulaire-de-contact-golfe-saint-tropez-com/",
-     "https://golfe-saint-tropez.com/formulaire-de-proposition-dun-evenement-dans-le-golfe-de-saint-tropez/"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-10-07T05:29:12+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   },
