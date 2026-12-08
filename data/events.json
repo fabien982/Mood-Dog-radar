@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-07T16:56:42+00:00",
+ "updated": "2026-12-08T04:18:20+00:00",
  "count": 79,
- "new_count": 4,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 11
+   "found": 10
   },
   "Alertes Google": {
    "ok": true,
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 13,
+   "found": 14,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 7 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-14 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 8 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-13 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-07"
+   "lien_ok": "2026-12-08"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-07"
+   "lien_ok": "2026-12-08"
   },
   {
    "id": "4e4177315de4",
@@ -751,38 +751,6 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "f77555a55a73",
-   "title": "TRAVAUX DE RESTAURATION DU CLOS COUVERT, ASSAINISSEMENT ET RESTAURATION DES INTERIEURS DE L'EGLISE DE LA MADELEINE SISE A AIX-EN-PROVENCE (13LOTS)",
-   "summary": "Avis de marché. Electricité (travaux), Maçonnerie, Voirie et réseaux divers, Plomberie (travaux), Charpente",
-   "type": "Marché public",
-   "source": "BOAMP",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-105760",
-   "organizer": "Mairie d'Aix-en-Provence",
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": "2026-12-07",
-   "event_date": null,
-   "published": "2026-11-01",
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "restauration"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-11-01T11:49:25+00:00",
    "contact_checked": true
   },
   {
@@ -2111,6 +2079,43 @@
    "hors_zone": null,
    "score": 70,
    "found_at": "2026-12-07T16:56:42+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "ce203c348b37",
+   "title": "Soirée années 80",
+   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-12",
+   "published": null,
+   "contact": {
+    "emails": [
+     "tourisme@frejus.fr"
+    ],
+    "phones": [
+     "04 94 51 83 83",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-08T04:18:20+00:00",
    "contact_checked": true
   },
   {
