@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-08T16:39:53+00:00",
- "count": 79,
+ "updated": "2026-12-09T01:16:54+00:00",
+ "count": 77,
  "new_count": 0,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 10
+   "found": 6
   },
   "Alertes Google": {
    "ok": true,
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 8 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-13 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 9 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-12 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-08"
+   "lien_ok": "2026-12-09"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-08"
+   "lien_ok": "2026-12-09"
   },
   {
    "id": "4e4177315de4",
@@ -750,38 +750,6 @@
    "fiable": true,
    "hors_zone": null,
    "score": 90,
-   "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "91132d510dc3",
-   "title": "Convention d’autorisation d’occupation temporaire du domaine public pour l’exploitation de l’espace restauration de la piscine Altitude 500 à Grasse",
-   "summary": "Avis de marché. Repas, traiteur",
-   "type": "Marché public",
-   "source": "BOAMP",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-104478",
-   "organizer": "Communauté d'Agglomération du Pays de Grasse (06)",
-   "city": "Grasse",
-   "dept": "06",
-   "lat": 43.65406,
-   "lon": 6.93776,
-   "approx": false,
-   "deadline": "2026-12-08",
-   "event_date": null,
-   "published": "2026-10-28",
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "restauration"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 85,
    "found_at": "2026-10-28T14:05:03+00:00",
    "contact_checked": true
   },
@@ -1702,44 +1670,6 @@
     ],
     "forms": [
      "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=83&list=1"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "ad2f5177be9f",
-   "title": "Marché de Noël - École maternelle Roger Delagnes Saintes-Maries-de-la-Mer 2026 - dates, horaires, ouverture, programme",
-   "summary": "Marché de Noël, le 8 décembre 2026, à Saintes-Maries-de-la-Mer (Bouches du Rhône) - horaires, tarifs, renseignements. Le 8 décembre : Marché de Noël et tombola. présence du Père Noël vente d'objets faits par les enfants vente de Saintes-Maries-de-la-Mer Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-êtr",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESpgEBxCJF16mHvz0rd_vV6brpYxfEEZgUQy0u_binDV1C9P-iMGu3XxAl3TQ4GjJGqXHqzc9Y838Iw3hAiwFfMe0GKcss8sG6HZMWl-lsmA9j1bPpTLidtB5M8Lg1z8U8v7roRBfUxp5IDHjEqoptglJYGyiIGGAoonMxHSkQddQKrakjp4de5KmBCFGbKDybgExkJxXjGgFs40DSp6H8ucMknDCsRffk&gsessionid=kSBgBmPDLfo-mzLLzyeEnVmfOkk0X10TIsetK4wRl9nCSOP0Gf2wlA",
-   "organizer": null,
-   "city": "Saintes-Maries-de-la-Mer",
-   "dept": "13",
-   "lat": 43.48959,
-   "lon": 4.40343,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-08",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 90 97 80 05"
-    ],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=13&list=1"
     ]
    },
    "mode": "evenements",
