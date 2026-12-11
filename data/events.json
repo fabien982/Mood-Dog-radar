@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:35:16+00:00",
+ "updated": "2026-12-11T21:55:53+00:00",
  "count": 77,
  "new_count": 0,
  "sources": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
+   "note": "recherche web faite le matin seulement (économise le quota)"
   },
   "Festivals PACA": {
    "ok": true,
