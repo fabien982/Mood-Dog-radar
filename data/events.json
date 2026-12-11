@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-10T20:50:25+00:00",
- "count": 79,
+ "updated": "2026-12-11T07:35:16+00:00",
+ "count": 77,
  "new_count": 0,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 6
+   "found": 2
   },
   "Alertes Google": {
    "ok": true,
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 10 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-11 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 11 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-10 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-10"
+   "lien_ok": "2026-12-11"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-10"
+   "lien_ok": "2026-12-11"
   },
   {
    "id": "4e4177315de4",
@@ -751,38 +751,6 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "f994fd34e14c",
-   "title": "Convention de mise à disposition ponctuelle du domaine public pour l'exploitation d'une activité de restauration mobile de type food-truck sur le campus Trotabas d'Université Cote",
-   "summary": "Avis de marché. Prestations de services",
-   "type": "Marché public",
-   "source": "BOAMP",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112651",
-   "organizer": "Université Côte d'Azur",
-   "city": null,
-   "dept": "06",
-   "lat": 43.94,
-   "lon": 7.18,
-   "approx": true,
-   "deadline": "2026-12-10",
-   "event_date": null,
-   "published": "2026-11-19",
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "food-truck"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-11-19T22:39:22+00:00",
    "contact_checked": true
   },
   {
@@ -1417,41 +1385,6 @@
    "found_at": "2026-09-30T10:17:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "27b5b925c6a3",
-   "title": "ARTEM 83 #21 - PAUGAM TRIO",
-   "summary": "10 Dec 2026 ARTEM 83 #21 - PAUGAM TRIO L'association ARTEM 83 présente : PAUGAM TRIO en concert gratuit. Venez profiter d’un live inédit ! Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/artem-83-21-paugam-trio-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-10",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "06 12 42 87 34",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true
   },
   {
    "id": "fa535172c79a",
