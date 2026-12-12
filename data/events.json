@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T21:55:53+00:00",
- "count": 77,
+ "updated": "2026-12-12T07:39:35+00:00",
+ "count": 74,
  "new_count": 0,
  "sources": {
   "BOAMP": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 15,
+   "found": 13,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 11 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-10 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 12 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-9 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-11"
+   "lien_ok": "2026-12-12"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-11"
+   "lien_ok": "2026-12-12"
   },
   {
    "id": "4e4177315de4",
@@ -642,41 +642,6 @@
    "lien_ok": "page source"
   },
   {
-   "id": "58a387640868",
-   "title": "Sacrée musique : Chœur d’enfants – Grand concert de Noël",
-   "summary": "11 Dec 2026 Sacrée musique : Chœur d’enfants – Grand concert de Noël Soixante voix d’enfants angéliques entonneront les plus beaux chants de Noël à Fréjus… Une soirée qui promet de vous émerveiller ! Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/sacree-musique-choeur-denfants-grand-concert-de-noel/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 90,
-   "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "243ab74460e9",
    "title": "Noël dans les quartiers - Boulouris",
    "summary": "13 Dec 2026 Noël dans les quartiers - Boulouris Festivités de Noël à Boulouris, en présence du Père Noël - le 13 décembre de 9h à 17h30 (vide-grenier, bar à huitres, balade en poney, chocolat, spectacle de magie à 17h30) - le 17 décembre à partir de 16h (chants de Noël, artistes de rue) Saint-Raphaël",
@@ -820,6 +785,43 @@
    "hors_zone": null,
    "score": 85,
    "found_at": "2026-12-07T16:56:42+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "099aec8d0d51",
+   "title": "L'enquête magique des lutins",
+   "summary": "23 Dec 2026 L'enquête magique des lutins Le 23 décembre à 14h30, partez en famille à la chasse aux énigmes de Noël dans le village médiéval de Roquebrune-sur-Argens et sauvez la magie des fêtes ! Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/lenquete-magique-des-lutins/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-23",
+   "published": null,
+   "contact": {
+    "emails": [
+     "village@roquebrunesurargens.fr"
+    ],
+    "phones": [
+     "04 94 19 89 89",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-11-01T11:49:25+00:00",
    "contact_checked": true
   },
   {
@@ -1387,42 +1389,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "fa535172c79a",
-   "title": "Chœur d'enfants X Sacrée Musique",
-   "summary": "11 Dec 2026 Chœur d'enfants X Sacrée Musique Une nouvelle date à marquer d'une pierre blanche dans la Saison Musicale : pour ce deuxième concert de Noël à la Cathédrale, découvrez la Maîtrise Sainte-Philomène de Haguenau, lauréate du très prestigieux Prix Liliane Bettencourt pour le chant choral. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/choeur-denfants-x-sacree-musique-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [
-     "billetterie@sacreemusique.fr"
-    ],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-26T05:42:56+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "97f823eeb236",
    "title": "Ciné concert : Cinéma le Lido Saint-Raphaël",
    "summary": "13 Dec 2026 Ciné concert : Cinéma le Lido Saint-Raphaël Concert de Quentin Pradel et projection du film « Everybody digs Bill Evans » Saint-Raphaël",
@@ -1945,40 +1911,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "613410980cf9",
-   "title": "Tennis de table : AMSL de Fréjus VS Courbevoie",
-   "summary": "11 Dec 2026 Tennis de table : AMSL de Fréjus VS Courbevoie Match de tennis de table de la Pro B, saison 2026-2027, journée 5, opposant l'AMSL Fréjus à Courbevoie. L'entrée est gratuite. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/tennis-de-table-amsl-de-frejus-vs-courbevoie-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-11",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "journée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-23T15:56:15+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "ddd3bba2e6c3",
    "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
    "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
@@ -2228,43 +2160,6 @@
    "found_at": "2026-11-24T02:09:42+00:00",
    "contact_checked": true,
    "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "099aec8d0d51",
-   "title": "L'enquête magique des lutins",
-   "summary": "23 Dec 2026 L'enquête magique des lutins Le 23 décembre à 14h30, partez en famille à la chasse aux énigmes de Noël dans le village médiéval de Roquebrune-sur-Argens et sauvez la magie des fêtes ! Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/lenquete-magique-des-lutins/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-23",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
   },
   {
    "id": "40499ad22c7b",
