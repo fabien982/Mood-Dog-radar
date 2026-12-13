@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:42:12+00:00",
- "count": 74,
+ "updated": "2026-12-13T05:55:40+00:00",
+ "count": 67,
  "new_count": 0,
  "sources": {
   "BOAMP": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 13,
+   "found": 11,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 12 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-9 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 13 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-8 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-12"
+   "lien_ok": "2026-12-13"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-12"
+   "lien_ok": "2026-12-13"
   },
   {
    "id": "4e4177315de4",
@@ -1574,47 +1574,6 @@
    "lien_ok": "2026-12-01"
   },
   {
-   "id": "ebbd653a53ad",
-   "title": "Samedi 12 décembre 2026 - Marché de Noël et Téléthon à Saint-Martin-du-Var",
-   "summary": "Le Comité des Fêtes, l’Association des Parents d’Elèves et la Municipalité vous invitent au MARCHE DE NOËL et au TELEHON Le samedi 12 décembre 2026 à partir de 10h sur la place du village. De nombreux exposants vous attendront : stands, chorale, photos avec le père Noël, tombola, buvette sur place et Samedi 12 décembre 2026 – Marché de Noël et Téléthon à Saint-Martin-du-Var Le Comité des Fêtes , l’Association des Parents d’Elèves et la Municipalité vous invitent au MARCHE DE NOËL et au TELEHON Le samedi 12 décembre 2026 à partir de 10h sur la place du village. De nombreux exposants vous attend",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESgQEBxCJF1w36QV33rFvMQkv-7MUxiknmnSvUau2QD_g6DBgXT8IN7XX2B_WVWESeDldt38SDUVjce_auRbFgnfLBbdzoFQtTlDgjOd-_EgWCDjDCMdeWQbges3IYExsOVCQHkmw9N2YqYGEDUFMEox88De16z03i_7MLBslbn4V9vAU&gsessionid=807-wdm4L_9Lhqzx3pE_-etMCeYKLsnGZYV2PaKkGmE2OmxWoxrRbQ",
-   "organizer": null,
-   "city": "Saint-Martin-du-Var",
-   "dept": "06",
-   "lat": 43.81696,
-   "lon": 7.19849,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "urba@saintmartinduvar.fr"
-    ],
-    "phones": [
-     "04 92 08 21 40",
-     "04 92 08 21 50",
-     "04 92 08 21 59"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "exposants",
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
    "id": "244cfad5340a",
    "title": "Concert Concert de Noël: Vivaldi les 4 saisons à Fréjus 2026 - Basilique Notre Dame De La Victoire Saint-Raphaël : places, billetterie, dates, réservations...",
    "summary": "Concerts de Noël / du Nouvel An, le 30 décembre 2026, Basilique Notre Dame De La Victoire, eglise, à Saint-Raphaël (Var) - horaires, tarifs, renseignements. Programme : Antonio Vivaldi : Les Quatre Saisons Corelli : Concerto pour la Nuit de Fréjus Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gast",
@@ -1911,79 +1870,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "ddd3bba2e6c3",
-   "title": "Le Chœur du Sud au Forum de Fréjus – Happy’Handy",
-   "summary": "12 Dec 2026 Le Chœur du Sud au Forum de Fréjus – Happy’Handy Happy’Handy vous donne rendez-vous au Théâtre Le Forum de Fréjus pour une grande soirée musicale et solidaire avec Le Chœur du Sud, dirigé par le chef Jean-Luc Costa, et trois artistes invités. Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/le-choeur-du-sud-au-forum-de-frejus-happyhandy-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "contact@happyhandy.fr"
-    ],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-07T16:56:42+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "ce203c348b37",
-   "title": "Soirée années 80",
-   "summary": "12 Dec 2026 Soirée années 80 Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/soiree-annees-80/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
-    "phones": [
-     "04 94 51 83 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-08T04:18:20+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "ee4611fb47ce",
    "title": "Spectacle Les Canailles",
    "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
@@ -2056,42 +1942,6 @@
    "lien_ok": "2026-12-01"
   },
   {
-   "id": "bc7af0266ead",
-   "title": "Marché de Noël",
-   "summary": "Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans et créateurs vous feront découvrir leurs créations, objets originaux, décorations et petites merveilles à offrir ou à s'offrir. Marché de Noël Fêtes et manifestations Noël 83120 Le Plan de la Tour J’y vais en train Le 12 décembre 2026 Le Plan de la Tour Entrée libre. Retour | / Marché de Noël Marché de Noël 83120 Le Plan de la Tour J’y vais en train +33 (0)6 07 53 22 88 Présentation Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAEScAHEIkXXFb82_LCTAjsAvkmJ0nDSzP-fiZzv8wJqjtC4ENTAPm8H5IOBCV5K6lZqCICBZoONvPvKit9GJaeqbv5qzYeDID7m9-QqaM_rOSXXnCNWotLQ2p9-6MShfdmcMYfLK_OkLqq57kxpPChvUFg&gsessionid=PYMYvdM_1wD8u9s_MbaGYbNG2fN5D0mvkuVPfBx7w8mwmPZTx1sQbg",
-   "organizer": null,
-   "city": "Sainte-Maxime",
-   "dept": "83",
-   "lat": 43.31927,
-   "lon": 6.63529,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "dsery@golfe-sainttropez.fr"
-    ],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
    "id": "d0b77daa6481",
    "title": "Marché de Noël Salon-de-Provence 2026 : dates, accès",
    "summary": "Marché de Noël de Salon-de-Provence place Morgan : chalets gourmands, grande roue, santons et treize desserts. Gratuit, du 28 novembre au 30 décembre 2026. Marché de Noël de Salon-de-Provence Le marché de Noël de Salon-de-Provence, la Magie de Noël, réunit ses chalets gourmands place Morgan, une grande roue de 36 m et la foire aux santons. Du 28 novembre au 30 décembre 2026. Visuel d’illustration Ouvert · jusqu’au 30 déc. Sortie à la journée Authentique Familial Gourmand Moyen (30 à 100 chalets) Mis à jour le 27 novembre 2026 Où dormir près du Marché de Noël de Salon-de-Provence Hôtels, appart",
@@ -2124,42 +1974,6 @@
    "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "37a6017fd667",
-   "title": "Marché de Noël",
-   "summary": "Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans et créateurs vous feront découvrir leurs créations, objets originaux, décorations et petites merveilles à offrir ou à s'offrir. Marché de Noël Fêtes et manifestations Noël 83120 Le Plan de la Tour J’y vais en train Le 12 décembre 2026 Le Plan de la Tour Entrée libre. Retour | / Marché de Noël Marché de Noël 83120 Le Plan de la Tour J’y vais en train +33 (0)6 07 53 22 88 Présentation Des idées cadeaux uniques, du fait-main, de belles découvertes pour préparer les fêtes autrement. Artisans",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAEScQHEIkXXYdNg6F_h-YV0R5FcxEhD6szMGSucATCQuHBzi5KuOTv9ZhhRuiSPWT6VzZ6FNM-WdY8IS_fT19kIpbY4wWx4h4BqNwtav1BZBtjSvtraNDORC5yYgw9Sj5ZTeDK7LbXnBjtDsll3meqf9_EJ&gsessionid=tsiEKpMjCAVQsLveXSUvKYrfME_DHgx2Tf91LnVh0OwK-oVZass-LQ",
-   "organizer": null,
-   "city": "Sainte-Maxime",
-   "dept": "83",
-   "lat": 43.31927,
-   "lon": 6.63529,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "dsery@golfe-sainttropez.fr"
-    ],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
   },
   {
    "id": "40499ad22c7b",
@@ -2395,44 +2209,6 @@
     "phones": [
      "04 94 51 83 83",
      "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "86e23a1d2981",
-   "title": "Gospel sur le village de Noël | Fête locale Ramatuelle | Golfe de Saint-Tropez Destination",
-   "summary": "Musique sur le village de Noël avec Universoul, un quartet de Gospel Retour à la liste Ramatuelle Samedi 12 décembre 2026 de 19h à 21h (Sous réserve de conditions météo favorables) Ajouter à mon agenda Musique sur le village de Noël avec Universoul, un quartet de Gospel Activités %% prestaItem.prestaVO.regiondo.duration_values_display %% %% prestaItem.prestaVO.regiondo.duration_type_display %% A part. de %% prestaItem.prestaVO.regiondo.base_price_display %% € %% prestaItem.prestaVO.regiondo.original_price_display %%€ A part. de %% formatRegiondoPrix(prestaItem.prestaVO.donneesPrivees.regiondo_",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESxAEBxCJF1wxDDwDkSjt9AGGQ4QrD0Yk3C3cFVjpssOHPDxds9AJjMwW0zh6X1g6sUKE6epwJDzVx_1o9e1rpvQGzwWm7Pt-FkNyj0yp_5dafsPn_ROJzE6Vl90eSYfCoqFqChBmBOtpP8pACtJvGC-V1Sj3G8ghjNqg-fgAKDit981gIw0Do1plvcxYWUKkyMbpWqR2XbwGDn0RBPVZ_vNFpTtdpIoMyjM44-CQec0Cfzi3bTwE4DaO18CmJcKuml_OcLCuw&gsessionid=nh4yq6mcMCCg4u-ZF-6xz0a9ZEmuF5MHLud3-05VxmUKf1JNh1tGMQ",
-   "organizer": null,
-   "city": "Saint-Tropez",
-   "dept": "83",
-   "lat": 43.26495,
-   "lon": 6.65812,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [
-     "info@mairie-ramatuelle.fr",
-     "info@visitgolfe.com"
-    ],
-    "phones": [
-     "04 98 12 66 66"
     ],
     "forms": []
    },
@@ -2757,41 +2533,6 @@
    "hors_zone": null,
    "score": 55,
    "found_at": "2026-09-30T10:17:04+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "168c86c37e54",
-   "title": "LES BONS PLANS DU 06 | 🌟 Candidature ouverte – Marché de Noël - Villars-sur-Var 🌟 | Facebook",
-   "summary": "🌟 Candidature ouverte – Marché de Noël - Villars-sur-Var 🌟 📅 Date : Samedi 12 dècembre 2026 ⏰ Horaires : De 9h00 à 17h00 📍 Lieu : Place Louis Robini Artisans, créateurs, producteurs et exposants,...",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.facebook.com/groups/1636331596496543/posts/28166768149692860/",
-   "organizer": null,
-   "city": null,
-   "dept": null,
-   "lat": null,
-   "lon": null,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-12",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": "Facebook",
-   "keywords": [
-    "candidature",
-    "exposants",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-10-14T05:39:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   }
