@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T19:53:43+00:00",
- "count": 67,
+ "updated": "2026-12-14T05:38:17+00:00",
+ "count": 62,
  "new_count": 0,
  "sources": {
   "BOAMP": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 11,
+   "found": 10,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 13 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-8 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 14 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-7 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-13"
+   "lien_ok": "2026-12-14"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-13"
+   "lien_ok": "2026-12-14"
   },
   {
    "id": "4e4177315de4",
@@ -644,7 +644,7 @@
   {
    "id": "243ab74460e9",
    "title": "Noël dans les quartiers - Boulouris",
-   "summary": "13 Dec 2026 Noël dans les quartiers - Boulouris Festivités de Noël à Boulouris, en présence du Père Noël - le 13 décembre de 9h à 17h30 (vide-grenier, bar à huitres, balade en poney, chocolat, spectacle de magie à 17h30) - le 17 décembre à partir de 16h (chants de Noël, artistes de rue) Saint-Raphaël",
+   "summary": "17 Dec 2026 Noël dans les quartiers - Boulouris Festivités de Noël à Boulouris, en présence du Père Noël - le 13 décembre de 9h à 17h30 (vide-grenier, bar à huitres, balade en poney, chocolat, spectacle de magie à 17h30) - le 17 décembre à partir de 16h (chants de Noël, artistes de rue) Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
    "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-boulouris/",
@@ -655,7 +655,7 @@
    "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": "2026-12-13",
+   "event_date": "2026-12-17",
    "published": null,
    "contact": {
     "emails": [
@@ -1389,41 +1389,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "97f823eeb236",
-   "title": "Ciné concert : Cinéma le Lido Saint-Raphaël",
-   "summary": "13 Dec 2026 Ciné concert : Cinéma le Lido Saint-Raphaël Concert de Quentin Pradel et projection du film « Everybody digs Bill Evans » Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/cine-concert-cinema-le-lido-saint-raphael-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "06 19 13 23 04",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-10T05:40:34+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "a4737cea7050",
    "title": "SPERÁ - Chants et Musique Corses",
    "summary": "18 Dec 2026 SPERÁ - Chants et Musique Corses Retrouvez le groupe SPERÁ pour une immersion totale en Corse avec un concert poétique et festif. Saint-Raphaël",
@@ -1721,83 +1686,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "de0111cd3815",
-   "title": "Marché de Noël Saint-Étienne-de-Tinée 2026 - dates, horaires, ouverture, programme",
-   "summary": "Marché de Noël, du 11 décembre au 13 décembre 2026, à Saint-Étienne-de-Tinée (Alpes-Maritimes) - horaires, tarifs, renseignements. Vivez la magie de Noël à Saint-Étienne-de-Tinée ! Un marché de Noël en montagne, au cœur du village, est Saint-Étienne-de-Tinée Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gastrono",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.jds.fr/manifestations/marche-de-noel/marche-de-noel-1814881_A",
-   "organizer": null,
-   "city": "Saint-Étienne-de-Tinée",
-   "dept": "06",
-   "lat": 44.24224,
-   "lon": 6.93803,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 93 02 41 96"
-    ],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=06&list=1"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "cbe75a879754",
-   "title": "Marché de Noël : Fête - Tradition à Bras (13 dec 2026)",
-   "summary": "Marché de Noël : Fête - Tradition à Bras en Provence Verte &Verdon dans le centre-Var, proche Aix-en-Provence, Marseille, le Verdon, le bord de mer. Toggle navigation Bras Tourisme Où sortir Agenda Restaurants Salons de Thé / Bars Que faire A voir dans Le village Lac, rivière, site naturel Patrimoine Activités et Loisirs Itinéraires de randonnée Vin et Terroir Artisanat Artiste Où dormir Locations vacances Campings, Villages vacances Chambres d'hôtes Hôtels Gîtes de groupes Aux alentours 43 villages typiques Le Verdon Le Centre-Var Proche Aix-Marseille Proche bord de mer Où sortir A Bras Agend",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.la-provence-verte.net/ot_bras/manifestation-marche-de-noel_8023941.html",
-   "organizer": null,
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [
-     "secretariat@mairie-bras.fr"
-    ],
-    "phones": [
-     "04 94 23 37 40",
-     "04 94 72 04 21"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-10-21T05:39:46+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
    "id": "4e9869761f81",
    "title": "Corso de la Lavande",
    "summary": "Prochain Corso de la Lavande du 30 juillet au 3 Août 2027. Chaque année 20 à 25000 personnes par jour viennent prendre part à la manifestation. L'accès y est libre et gratuit, c'est une fête populaire accessible à tous. Le Corso c'est : -Une douzaine de structures de crépon et de lavande -Une douzaine de groupes et musiques internationaux -des dizaines de milliers de bourses de lavandes distribuées aux spectateurs -des animations durant 5 jours -une fête foraine avec plus de 150 métiers, -des feux d'artifices d'une grande qualité. Le Corso est la plus importante manifestation de la ville, il c",
@@ -1974,40 +1862,6 @@
    "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "40499ad22c7b",
-   "title": "Commune de Rocbaron sur Instagram: \"La commune de Rocbaron ouvre les candidatures pour son Marché de Noël du dimanche 13 décembre 2026, et on promet que l'ambiance sera au rendez-vous 🎶✨ 📋 Pour postuler, envoyez votre do",
-   "summary": "30 likes, 0 comments - commune_de_rocbaron le September 19, 2026: \"La commune de Rocbaron ouvre les candidatures pour son Marché de Noël du dimanche 13 décembre 2026, et on promet que l'ambiance sera au rendez-vous 🎶✨ 📋 Pour postuler, envoyez votre dossier avant le 4 octobre à : fetes@mairie-rocbaron.fr En joignant : — Le descriptif de votre activité et de vos produits — Votre K-BIS — Votre attestation d'assurance RC en cours de validité — Le métrage de stand souhaité Au plaisir de vous lire… et de vous accueillir en décembre ! 🌟\".",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.instagram.com/reel/DdeZGPxCDVL/",
-   "organizer": null,
-   "city": "Rocbaron",
-   "dept": "83",
-   "lat": 43.31145,
-   "lon": 6.07441,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": "Instagram",
-   "keywords": [
-    "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-09-30T10:17:04+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
   },
   {
    "id": "1f9a10df8776",
@@ -2326,42 +2180,6 @@
    "hors_zone": null,
    "score": 60,
    "found_at": "2026-10-21T05:39:46+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "2c5e7a5612e2",
-   "title": "Marché de Noël - Port-de-Bouc (13)",
-   "summary": "10h - 20h Marché de Noël de la Ville de Port de Bouc Du 11 au 13 Décembre 2026 Cours Landrivon Marché artisanal, food-trucks, animations, feu d'artifice etc... Retour | Provence-Alpes-Côte d'Azur > Bouches du Rhône > Port-de-Bouc Déc. 11 Vendredi 11 Décembre 2026 Voir toutes les dates Port-de-Bouc (13) Marché de Noël Partager Infos Accès Exposants Contact Dates Informations générales Événement annuel 10h - 20h Entrée gratuite 50 exposants attendus Marché de Noël de la Ville de Port de Bouc Du 11 au 13 Décembre 2026 Cours Landrivon Marché artisanal, food-trucks, animations, feu d'artifice etc..",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://noel.org/evenement/1028626",
-   "organizer": null,
-   "city": null,
-   "dept": "13",
-   "lat": 43.54,
-   "lon": 5.09,
-   "approx": true,
-   "deadline": null,
-   "event_date": "2026-12-13",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://assets.agenda.org/pdf/6ab4d4b8-da8e-251a-a6cf-a49b25826e1c.pdf"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "exposants",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-09-30T10:17:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   },
