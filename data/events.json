@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T22:31:09+00:00",
+ "updated": "2026-12-15T11:58:42+00:00",
  "count": 62,
- "new_count": 0,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 2
+   "found": 1
   },
   "Alertes Google": {
    "ok": true,
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 10,
+   "found": 11,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 14 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-7 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 15 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-6 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-14"
+   "lien_ok": "2026-12-15"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-14"
+   "lien_ok": "2026-12-15"
   },
   {
    "id": "4e4177315de4",
@@ -716,38 +716,6 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "01c0cc24ca31",
-   "title": "TRAVAUX DE RESTAURATION DU CLOS COUVERT, ASSAINISSEMENT ET RESTAURATION DES INTERIEURS DE L'EGLISE DE LA MADELEINE SISE A AIX-EN-PROVENCE (13LOTS)",
-   "summary": "Avis de marché. Electricité (travaux), Maçonnerie, Voirie et réseaux divers, Plomberie (travaux), Charpente",
-   "type": "Marché public",
-   "source": "BOAMP",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115869",
-   "organizer": "Mairie d'Aix-en-Provence",
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": "2026-12-14",
-   "event_date": null,
-   "published": "2026-12-02",
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "restauration"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-12-02T13:04:04+00:00",
    "contact_checked": true
   },
   {
@@ -1790,6 +1758,41 @@
    "hors_zone": null,
    "score": 70,
    "found_at": "2026-12-07T16:56:42+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "3d931836f306",
+   "title": "Noël en famille, les ados partent en vrille",
+   "summary": "28 Dec 2026 Noël en famille, les ados partent en vrille La soirée de Noël à ne pas manquer organisée par les Esterelles Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-en-famille-les-ados-partent-en-vrille-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-28",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "07 69 20 21 36",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "soirée"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-15T11:58:42+00:00",
    "contact_checked": true
   },
   {
