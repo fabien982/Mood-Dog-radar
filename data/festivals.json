@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:16:54+00:00",
+ "updated": "2026-12-16T01:07:21+00:00",
  "festivals": {
   "draguignan-gaming-festival": {
    "slug": "draguignan-gaming-festival",
@@ -9,7 +9,7 @@
    "town": "Draguignan",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/draguignan-gaming-festival",
-   "date": "2026-10-31"
+   "date": "2027-11-13"
   },
   "paranormal-festival": {
    "slug": "paranormal-festival",
@@ -119,7 +119,7 @@
    "town": "Cannes",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/festival-de-danse-de-cannes",
-   "date": "2026-11-21"
+   "date": "2027-11-20"
   },
   "marche-de-noel-de-marseille": {
    "slug": "marche-de-noel-de-marseille",
@@ -129,7 +129,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/marche-de-noel-de-marseille",
-   "date": "2026-11-21"
+   "date": "2026-11-28"
   },
   "rencontres-de-la-cinematheque-de-montagne": {
    "slug": "rencontres-de-la-cinematheque-de-montagne",
@@ -149,7 +149,7 @@
    "town": "Carpentras",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/foire-de-la-saint-siffrein-de-carpentras",
-   "date": "2026-11-26"
+   "date": "2026-11-27"
   },
   "fete-des-vins-de-bandol": {
    "slug": "fete-des-vins-de-bandol",
@@ -319,7 +319,7 @@
    "town": "Vaison-la-Romaine",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/vaison-festival",
-   "date": "2027-07-03"
+   "date": "2027-06-19"
   },
   "biennale-argilla": {
    "slug": "biennale-argilla",
@@ -329,7 +329,7 @@
    "town": "Aubagne",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/biennale-argilla",
-   "date": "2027-08-07"
+   "date": "2027-08-13"
   },
   "foire-internationale-de-marseille": {
    "slug": "foire-internationale-de-marseille",
@@ -349,7 +349,7 @@
    "town": "Vaison-la-Romaine",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/choralies-de-vaison-la-romaine",
-   "date": "2028-07-01"
+   "date": "2028-07-26"
   },
   "fete-de-la-musique-a-gardanne": {
    "slug": "fete-de-la-musique-a-gardanne",
@@ -509,7 +509,7 @@
    "town": "Orange",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/festival-international-cubano",
-   "date": "2026-10-23"
+   "date": "2027-10-29"
   },
   "fete-de-la-musique-a-miramas": {
    "slug": "fete-de-la-musique-a-miramas",
@@ -519,7 +519,7 @@
    "town": "Miramas",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-musique-a-miramas",
-   "date": "2026-06-20"
+   "date": "2027-06-19"
   },
   "fete-de-la-musique-a-briancon": {
    "slug": "fete-de-la-musique-a-briancon",
@@ -559,7 +559,7 @@
    "town": "Carpentras",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-musique-a-carpentras",
-   "date": "2026-06-21"
+   "date": "2026-06-20"
   },
   "festival-international-de-la-route-royale-des-orgues": {
    "slug": "festival-international-de-la-route-royale-des-orgues",
@@ -569,7 +569,7 @@
    "town": "Tende",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/festival-international-de-la-route-royale-des-orgues",
-   "date": "2026-09-19"
+   "date": "2026-04-11"
   },
   "fete-de-la-musique-a-cavaillon": {
    "slug": "fete-de-la-musique-a-cavaillon",
@@ -589,7 +589,7 @@
    "town": "Fréjus",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-international-de-lair",
-   "date": "2026-09-18"
+   "date": "2027-09-17"
   },
   "festival-les-remparts-du-rire": {
    "slug": "festival-les-remparts-du-rire",
@@ -649,7 +649,7 @@
    "town": "Fréjus",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-musique-a-frejus",
-   "date": "2026-06-21"
+   "date": "2027-06-21"
   },
   "fete-de-la-musique-a-saint-pierre": {
    "slug": "fete-de-la-musique-a-saint-pierre",
@@ -819,7 +819,7 @@
    "town": "Entraigues-sur-la-Sorgue",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/le-choix-des-anges",
-   "date": "2026-09-26"
+   "date": "2027-09-25"
   },
   "summer-tourre-party": {
    "slug": "summer-tourre-party",
@@ -829,7 +829,7 @@
    "town": null,
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/summer-tourre-party",
-   "date": "2026-07-14"
+   "date": "2026-07-11"
   },
   "festival-au-top": {
    "slug": "festival-au-top",
@@ -909,7 +909,7 @@
    "town": "Briançon",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/altitude-jazz-festival",
-   "date": "2026-01-15"
+   "date": "2027-01-16"
   },
   "arts-et-festins-du-monde": {
    "slug": "arts-et-festins-du-monde",
@@ -939,7 +939,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/babel-music-xp",
-   "date": "2026-03-19"
+   "date": "2027-03-11"
   },
   "ban-des-vendanges-de-chateauneuf-du-pape": {
    "slug": "ban-des-vendanges-de-chateauneuf-du-pape",
@@ -989,7 +989,7 @@
    "town": "Biot",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/biot-et-les-templiers",
-   "date": "2026-04-10"
+   "date": "2027-04-02"
   },
   "botiful-festival": {
    "slug": "botiful-festival",
@@ -999,7 +999,7 @@
    "town": "Bollène",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/botiful-festival",
-   "date": "2026-08-06"
+   "date": "2027-07-30"
   },
   "bodega-du-muscat-de-beaumes-de-venise": {
    "slug": "bodega-du-muscat-de-beaumes-de-venise",
@@ -1019,7 +1019,7 @@
    "town": "Fréjus",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/bravade-de-frejus",
-   "date": "2026-04-24"
+   "date": "2027-04-15"
   },
   "bravade-de-saint-tropez": {
    "slug": "bravade-de-saint-tropez",
@@ -1069,7 +1069,7 @@
    "town": "Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/carnaval-de-nice",
-   "date": "2026-02-11"
+   "date": "2027-02-09"
   },
   "cassis-fete-son-vin": {
    "slug": "cassis-fete-son-vin",
@@ -1089,7 +1089,7 @@
    "town": "Vitrolles",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/charlie-jazz-festival",
-   "date": "2026-07-02"
+   "date": "2027-07-01"
   },
   "chateau-arnoux-fait-son-cirque": {
    "slug": "chateau-arnoux-fait-son-cirque",
@@ -1169,7 +1169,7 @@
    "town": "Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/crossover-festival",
-   "date": "2026-05-29"
+   "date": "2027-06-20"
   },
   "delta-festival": {
    "slug": "delta-festival",
@@ -1189,7 +1189,7 @@
    "town": "Hyères",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/design-parade-hyeres",
-   "date": "2026-06-25"
+   "date": "2027-06-03"
   },
   "different-toi-meme": {
    "slug": "different-toi-meme",
@@ -1249,7 +1249,7 @@
    "town": "Grasse",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/exporose",
-   "date": "2026-05-08"
+   "date": "2027-05-07"
   },
   "feria-du-cheval": {
    "slug": "feria-du-cheval",
@@ -1309,7 +1309,7 @@
    "town": "Saintes-Maries-de-la-Mer",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-accordanses",
-   "date": "2026-04-30"
+   "date": "2027-04-22"
   },
   "festival-actoral": {
    "slug": "festival-actoral",
@@ -1349,7 +1349,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-avec-le-temps",
-   "date": "2026-03-05"
+   "date": "2027-03-05"
   },
   "festival-beleza": {
    "slug": "festival-beleza",
@@ -1409,7 +1409,7 @@
    "town": "Avignon",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/festival-davignon",
-   "date": "2026-07-04"
+   "date": "2027-07-03"
   },
   "festival-de-big-bands-de-pertuis": {
    "slug": "festival-de-big-bands-de-pertuis",
@@ -1429,7 +1429,7 @@
    "town": "Saint-Michel-de-Chaillol",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/festival-de-chaillol",
-   "date": "2026-07-17"
+   "date": "2027-07-16"
   },
   "festival-de-glanum": {
    "slug": "festival-de-glanum",
@@ -1439,7 +1439,7 @@
    "town": "Saint-Remy-de-Provence",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-de-glanum",
-   "date": "2026-07-16"
+   "date": "2027-07-15"
   },
   "festival-de-lalpage": {
    "slug": "festival-de-lalpage",
@@ -1469,7 +1469,7 @@
    "town": "Saintes-Maries-de-la-Mer",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-de-la-camargue-et-du-delta-du-rhone",
-   "date": "2026-05-13"
+   "date": "2027-05-05"
   },
   "festival-de-la-cerise-et-du-terroir-de-venasque": {
    "slug": "festival-de-la-cerise-et-du-terroir-de-venasque",
@@ -1489,7 +1489,7 @@
    "town": "Sorgues",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/festival-de-la-chanson-francaise-et-francophone-de-sorgues",
-   "date": "2026-04-06"
+   "date": "2026-04-16"
   },
   "festival-de-la-montagne-dorcieres": {
    "slug": "festival-de-la-montagne-dorcieres",
@@ -1539,7 +1539,7 @@
    "town": "Callas",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-de-musique-ancienne-de-callas",
-   "date": "2026-07-04"
+   "date": "2026-07-24"
   },
   "festival-de-musique-de-chambre-dentrecasteaux": {
    "slug": "festival-de-musique-de-chambre-dentrecasteaux",
@@ -1549,7 +1549,7 @@
    "town": "Entrecasteaux",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-de-musique-de-chambre-dentrecasteaux",
-   "date": "2026-08-17"
+   "date": "2027-08-16"
   },
   "festival-de-musique-de-lourmarin": {
    "slug": "festival-de-musique-de-lourmarin",
@@ -1579,7 +1579,7 @@
    "town": "Toulon",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-de-musique-de-toulon-et-sa-region",
-   "date": "2026-03-01"
+   "date": "2027-01-16"
   },
   "festival-de-ramatuelle": {
    "slug": "festival-de-ramatuelle",
@@ -1619,7 +1619,7 @@
    "town": "Sainte-Tulle",
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/festival-des-lavoirs",
-   "date": "2026-07-01"
+   "date": "2026-07-06"
   },
   "festival-du-chateau-de-sollies-pont": {
    "slug": "festival-du-chateau-de-sollies-pont",
@@ -1639,7 +1639,7 @@
    "town": "Draguignan",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-du-cinema-asiatique",
-   "date": "2026-03-12"
+   "date": "2026-03-11"
   },
   "festival-du-court-metrage-de-frejus": {
    "slug": "festival-du-court-metrage-de-frejus",
@@ -1649,7 +1649,7 @@
    "town": "Fréjus",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-du-court-metrage-de-frejus",
-   "date": "2026-02-21"
+   "date": "2027-03-13"
   },
   "festival-du-film-peplum": {
    "slug": "festival-du-film-peplum",
@@ -1719,7 +1719,7 @@
    "town": "Sausses",
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/festival-en-sausses-les-arts-perches",
-   "date": "2026-07-24"
+   "date": "2027-07-23"
   },
   "festival-endurance": {
    "slug": "festival-endurance",
@@ -1759,7 +1759,7 @@
    "town": "Aix-en-Provence",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-international-dart-lyrique-daix-en-provence",
-   "date": "2026-07-02"
+   "date": "2027-07-01"
   },
   "festival-international-de-mode-de-photographie-et-daccessoires-de-hyeres": {
    "slug": "festival-international-de-mode-de-photographie-et-daccessoires-de-hyeres",
@@ -1769,7 +1769,7 @@
    "town": "Hyères",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-international-de-mode-de-photographie-et-daccessoires-de-hyeres",
-   "date": "2026-10-15"
+   "date": "2027-10-14"
   },
   "festival-international-de-musique-de-chambre-de-provence": {
    "slug": "festival-international-de-musique-de-chambre-de-provence",
@@ -1779,7 +1779,7 @@
    "town": "Salon-de-Provence",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-international-de-musique-de-chambre-de-provence",
-   "date": "2026-08-01"
+   "date": "2027-07-31"
   },
   "festival-international-de-piano-de-la-roque-dantheron": {
    "slug": "festival-international-de-piano-de-la-roque-dantheron",
@@ -1809,7 +1809,7 @@
    "town": "Cannes",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/festival-international-du-film-de-cannes",
-   "date": "2026-05-12"
+   "date": "2027-05-11"
   },
   "festival-international-music-cinema": {
    "slug": "festival-international-music-cinema",
@@ -1819,7 +1819,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-international-music-cinema",
-   "date": "2026-03-23"
+   "date": "2027-03-29"
   },
   "festival-jazz-verdon": {
    "slug": "festival-jazz-verdon",
@@ -1839,7 +1839,7 @@
    "town": null,
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/festival-jours-et-nuits-de-cirques",
-   "date": "2026-09-19"
+   "date": "2027-09-18"
   },
   "festival-limprudanse": {
    "slug": "festival-limprudanse",
@@ -1849,7 +1849,7 @@
    "town": "Draguignan",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/festival-limprudanse",
-   "date": "2026-03-14"
+   "date": "2027-03-19"
   },
   "festival-litteraire-coeur-du-var": {
    "slug": "festival-litteraire-coeur-du-var",
@@ -1919,7 +1919,7 @@
    "town": "Arles",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/festival-off-darles",
-   "date": "2026-07-06"
+   "date": "2027-07-05"
   },
   "festival-off-davignon": {
    "slug": "festival-off-davignon",
@@ -1929,7 +1929,7 @@
    "town": "Avignon",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/festival-off-davignon",
-   "date": "2026-07-04"
+   "date": "2027-07-03"
   },
   "festival-ptits-cannes-a-you": {
    "slug": "festival-ptits-cannes-a-you",
@@ -2039,7 +2039,7 @@
    "town": "Sault",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-lavande-de-sault",
-   "date": "2026-08-15"
+   "date": "2027-08-15"
   },
   "fete-de-la-madeleine": {
    "slug": "fete-de-la-madeleine",
@@ -2069,7 +2069,7 @@
    "town": "Avignon",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-musique-davignon",
-   "date": "2026-06-21"
+   "date": "2027-06-21"
   },
   "fete-de-la-poterie-de-vallauris": {
    "slug": "fete-de-la-poterie-de-vallauris",
@@ -2099,7 +2099,7 @@
    "town": "Aups",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/fete-de-la-truffe-noire-daups",
-   "date": "2026-01-24"
+   "date": "2027-01-24"
   },
   "fete-de-la-veraison": {
    "slug": "fete-de-la-veraison",
@@ -2129,7 +2129,7 @@
    "town": "Menton",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/fete-du-citron-de-menton",
-   "date": "2026-02-14"
+   "date": "2027-02-13"
   },
   "fete-du-coing-de-cotignac": {
    "slug": "fete-du-coing-de-cotignac",
@@ -2169,7 +2169,7 @@
    "town": "Manosque",
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/fete-du-livre-jeunesse-de-manosque",
-   "date": "2026-05-18"
+   "date": "2027-05-24"
   },
   "fete-du-miel-des-arcs-sur-argens": {
    "slug": "fete-du-miel-des-arcs-sur-argens",
@@ -2199,7 +2199,7 @@
    "town": "Pernes-les-Fontaines",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/fete-du-patrimoine-de-pernes-les-fontaines",
-   "date": "2026-09-19"
+   "date": "2027-09-18"
   },
   "fete-du-terroir-et-de-la-cerise-de-malemort-du-comtat": {
    "slug": "fete-du-terroir-et-de-la-cerise-de-malemort-du-comtat",
@@ -2239,7 +2239,7 @@
    "town": "Briançon",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/fete-medievale-de-briancon",
-   "date": "2026-06-26"
+   "date": "2027-07-02"
   },
   "fete-medievale-de-roquebrune-cap-martin": {
    "slug": "fete-medievale-de-roquebrune-cap-martin",
@@ -2259,7 +2259,7 @@
    "town": "Tourrette-Levens",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/fete-medievale-de-tourrette-levens",
-   "date": "2026-05-23"
+   "date": "2026-05-30"
   },
   "fetes-de-la-chataigne-de-collobrieres": {
    "slug": "fetes-de-la-chataigne-de-collobrieres",
@@ -2309,7 +2309,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/fidmarseille",
-   "date": "2026-07-07"
+   "date": "2027-07-06"
   },
   "fiesta-des-suds": {
    "slug": "fiesta-des-suds",
@@ -2319,7 +2319,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/fiesta-des-suds",
-   "date": "2026-10-08"
+   "date": "2027-10-07"
   },
   "foire-internationale-antiquites-brocante-de-lisle-sur-la-sorgue": {
    "slug": "foire-internationale-antiquites-brocante-de-lisle-sur-la-sorgue",
@@ -2329,7 +2329,7 @@
    "town": "L'Isle-sur-la-Sorgue",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/foire-internationale-antiquites-brocante-de-lisle-sur-la-sorgue",
-   "date": "2026-04-02"
+   "date": "2027-03-25"
   },
   "game-of-trees": {
    "slug": "game-of-trees",
@@ -2349,7 +2349,7 @@
    "town": "Gap",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/gap-foire-expo",
-   "date": "2026-05-08"
+   "date": "2027-05-15"
   },
   "grande-fete-de-vallouise": {
    "slug": "grande-fete-de-vallouise",
@@ -2379,7 +2379,7 @@
    "town": "Apt",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/insane-festival",
-   "date": "2026-05-28"
+   "date": "2027-05-06"
   },
   "jardin-sonore-festival": {
    "slug": "jardin-sonore-festival",
@@ -2389,7 +2389,7 @@
    "town": "Vitrolles",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/jardin-sonore-festival",
-   "date": "2026-07-10"
+   "date": "2027-07-08"
   },
   "jazz-cheese": {
    "slug": "jazz-cheese",
@@ -2549,7 +2549,7 @@
    "town": "Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/la-kermesse-festival",
-   "date": "2026-07-03"
+   "date": "2027-07-02"
   },
   "le-bom-festival": {
    "slug": "le-bom-festival",
@@ -2569,7 +2569,7 @@
    "town": "Le Broc",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/le-broc-festival",
-   "date": "2026-06-26"
+   "date": "2027-06-24"
   },
   "le-chien-rouge": {
    "slug": "le-chien-rouge",
@@ -2599,7 +2599,7 @@
    "town": "Toulon",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/le-son-by-toulon",
-   "date": "2026-07-12"
+   "date": "2027-07-17"
   },
   "les-artgricoles": {
    "slug": "les-artgricoles",
@@ -2629,7 +2629,7 @@
    "town": "Puget-sur-Argens",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/les-concerts-du-mas-des-escaravatiers",
-   "date": "2026-06-13"
+   "date": "2027-06-19"
   },
   "les-correspondances-de-manosque": {
    "slug": "les-correspondances-de-manosque",
@@ -2659,7 +2659,7 @@
    "town": "Château-Arnoux-Saint-Auban",
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/les-escapades",
-   "date": "2026-06-18"
+   "date": "2027-06-17"
   },
   "les-estivales-de-carpentras": {
    "slug": "les-estivales-de-carpentras",
@@ -2719,7 +2719,7 @@
    "town": "Avignon",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/les-hivernales-davignon",
-   "date": "2026-02-03"
+   "date": "2027-02-07"
   },
   "les-luminessences-davignon": {
    "slug": "les-luminessences-davignon",
@@ -2789,7 +2789,7 @@
    "town": "Fréjus",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/les-nuits-aureliennes",
-   "date": "2026-07-16"
+   "date": "2027-07-15"
   },
   "les-nuits-blanches-du-thoronet": {
    "slug": "les-nuits-blanches-du-thoronet",
@@ -2809,7 +2809,7 @@
    "town": "Antibes",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/les-nuits-carrees",
-   "date": "2026-06-18"
+   "date": "2027-06-17"
   },
   "les-nuits-distres": {
    "slug": "les-nuits-distres",
@@ -2889,7 +2889,7 @@
    "town": "Beaulieu-sur-Mer",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/les-nuits-guitares",
-   "date": "2026-07-03"
+   "date": "2027-07-02"
   },
   "les-nuits-intimes": {
    "slug": "les-nuits-intimes",
@@ -2909,7 +2909,7 @@
    "town": "Aix-en-Provence",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/les-nuits-pianistiques",
-   "date": "2026-07-28"
+   "date": "2027-07-27"
   },
   "les-pistes-electroniques": {
    "slug": "les-pistes-electroniques",
@@ -2929,7 +2929,7 @@
    "town": "Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/les-plages-du-rire",
-   "date": "2026-07-30"
+   "date": "2027-01-15"
   },
   "les-plages-electroniques": {
    "slug": "les-plages-electroniques",
@@ -2939,7 +2939,7 @@
    "town": "Cannes",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/les-plages-electroniques",
-   "date": "2026-08-07"
+   "date": "2027-08-06"
   },
   "les-printemps-de-chateauneuf-du-pape": {
    "slug": "les-printemps-de-chateauneuf-du-pape",
@@ -2949,7 +2949,7 @@
    "town": "Châteauneuf-du-Pape",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/les-printemps-de-chateauneuf-du-pape",
-   "date": "2026-04-10"
+   "date": "2027-04-02"
   },
   "les-printemps-du-monde": {
    "slug": "les-printemps-du-monde",
@@ -2959,7 +2959,7 @@
    "town": "Correns",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/les-printemps-du-monde",
-   "date": "2026-05-22"
+   "date": "2027-05-14"
   },
   "les-rencontres-de-la-photographie-darles": {
    "slug": "les-rencontres-de-la-photographie-darles",
@@ -2969,7 +2969,7 @@
    "town": "Arles",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/les-rencontres-de-la-photographie-darles",
-   "date": "2026-07-06"
+   "date": "2027-07-05"
   },
   "les-riches-heures-musicales-de-la-rotonde": {
    "slug": "les-riches-heures-musicales-de-la-rotonde",
@@ -2999,7 +2999,7 @@
    "town": "Arles",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/les-suds-a-arles",
-   "date": "2026-07-13"
+   "date": "2027-07-12"
   },
   "les-vendanges-etoilees-de-cassis": {
    "slug": "les-vendanges-etoilees-de-cassis",
@@ -3019,7 +3019,7 @@
    "town": "Gordes",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/lire-a-gordes",
-   "date": "2026-04-25"
+   "date": "2027-04-24"
   },
   "luberon-music-festival": {
    "slug": "luberon-music-festival",
@@ -3059,7 +3059,7 @@
    "town": "Le Barroux",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/marche-des-producteurs-dabricot-du-barroux",
-   "date": "2026-07-14"
+   "date": "2027-07-14"
   },
   "marsatac": {
    "slug": "marsatac",
@@ -3069,7 +3069,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/marsatac",
-   "date": "2026-06-12"
+   "date": "2027-06-10"
   },
   "marseille-jazz-des-cinq-continents": {
    "slug": "marseille-jazz-des-cinq-continents",
@@ -3079,7 +3079,7 @@
    "town": "Marseille",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/marseille-jazz-des-cinq-continents",
-   "date": "2026-07-01"
+   "date": "2027-06-30"
   },
   "martigues-summer-festivhalles": {
    "slug": "martigues-summer-festivhalles",
@@ -3119,7 +3119,7 @@
    "town": "Richerenches",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/messe-des-truffes-de-richerenches",
-   "date": "2026-01-18"
+   "date": "2027-01-17"
   },
   "midi-festival": {
    "slug": "midi-festival",
@@ -3169,7 +3169,7 @@
    "town": null,
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/musiks-a-manosque-festival-de-musiques-actuelles",
-   "date": "2026-07-17"
+   "date": "2027-07-19"
   },
   "musique-dans-la-rue": {
    "slug": "musique-dans-la-rue",
@@ -3209,7 +3209,7 @@
    "town": "Hyères",
    "dept": "83",
    "url": "https://www.festivalenfrance.com/festival/natif-festival",
-   "date": "2026-08-21"
+   "date": "2027-08-20"
   },
   "nice-classic-live": {
    "slug": "nice-classic-live",
@@ -3219,7 +3219,7 @@
    "town": "Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/nice-classic-live",
-   "date": "2026-07-21"
+   "date": "2027-07-19"
   },
   "nice-jazz-festival": {
    "slug": "nice-jazz-festival",
@@ -3239,7 +3239,7 @@
    "town": "Gap",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/nuit-du-folk",
-   "date": "2026-03-20"
+   "date": "2027-03-19"
   },
   "nuit-du-petit-saint-jean-de-valreas": {
    "slug": "nuit-du-petit-saint-jean-de-valreas",
@@ -3269,7 +3269,7 @@
    "town": "Embrun",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/outdoormix-festival",
-   "date": "2026-05-22"
+   "date": "2027-05-14"
   },
   "pelerinage-des-gitans-aux-saintes-maries-de-la-mer": {
    "slug": "pelerinage-des-gitans-aux-saintes-maries-de-la-mer",
@@ -3279,7 +3279,7 @@
    "town": "Saintes-Maries-de-la-Mer",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/pelerinage-des-gitans-aux-saintes-maries-de-la-mer",
-   "date": "2026-05-24"
+   "date": "2027-05-24"
   },
   "place-au-blues-festival-blues-doraison": {
    "slug": "place-au-blues-festival-blues-doraison",
@@ -3299,7 +3299,7 @@
    "town": "Orange",
    "dept": "84",
    "url": "https://www.festivalenfrance.com/festival/positiv-festival",
-   "date": "2026-08-14"
+   "date": "2027-08-13"
   },
   "potes-de-marmots": {
    "slug": "potes-de-marmots",
@@ -3349,7 +3349,7 @@
    "town": "Forcalquier",
    "dept": "04",
    "url": "https://www.festivalenfrance.com/festival/rencontres-musicales-de-haute-provence",
-   "date": "2026-07-19"
+   "date": "2027-07-25"
   },
   "retours-du-monde": {
    "slug": "retours-du-monde",
@@ -3359,7 +3359,7 @@
    "town": "Saint-Jean-Saint-Nicolas",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/retours-du-monde",
-   "date": "2026-05-26"
+   "date": "2027-05-26"
   },
   "retro-rock-festival": {
    "slug": "retro-rock-festival",
@@ -3389,7 +3389,7 @@
    "town": "Juan-les-Pins",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/rocknrolla-festival",
-   "date": "2026-07-03"
+   "date": "2027-07-02"
   },
   "rockfest-1-max-de-bruit": {
    "slug": "rockfest-1-max-de-bruit",
@@ -3469,7 +3469,7 @@
    "town": null,
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/toustes-dehors-enfin",
-   "date": "2026-06-05"
+   "date": "2027-06-04"
   },
   "tradin-festival": {
    "slug": "tradin-festival",
@@ -3479,7 +3479,7 @@
    "town": "Embrun",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/tradin-festival",
-   "date": "2026-07-03"
+   "date": "2027-07-09"
   },
   "trail-la-perce-roche": {
    "slug": "trail-la-perce-roche",
@@ -3509,7 +3509,7 @@
    "town": "Salon-de-Provence",
    "dept": "13",
    "url": "https://www.festivalenfrance.com/festival/un-ete-au-chateau-de-lemperi",
-   "date": "2026-07-01"
+   "date": "2027-07-17"
   },
   "un-festival-cest-trop-court": {
    "slug": "un-festival-cest-trop-court",
@@ -3519,7 +3519,7 @@
    "town": "! Nice",
    "dept": "06",
    "url": "https://www.festivalenfrance.com/festival/un-festival-cest-trop-court",
-   "date": "2026-10-02"
+   "date": "2027-10-08"
   },
   "un-piano-a-la-mer-festival-flottant": {
    "slug": "un-piano-a-la-mer-festival-flottant",
@@ -3589,7 +3589,7 @@
    "town": "! Veynes",
    "dept": "05",
    "url": "https://www.festivalenfrance.com/festival/viva-il-cine",
-   "date": "2026-03-19"
+   "date": "2026-01-29"
   }
  }
 }
