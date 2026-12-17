@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T22:36:45+00:00",
- "count": 62,
- "new_count": 0,
+ "updated": "2026-12-17T11:39:01+00:00",
+ "count": 66,
+ "new_count": 6,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 11,
+   "found": 12,
    "errors": []
   }
  },
@@ -72,7 +72,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 16 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-5 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 17 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-4 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -110,7 +110,7 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-16"
+   "lien_ok": "2026-12-17"
   },
   {
    "id": "c7913201862d",
@@ -149,7 +149,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-16"
+   "lien_ok": "2026-12-17"
   },
   {
    "id": "4e4177315de4",
@@ -680,6 +680,44 @@
    "contact_checked": true
   },
   {
+   "id": "9e606abed87a",
+   "title": "Chasse au trésor : La lumière du Nouvel An",
+   "summary": "30 Dec 2026 Chasse au trésor : La lumière du Nouvel An Les fêtes viennent de s’achever et le ciel semble plus calme…le mercredi 30 décembre 2026, partez en famille à la recherche de la lumière du Nouvel An et faites briller 2027 ! Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/chasse-au-tresor-la-lumiere-du-nouvel-an/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-30",
+   "published": null,
+   "contact": {
+    "emails": [
+     "village@roquebrunesurargens.fr"
+    ],
+    "phones": [
+     "04 94 19 89 89",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes",
+    "recherche"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 90,
+   "found_at": "2026-12-17T11:39:01+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "a2b93978dc18",
    "title": "Objet de l’occupation : 1 foodtruck",
    "summary": "Objet de l’occupation : 1 foodtruck",
@@ -719,12 +757,12 @@
    "contact_checked": true
   },
   {
-   "id": "95b8f494e3db",
+   "id": "41ad14ae9865",
    "title": "Noël dans les quartiers - Agay",
    "summary": "19 Dec 2026 Noël dans les quartiers - Agay À l’occasion des fêtes de Noël, Agay s’animera autour d’un après-midi festif et convivial, avec la participation des associations et commerçants du quartier. Agay",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -752,7 +790,7 @@
    "fiable": false,
    "hors_zone": null,
    "score": 85,
-   "found_at": "2026-12-07T16:56:42+00:00",
+   "found_at": "2026-12-17T11:39:01+00:00",
    "contact_checked": true
   },
   {
@@ -1357,6 +1395,41 @@
    "lien_ok": "2026-10-28"
   },
   {
+   "id": "f3a03284e13a",
+   "title": "SPERÁ - Chants et Musique Corses",
+   "summary": "18 Dec 2026 SPERÁ - Chants et Musique Corses Retrouvez le groupe SPERÁ pour une immersion totale en Corse avec un concert poétique et festif. Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/spera-chants-et-musique-corses/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-18",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "06 27 36 38 36",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-17T11:39:01+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "a4737cea7050",
    "title": "SPERÁ - Chants et Musique Corses",
    "summary": "18 Dec 2026 SPERÁ - Chants et Musique Corses Retrouvez le groupe SPERÁ pour une immersion totale en Corse avec un concert poétique et festif. Saint-Raphaël",
@@ -1726,12 +1799,12 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "ee4611fb47ce",
+   "id": "5f5bd000a2ac",
    "title": "Spectacle Les Canailles",
    "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -1757,16 +1830,16 @@
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-12-07T16:56:42+00:00",
+   "found_at": "2026-12-17T11:39:01+00:00",
    "contact_checked": true
   },
   {
-   "id": "3d931836f306",
+   "id": "e88a06764119",
    "title": "Noël en famille, les ados partent en vrille",
    "summary": "28 Dec 2026 Noël en famille, les ados partent en vrille La soirée de Noël à ne pas manquer organisée par les Esterelles Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-en-famille-les-ados-partent-en-vrille-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-en-famille-les-ados-partent-en-vrille/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -1792,7 +1865,81 @@
    "fiable": false,
    "hors_zone": null,
    "score": 70,
-   "found_at": "2026-12-15T11:58:42+00:00",
+   "found_at": "2026-12-17T11:39:01+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "da9359f714be",
+   "title": "Bal du Nouvel An",
+   "summary": "31 Dec 2026 Bal du Nouvel An Célébrez la magie du réveillon au bal du Nouvel An de Roquebrune-sur-Argens. Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/bal-du-nouvel-an/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-31",
+   "published": null,
+   "contact": {
+    "emails": [
+     "cdf.roquebrune@orange.fr"
+    ],
+    "phones": [
+     "07 59 66 65 91",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "bal"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-17T11:39:01+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "95b8f494e3db",
+   "title": "Noël dans les quartiers - Agay",
+   "summary": "19 Dec 2026 Noël dans les quartiers - Agay À l’occasion des fêtes de Noël, Agay s’animera autour d’un après-midi festif et convivial, avec la participation des associations et commerçants du quartier. Agay",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-19",
+   "published": null,
+   "contact": {
+    "emails": [
+     "information@saint-raphael.com"
+    ],
+    "phones": [
+     "04 94 19 52 52",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "fêtes"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {
