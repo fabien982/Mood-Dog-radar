@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T10:44:21+00:00",
- "count": 64,
- "new_count": 2,
+ "updated": "2026-12-19T19:04:43+00:00",
+ "count": 65,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
+   "note": "recherche web faite le matin seulement (économise le quota)"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 12,
+   "found": 13,
    "errors": []
   }
  },
@@ -78,6 +78,48 @@
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-19"
+  },
+  {
+   "id": "ac69cf7ccc98",
+   "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 19 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-41 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "type": "Appel à candidatures",
+   "source": "Page surveillée",
+   "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
+   "organizer": "Wikifoodtruck – appels à candidatures des mairies",
+   "city": null,
+   "dept": "83",
+   "lat": 43.46,
+   "lon": 6.22,
+   "approx": true,
+   "deadline": "2027-01-29",
+   "event_date": null,
+   "published": null,
+   "contact": {
+    "emails": [
+     "gwlaugier@villedelacrau.fr"
+    ],
+    "phones": [],
+    "forms": [
+     "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
+     "https://wikifoodtruck.fr/appels-food-truck/pegomas-food-truck-berges-de-cabrol-2027",
+     "https://wikifoodtruck.fr/appels-food-truck/nice-food-truck-sur-campus-trotabas-2026"
+    ]
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "cherche",
+    "emplacement",
+    "food truck",
+    "foodtruck"
+   ],
+   "fiable": true,
+   "hors_zone": null,
+   "score": 100,
+   "found_at": "2026-12-19T19:04:43+00:00",
+   "lien_ok": "2026-12-19",
+   "contact_checked": true
   },
   {
    "id": "c7913201862d",
