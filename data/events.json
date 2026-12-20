@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-20T10:47:38+00:00",
- "count": 62,
+ "updated": "2026-12-20T19:16:15+00:00",
+ "count": 63,
  "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 0
+   "found": 1
   },
   "Alertes Google": {
    "ok": true,
    "found": 0
   },
   "Recherche web": {
-   "ok": false,
+   "ok": true,
    "found": 0,
-   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
+   "note": "recherche web faite le matin seulement (économise le quota)"
   },
   "Festivals PACA": {
    "ok": true,
@@ -24,9 +24,7 @@
   "Pages surveillées": {
    "ok": true,
    "found": 12,
-   "errors": [
-    "Ville de Valbonne Sophia Antipolis – actualités : HTTPError"
-   ]
+   "errors": []
   }
  },
  "web_runs": {
@@ -683,6 +681,38 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "e76c03c25f08",
+   "title": "26V1601 - Musée des Beaux-Arts - Exposition rétrospective Alexis Mossa - Restauration des oeuvres",
+   "summary": "Avis de marché. Oeuvre d'art, Equipement muséographique",
+   "type": "Marché public",
+   "source": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122867",
+   "organizer": "VILLE DE NICE",
+   "city": "Nice",
+   "dept": "06",
+   "lat": 43.71273,
+   "lon": 7.25531,
+   "approx": false,
+   "deadline": "2027-02-01",
+   "event_date": null,
+   "published": "2026-12-20",
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "restauration"
+   ],
+   "fiable": true,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-20T19:16:15+00:00",
    "contact_checked": true
   },
   {
