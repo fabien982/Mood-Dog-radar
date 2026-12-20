@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T19:04:43+00:00",
- "count": 65,
+ "updated": "2026-12-20T10:47:38+00:00",
+ "count": 62,
  "new_count": 1,
  "sources": {
   "BOAMP": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -23,8 +23,10 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 13,
-   "errors": []
+   "found": 12,
+   "errors": [
+    "Ville de Valbonne Sophia Antipolis – actualités : HTTPError"
+   ]
   }
  },
  "web_runs": {
@@ -39,7 +41,7 @@
   {
    "id": "73f1185ecefc",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 19 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-2 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 20 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-1 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -77,12 +79,12 @@
    "score": 100,
    "found_at": "2026-11-29T14:12:50+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-19"
+   "lien_ok": "2026-12-20"
   },
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 19 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-41 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 20 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-40 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -118,8 +120,8 @@
    "hors_zone": null,
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
-   "lien_ok": "2026-12-19",
-   "contact_checked": true
+   "contact_checked": true,
+   "lien_ok": "2026-12-20"
   },
   {
    "id": "c7913201862d",
@@ -158,7 +160,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-19"
+   "lien_ok": "2026-12-20"
   },
   {
    "id": "4e4177315de4",
@@ -519,50 +521,6 @@
    "lien_ok": "2026-11-24"
   },
   {
-   "id": "523085521ac3",
-   "title": "APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK",
-   "summary": "APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK AU CHAZELET HIVER 2026-2027A La commune de La Grave propose un emplacement pour un Food-Truck sur l’aire Votre mairie / Actualités / APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK AU CHAZELET HIVER 2026-2027 A La commune de La Grave propose un emplacement pour un Food-Truck sur l’aire de pique-nique du Chazelet. SAISON D’HIVER: du 19 décembre 2026 au 14 mars 2027 COMMENT CANDIDATER ? Demandez le dossier de candidature par mail : mairie@lagrave-lameije.fr Le dossier complété devra être retourn",
-   "type": "Appel à candidatures",
-   "source": "Alerte Google",
-   "url": "https://station.illiwap.com/fr/public/05063fr/actu/appel-a-candidatures-installation-d-un-food-truck-1",
-   "organizer": null,
-   "city": "La Grave",
-   "dept": "05",
-   "lat": 45.05293,
-   "lon": 6.28743,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-19",
-   "published": null,
-   "contact": {
-    "emails": [
-     "mairie@lagrave-lameije.fr"
-    ],
-    "phones": [
-     "04 76 79 90 29"
-    ],
-    "forms": [
-     "https://station.illiwap.com/en/public/05063fr/actu/appel-a-candidatures-installation-d-un-food-truck-1",
-     "https://station.illiwap.com/es/public/05063fr/actu/appel-a-candidatures-installation-d-un-food-truck-1",
-     "https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fstation.illiwap.com%2Ffr%2Fpublic%2F05063fr%2Factu%2Fappel-a-candidatures-installation-d-un-food-truck-1"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "appel à candidatures",
-    "candidature",
-    "emplacement",
-    "food-truck"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 95,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
    "id": "9a8973b58aa7",
    "title": "Commerce local Appel à candidature food-truck Vignasse",
    "summary": "Commerce local Appel à candidature food-truck Vignasse",
@@ -725,43 +683,6 @@
    "hors_zone": null,
    "score": 90,
    "found_at": "2026-10-28T14:05:03+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "41ad14ae9865",
-   "title": "Noël dans les quartiers - Agay",
-   "summary": "19 Dec 2026 Noël dans les quartiers - Agay À l’occasion des fêtes de Noël, Agay s’animera autour d’un après-midi festif et convivial, avec la participation des associations et commerçants du quartier. Agay",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-19",
-   "published": null,
-   "contact": {
-    "emails": [
-     "information@saint-raphael.com"
-    ],
-    "phones": [
-     "04 94 19 52 52",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-12-17T11:39:01+00:00",
    "contact_checked": true
   },
   {
@@ -1400,6 +1321,43 @@
    "contact_checked": true
   },
   {
+   "id": "284805f4f240",
+   "title": "CINE CONCERT AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN",
+   "summary": "02 Jan 2027 CINE CONCERT AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN CINE CONCERT LE SAMEDI 2 JANVIER A 16H AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC LE FILM \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN ACCOMPAGNEMENT EN DIRECT PAR MICHEL COLIN Fréjus",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/cine-concert-au-cinema-le-vox-comme-au-temps-du-muet-avec-les-temps-modernes-de-charlie-chaplin-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-01-02",
+   "published": null,
+   "contact": {
+    "emails": [
+     "cinemalevox@gmail.com"
+    ],
+    "phones": [
+     "04 94 51 15 11",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-20T10:47:38+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "8d4d5ec97530",
    "title": "Concert du coeur du Sud",
    "summary": "20 Dec 2026 Concert du coeur du Sud Les voix du Choeur du Sud résonneront au Jardin Bonaparte à l’occasion d’un concert de Noël dirigé par Jean-Luc Costa, dans une ambiance chaleureuse et festive. Saint-Raphaël",
@@ -1734,41 +1692,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "5f5bd000a2ac",
-   "title": "Spectacle Les Canailles",
-   "summary": "19 Dec 2026 Spectacle Les Canailles Une soirée à ne pas manquer pour revivre les plus grandes chansons de Johnny Halliday, Jacques Dutronc et Eddy Mitchell. Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/spectacle-les-canailles/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-19",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "06 14 43 37 41",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-17T11:39:01+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "e88a06764119",
    "title": "Noël en famille, les ados partent en vrille",
    "summary": "28 Dec 2026 Noël en famille, les ados partent en vrille La soirée de Noël à ne pas manquer organisée par les Esterelles Saint-Raphaël",
@@ -1875,43 +1798,6 @@
    "hors_zone": null,
    "score": 70,
    "found_at": "2026-12-19T10:44:21+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "95b8f494e3db",
-   "title": "Noël dans les quartiers - Agay",
-   "summary": "19 Dec 2026 Noël dans les quartiers - Agay À l’occasion des fêtes de Noël, Agay s’animera autour d’un après-midi festif et convivial, avec la participation des associations et commerçants du quartier. Agay",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/noel-dans-les-quartiers-agay-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-19",
-   "published": null,
-   "contact": {
-    "emails": [
-     "information@saint-raphael.com"
-    ],
-    "phones": [
-     "04 94 19 52 52",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {
