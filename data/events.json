@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T19:16:15+00:00",
+ "updated": "2026-12-21T12:55:55+00:00",
  "count": 63,
- "new_count": 1,
+ "new_count": 2,
  "sources": {
   "BOAMP": {
    "ok": true,
-   "found": 1
+   "found": 3
   },
   "Alertes Google": {
    "ok": true,
@@ -37,9 +37,9 @@
  },
  "events": [
   {
-   "id": "73f1185ecefc",
+   "id": "0aa399798e6e",
    "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 20 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Ouvert, J-1 La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voir",
+   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 21 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Dernier jour La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
@@ -58,9 +58,9 @@
     ],
     "phones": [],
     "forms": [
-     "https://wikifoodtruck.fr/appels-food-truck/la-grave-appel-a-candidatures-food-truck-hiver-2026-2027",
-     "https://wikifoodtruck.fr/appels-food-truck/nice-food-truck-sur-campus-trotabas-2026",
-     "https://wikifoodtruck.fr/appels-food-truck/marseille-food-truck-solidaire-noel-au-palais-2026"
+     "https://wikifoodtruck.fr/appels-food-truck/pegomas-food-truck-berges-de-cabrol-2027",
+     "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
+     "https://wikifoodtruck.fr/appels-food-truck/nice-food-truck-sur-campus-trotabas-2026"
     ]
    },
    "mode": "demandes",
@@ -75,14 +75,14 @@
    "fiable": true,
    "hors_zone": null,
    "score": 100,
-   "found_at": "2026-11-29T14:12:50+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-20"
+   "found_at": "2026-12-21T12:55:55+00:00",
+   "lien_ok": "2026-12-21",
+   "contact_checked": true
   },
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 20 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-40 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 21 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-39 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -119,7 +119,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-20"
+   "lien_ok": "2026-12-21"
   },
   {
    "id": "c7913201862d",
@@ -158,7 +158,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-20"
+   "lien_ok": "2026-12-21"
   },
   {
    "id": "4e4177315de4",
@@ -713,6 +713,38 @@
    "hors_zone": null,
    "score": 85,
    "found_at": "2026-12-20T19:16:15+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "26b7d650eed4",
+   "title": "Délégation De Service Public (Dsp) Sous La Forme D'Un Affermage, Relative à L'Exploitation Du Mini-Golf Et Du Snack-Bar Du Grand Jardin Du Lavandou",
+   "summary": "Avis de marché. Délégation de service public",
+   "type": "Marché public",
+   "source": "BOAMP",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123477",
+   "organizer": "Mairie Du Lavandou",
+   "city": "Le Lavandou",
+   "dept": "83",
+   "lat": 43.14584,
+   "lon": 6.39806,
+   "approx": false,
+   "deadline": "2027-02-17",
+   "event_date": null,
+   "published": "2026-12-21",
+   "contact": {
+    "emails": [],
+    "phones": [],
+    "forms": []
+   },
+   "mode": "demandes",
+   "via": null,
+   "keywords": [
+    "snack"
+   ],
+   "fiable": true,
+   "hors_zone": null,
+   "score": 85,
+   "found_at": "2026-12-21T12:55:55+00:00",
    "contact_checked": true
   },
   {
@@ -1385,43 +1417,6 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-12-20T10:47:38+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "8d4d5ec97530",
-   "title": "Concert du coeur du Sud",
-   "summary": "20 Dec 2026 Concert du coeur du Sud Les voix du Choeur du Sud résonneront au Jardin Bonaparte à l’occasion d’un concert de Noël dirigé par Jean-Luc Costa, dans une ambiance chaleureuse et festive. Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/concert-du-coeur-du-sud-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-20",
-   "published": null,
-   "contact": {
-    "emails": [
-     "information@saint-raphael.com"
-    ],
-    "phones": [
-     "04 94 19 52 52",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-07T16:56:42+00:00",
    "contact_checked": true
   },
   {

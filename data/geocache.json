@@ -2118,5 +2118,11 @@
  "zone:soues": null,
  "zone:granville": null,
  "zone:bidart": null,
- "zone:lake toki": null
+ "zone:lake toki": null,
+ "du lavandou": {
+  "lat": 43.14584,
+  "lon": 6.39806,
+  "city": "Le Lavandou",
+  "dept": "83"
+ }
 }
