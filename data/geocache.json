@@ -2124,5 +2124,7 @@
   "lon": 6.39806,
   "city": "Le Lavandou",
   "dept": "83"
- }
+ },
+ "zone:festival des jeux": null,
+ "zone:la carriere": null
 }

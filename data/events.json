@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T22:33:45+00:00",
- "count": 63,
+ "updated": "2026-12-22T12:39:40+00:00",
+ "count": 62,
  "new_count": 0,
  "sources": {
   "BOAMP": {
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 12,
+   "found": 11,
    "errors": []
   }
  },
@@ -37,52 +37,9 @@
  },
  "events": [
   {
-   "id": "0aa399798e6e",
-   "title": "Aubagne (13) : Appel à manifestation d'intérêt Food truck",
-   "summary": "Aubagne : Appel à manifestation d'intérêt Food truck. Date limite : 21 décembre 2026 à 23h59. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › Aubagne 📢 Appels à candidatures Aubagne Appel à manifestation d'intérêt Food truck Mis à jour le 21 décembre 2026 Date limite : 21 décembre 2026 à 23h59 Dernier jour La ville d'Aubagne lance un appel à manifestation d'intérêt pour des emplacements de food trucks (5 détaillés dans le règlement, 6 annoncés dans le titre). Les candidatures sont ouvertes du 30 novembre au 21 décembre 2026. Voi",
-   "type": "Appel à candidatures",
-   "source": "Page surveillée",
-   "url": "https://wikifoodtruck.fr/appels-food-truck/aubagne-appel-a-manifestation-d-interet-food-truck-2026",
-   "organizer": "Wikifoodtruck – appels à candidatures des mairies",
-   "city": "Aubagne",
-   "dept": "13",
-   "lat": 43.30189,
-   "lon": 5.56389,
-   "approx": false,
-   "deadline": "2026-12-21",
-   "event_date": null,
-   "published": null,
-   "contact": {
-    "emails": [
-     "service.emplacements@aubagne.fr"
-    ],
-    "phones": [],
-    "forms": [
-     "https://wikifoodtruck.fr/appels-food-truck/pegomas-food-truck-berges-de-cabrol-2027",
-     "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
-     "https://wikifoodtruck.fr/appels-food-truck/nice-food-truck-sur-campus-trotabas-2026"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "appel à manifestation d'intérêt",
-    "emplacement",
-    "food truck",
-    "food trucks",
-    "foodtruck"
-   ],
-   "fiable": true,
-   "hors_zone": null,
-   "score": 100,
-   "found_at": "2026-12-21T12:55:55+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-21"
-  },
-  {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 21 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-39 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 22 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-38 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -119,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-21"
+   "lien_ok": "2026-12-22"
   },
   {
    "id": "c7913201862d",
@@ -158,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-21"
+   "lien_ok": "2026-12-22"
   },
   {
    "id": "4e4177315de4",
