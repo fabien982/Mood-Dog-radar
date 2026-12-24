@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T20:37:46+00:00",
- "count": 62,
- "new_count": 0,
+ "updated": "2026-12-24T12:24:07+00:00",
+ "count": 60,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -39,7 +39,7 @@
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 23 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-37 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 24 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-36 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-23"
+   "lien_ok": "2026-12-24"
   },
   {
    "id": "c7913201862d",
@@ -115,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-23"
+   "lien_ok": "2026-12-24"
   },
   {
    "id": "4e4177315de4",
@@ -705,43 +705,6 @@
    "contact_checked": true
   },
   {
-   "id": "099aec8d0d51",
-   "title": "L'enquête magique des lutins",
-   "summary": "23 Dec 2026 L'enquête magique des lutins Le 23 décembre à 14h30, partez en famille à la chasse aux énigmes de Noël dans le village médiéval de Roquebrune-sur-Argens et sauvez la magie des fêtes ! Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/lenquete-magique-des-lutins/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-23",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-11-01T11:49:25+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "68c88bcef407",
    "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE !",
    "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
@@ -1115,42 +1078,6 @@
    "found_at": "2026-10-31T10:54:29+00:00",
    "contact_checked": true,
    "lien_ok": "2026-11-08"
-  },
-  {
-   "id": "9b84007c2dc5",
-   "title": "Festival Tous en Sons ! 2026 : la musique jeune public à Marseille du 1er au 23 décembre - Que faire en famille ?",
-   "summary": "Tous en Sons revient du 29 novembre au 23 décembre à Marseille, Aix en Provence et aux alentours pour une nouvelle édition! Actualités Evénements Spectacles Festival Tous en Sons ! 2026 : la musique jeune public à Marseille du 1er au 23 décembre par Pauline 16 octobre 2026 Pauline 16 octobre 2026 6,2K Du mardi 1er au mercredi 23 décembre 2026 , le festival Tous en Sons ! revient pour sa 8e édition . Pendant trois semaines, ce rendez-vous marseillais entièrement consacré à la musique jeune public fait découvrir aux enfants toutes sortes de musiques : classique, jazz, électro, ciné-concert ou co",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://quefaireenfamille.com/festival-tous-en-sons/",
-   "organizer": null,
-   "city": "Marseille",
-   "dept": "13",
-   "lat": 43.282,
-   "lon": 5.405,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-23",
-   "published": null,
-   "contact": {
-    "emails": [
-     "contact@quefaireenfamille.com"
-    ],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "festival"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 80,
-   "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-07"
   },
   {
    "id": "f73891f2ddb8",
@@ -1783,6 +1710,43 @@
    "contact_checked": true
   },
   {
+   "id": "b75c590c7126",
+   "title": "Atelier Kids : masque et instruments de musique",
+   "summary": "09 Feb 2027 au 02 Mar 2027 Atelier Kids : masque et instruments de musique À l’occasion des vacances d’hiver et de la période du carnaval, les 10, 17 et 24 février ainsi que le 3 mars 2027, place à la créativité avec des ateliers ludiques spécialement pensés pour les enfants de 5 à 10 ans. Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/atelier-kids-masque-et-instruments-de-musique/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-02-24",
+   "published": null,
+   "contact": {
+    "emails": [
+     "village@roquebrunesurargens.fr"
+    ],
+    "phones": [
+     "04 94 19 89 89",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "carnaval"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-24T12:24:07+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "cd8bea2a872e",
    "title": "Aix-en-Provence sur Instagram: \"🎄 Noël à Aix-en-Provence 2026 : les festivités approchent ! Du 13 novembre 2026 au 10 janvier 2027, Aix-en-Provence célèbre Noël ! Marché de Noël, illuminations, traditions provençales et",
    "summary": "709 likes, 17 comments - aixenprovencetourism le November 4, 2026: \"🎄 Noël à Aix-en-Provence 2026 : les festivités approchent ! Du 13 novembre 2026 au 10 janvier 2027, Aix-en-Provence célèbre Noël ! Marché de Noël, illuminations, traditions provençales et animations pour petits et grands… La ville vous donne rendez-vous pour partager toute la magie des fêtes de fin d’année. ✨ Envie de connaître les sorties, les rendez-vous incontournables et les animations à ne pas manquer ? Découvrez le programme complet de Noël à Aix-en-Provence sur aixenprovencetourism.com et, prochainement, à l’accueil de",
@@ -2060,43 +2024,6 @@
    "via": null,
    "keywords": [
     "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "d59aeeda2903",
-   "title": "Tous en Sons 2026 : la 8e édition du festival jeune public débarque de Marseille au Sud Luberon du 1er au 23 décembre",
-   "summary": "Le festival de musique et spectacle jeune public Tous en Sons revient pour sa 8ᵉ édition du 1er au 23 décembre 2026. Proposant 30 représentations et 12 spectacles répartis dans 14 lieux entre Marseille et le Sud Luberon, l'événement invite les familles à célébrer l'imaginaire, la créativité et l'émerveillement des premières représentations. Découvrez les temps forts de la programmation. Région sud - Culture Tous en Sons 2026 : la 8e édition du festival jeune public débarque de Marseille au Sud Luberon du 1er au 23 décembre 3 min Par Jean-Michel Darras 08/11/2026 à 11:45 Le festival de musique",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAES6AEBxCJF10_eu3piWb_FqFz-pMNJKH2av7ggJVocdOuWE6n71RdDWtF4qkbJ4acWWtsb2tbaC8zU6o07RAZM2cJeeZR3Xbm9rrgahAlWOTdt0w0DpEJOjn1ny8N6aS8J0SeUm_wHDRb-KQVnwzSsNb216NGog1LBozkqyRI6wZsG0kGgSHop-M86FeNWQWy9x4vGlfjwidKCWJPkBGqGHnxo6PUZb1SRTWMojx4jxzkGgW7M42UEQllN7bCJjU11iTt2C72zg85bfOzKucD2oqyHtYuLLkIPU29X8p_3aHNGo3B7HgRrGuJr&gsessionid=ZFfwJqL7nu8JtUdgV9qBxeh1uEZduCS4kej0soiKxw_-0UzorV1IRg",
-   "organizer": null,
-   "city": "Marseille",
-   "dept": "13",
-   "lat": 43.282,
-   "lon": 5.405,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-23",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 42 41 36 18"
-    ],
-    "forms": [
-     "https://www.google.com/nous-contacter"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "festival"
    ],
    "fiable": false,
    "hors_zone": null,
