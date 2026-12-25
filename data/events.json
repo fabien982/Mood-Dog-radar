@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:10:17+00:00",
+ "updated": "2026-12-25T20:31:03+00:00",
  "count": 59,
  "new_count": 0,
  "sources": {
@@ -24,7 +24,9 @@
   "Pages surveillées": {
    "ok": true,
    "found": 11,
-   "errors": []
+   "errors": [
+    "Ville de Valbonne Sophia Antipolis – actualités : HTTPError"
+   ]
   }
  },
  "web_runs": {
