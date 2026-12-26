@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:31:03+00:00",
+ "updated": "2026-12-26T11:39:14+00:00",
  "count": 59,
  "new_count": 0,
  "sources": {
@@ -12,9 +12,9 @@
    "found": 0
   },
   "Recherche web": {
-   "ok": true,
+   "ok": false,
    "found": 0,
-   "note": "recherche web faite le matin seulement (économise le quota)"
+   "error": "RuntimeError: Serper 400 : {\"message\":\"Not enough credits\",\"statusCode\":400}"
   },
   "Festivals PACA": {
    "ok": true,
@@ -24,9 +24,7 @@
   "Pages surveillées": {
    "ok": true,
    "found": 11,
-   "errors": [
-    "Ville de Valbonne Sophia Antipolis – actualités : HTTPError"
-   ]
+   "errors": []
   }
  },
  "web_runs": {
@@ -41,7 +39,7 @@
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 25 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-35 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 26 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-34 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -78,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-25"
+   "lien_ok": "2026-12-26"
   },
   {
    "id": "c7913201862d",
@@ -117,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-25"
+   "lien_ok": "2026-12-26"
   },
   {
    "id": "4e4177315de4",
