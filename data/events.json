@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T19:40:25+00:00",
- "count": 58,
- "new_count": 0,
+ "updated": "2026-12-28T14:12:18+00:00",
+ "count": 59,
+ "new_count": 2,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -39,7 +39,7 @@
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 27 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-33 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 28 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-32 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-27"
+   "lien_ok": "2026-12-28"
   },
   {
    "id": "c7913201862d",
@@ -115,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-27"
+   "lien_ok": "2026-12-28"
   },
   {
    "id": "4e4177315de4",
@@ -1190,12 +1190,12 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "10bd4468f7db",
+   "id": "c281f274107b",
    "title": "Concert Classique - Vivaldi - Orchestre PARIS CLASSIK",
    "summary": "30 Dec 2026 Concert Classique - Vivaldi - Orchestre PARIS CLASSIK Laissez-vous transporter par la grâce et la virtuosité de l'Orchestre PARIS CLASSIK lors d'un voyage vibrant au cœur des plus grands chefs-d'œuvre du répertoire classique ! Saint-Raphaël",
    "type": "Événement",
    "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/concert-classique-vivaldi-orchestre-paris-classik-4/",
+   "url": "https://www.esterel-cotedazur.com/en/cards/concert-classique-vivaldi-orchestre-paris-classik/",
    "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
    "city": "Saint-Raphaël",
    "dept": "83",
@@ -1220,7 +1220,7 @@
    "fiable": false,
    "hors_zone": null,
    "score": 75,
-   "found_at": "2026-12-19T10:44:21+00:00",
+   "found_at": "2026-12-28T14:12:18+00:00",
    "contact_checked": true
   },
   {
@@ -1258,6 +1258,40 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-12-20T10:47:38+00:00",
+   "contact_checked": true
+  },
+  {
+   "id": "10bd4468f7db",
+   "title": "Concert Classique - Vivaldi - Orchestre PARIS CLASSIK",
+   "summary": "30 Dec 2026 Concert Classique - Vivaldi - Orchestre PARIS CLASSIK Laissez-vous transporter par la grâce et la virtuosité de l'Orchestre PARIS CLASSIK lors d'un voyage vibrant au cœur des plus grands chefs-d'œuvre du répertoire classique ! Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/concert-classique-vivaldi-orchestre-paris-classik-4/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2026-12-30",
+   "published": null,
+   "contact": {
+    "emails": [],
+    "phones": [
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "concert"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 75,
+   "found_at": "2026-12-19T10:44:21+00:00",
    "contact_checked": true
   },
   {
@@ -1667,6 +1701,43 @@
    "contact_checked": true
   },
   {
+   "id": "64a40f789272",
+   "title": "Atelier Kids : masque et musique",
+   "summary": "09 Feb 2027 au 02 Mar 2027 Atelier Kids : masque et musique À l’occasion des vacances d’hiver et de la période du carnaval, les 10, 17 et 24 février ainsi que le 3 mars 2027, place à la créativité avec des ateliers ludiques spécialement pensés pour les enfants de 5 à 10 ans. Roquebrune-sur-Argens",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/atelier-kids-masque-et-musique/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Roquebrune-sur-Argens",
+   "dept": "83",
+   "lat": 43.42692,
+   "lon": 6.66176,
+   "approx": false,
+   "deadline": null,
+   "event_date": "2027-02-24",
+   "published": null,
+   "contact": {
+    "emails": [
+     "village@roquebrunesurargens.fr"
+    ],
+    "phones": [
+     "04 94 19 89 89",
+     "04 94 19 10 60"
+    ],
+    "forms": []
+   },
+   "mode": "evenements",
+   "via": null,
+   "keywords": [
+    "carnaval"
+   ],
+   "fiable": false,
+   "hors_zone": null,
+   "score": 70,
+   "found_at": "2026-12-28T14:12:18+00:00",
+   "contact_checked": true
+  },
+  {
    "id": "b75c590c7126",
    "title": "Atelier Kids : masque et instruments de musique",
    "summary": "09 Feb 2027 au 02 Mar 2027 Atelier Kids : masque et instruments de musique À l’occasion des vacances d’hiver et de la période du carnaval, les 10, 17 et 24 février ainsi que le 3 mars 2027, place à la créativité avec des ateliers ludiques spécialement pensés pour les enfants de 5 à 10 ans. Roquebrune-sur-Argens",
@@ -2056,41 +2127,6 @@
    "found_at": "2026-10-21T05:39:46+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "1aa1e3d64f98",
-   "title": "Mallau | 📲 Créatrice de contenu / Influenceuse & UGC Toulon, Var sur Instagram: \"J-10 avant le retour de l’un des plus beaux villages de Noël de Provence 🎄 Rendez-vous aux Hivernales de @lagarde83130 du 20 novembre au 27",
-   "summary": "232 likes, 6 comments - mallaury_d le November 10, 2026: \"J-10 avant le retour de l’un des plus beaux villages de Noël de Provence 🎄 Rendez-vous aux Hivernales de @lagarde83130 du 20 novembre au 27 décembre 2026 😍 —— Marche de Noël de la garde, marché de Noël var, plus beau marché de Noël du var\".",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESaAHEIkXXyk52Gy2s2GW0Iy7HFMbHM8J__8RgoZSrXTlMQ1oEgLpEYgU6p3Bi3O3jeRN0i6Q7PMU2xA7fR4XaV6ICvIB_wgmGpJJ7a_tondEPAgkNFMDNv7VN9y4bQbuAv2EkJOv655eD&gsessionid=QRIYsOCDzJNKoA84dEiCIPIzbzCYjAOtlZJs9FA4Wul6Gx28H1n_uA",
-   "organizer": null,
-   "city": "Toulon",
-   "dept": "83",
-   "lat": 43.1367,
-   "lon": 5.9338,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-27",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.google.com/accounts/emailsignup/"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
   },
   {
    "id": "18b1f1109381",
