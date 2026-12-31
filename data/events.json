@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:17:01+00:00",
- "count": 58,
+ "updated": "2026-12-31T13:03:02+00:00",
+ "count": 53,
  "new_count": 0,
  "sources": {
   "BOAMP": {
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 10,
+   "found": 8,
    "errors": []
   }
  },
@@ -39,7 +39,7 @@
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 30 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-30 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 31 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-29 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-30"
+   "lien_ok": "2026-12-31"
   },
   {
    "id": "c7913201862d",
@@ -115,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-30"
+   "lien_ok": "2026-12-31"
   },
   {
    "id": "4e4177315de4",
@@ -562,44 +562,6 @@
    "found_at": "2026-10-28T13:18:09+00:00",
    "contact_checked": true,
    "lien_ok": "page source"
-  },
-  {
-   "id": "9e606abed87a",
-   "title": "Chasse au trésor : La lumière du Nouvel An",
-   "summary": "30 Dec 2026 Chasse au trésor : La lumière du Nouvel An Les fêtes viennent de s’achever et le ciel semble plus calme…le mercredi 30 décembre 2026, partez en famille à la recherche de la lumière du Nouvel An et faites briller 2027 ! Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/chasse-au-tresor-la-lumiere-du-nouvel-an/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-30",
-   "published": null,
-   "contact": {
-    "emails": [
-     "village@roquebrunesurargens.fr"
-    ],
-    "phones": [
-     "04 94 19 89 89",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fêtes",
-    "recherche"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 90,
-   "found_at": "2026-12-17T11:39:01+00:00",
-   "contact_checked": true
   },
   {
    "id": "a2b93978dc18",
@@ -1190,40 +1152,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "c281f274107b",
-   "title": "Concert Classique - Vivaldi - Orchestre PARIS CLASSIK",
-   "summary": "30 Dec 2026 Concert Classique - Vivaldi - Orchestre PARIS CLASSIK Laissez-vous transporter par la grâce et la virtuosité de l'Orchestre PARIS CLASSIK lors d'un voyage vibrant au cœur des plus grands chefs-d'œuvre du répertoire classique ! Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/concert-classique-vivaldi-orchestre-paris-classik/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-30",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-28T14:12:18+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "284805f4f240",
    "title": "CINE CONCERT AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN",
    "summary": "02 Jan 2027 CINE CONCERT AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN CINE CONCERT LE SAMEDI 2 JANVIER A 16H AU CINEMA LE VOX COMME AU TEMPS DU MUET AVEC LE FILM \"LES TEMPS MODERNES\" DE CHARLIE CHAPLIN ACCOMPAGNEMENT EN DIRECT PAR MICHEL COLIN Fréjus",
@@ -1258,40 +1186,6 @@
    "hors_zone": null,
    "score": 75,
    "found_at": "2026-12-20T10:47:38+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "10bd4468f7db",
-   "title": "Concert Classique - Vivaldi - Orchestre PARIS CLASSIK",
-   "summary": "30 Dec 2026 Concert Classique - Vivaldi - Orchestre PARIS CLASSIK Laissez-vous transporter par la grâce et la virtuosité de l'Orchestre PARIS CLASSIK lors d'un voyage vibrant au cœur des plus grands chefs-d'œuvre du répertoire classique ! Saint-Raphaël",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/concert-classique-vivaldi-orchestre-paris-classik-4/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-30",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-19T10:44:21+00:00",
    "contact_checked": true
   },
   {
@@ -1371,46 +1265,6 @@
    "found_at": "2026-12-01T05:44:31+00:00",
    "contact_checked": true,
    "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "244cfad5340a",
-   "title": "Concert Concert de Noël: Vivaldi les 4 saisons à Fréjus 2026 - Basilique Notre Dame De La Victoire Saint-Raphaël : places, billetterie, dates, réservations...",
-   "summary": "Concerts de Noël / du Nouvel An, le 30 décembre 2026, Basilique Notre Dame De La Victoire, eglise, à Saint-Raphaël (Var) - horaires, tarifs, renseignements. Programme : Antonio Vivaldi : Les Quatre Saisons Corelli : Concerto pour la Nuit de Fréjus Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gast",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESpgEBxCJF10K_6D6sqK5DhtsN5eRhh3NzmRUzZGm7JIWdAOstTm5UFCsCH3RfuK090Pe3S92cibnMjQVapqduBLrasP-LRRd_3VLv9piCKbmDbQV-u-mPRJjNCIgl8J3XrKOZ7bbrOGGEYMOifgLt2VfDKlY3R2AgxVEdKMvC-CRGjuAfFXHsH8lkOmyZ_XiT7kmsypwaULQzvzE9mod38mAdt1CwWaal&gsessionid=7XmdKte_Zw30g21Ivsl0xJEogJIJQRngIm_pjeRVFgnN8SLBGlGwJQ",
-   "organizer": null,
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-30",
-   "published": null,
-   "contact": {
-    "emails": [
-     "euromusicproductions@gmail.com"
-    ],
-    "phones": [
-     "01 42 77 65 65"
-    ],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=83&list=1"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
   },
   {
    "id": "a478645be8ed",
@@ -1767,40 +1621,6 @@
    "keywords": [
     "festivités",
     "fêtes",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "d0b77daa6481",
-   "title": "Marché de Noël Salon-de-Provence 2026 : dates, accès",
-   "summary": "Marché de Noël de Salon-de-Provence place Morgan : chalets gourmands, grande roue, santons et treize desserts. Gratuit, du 28 novembre au 30 décembre 2026. Marché de Noël de Salon-de-Provence Le marché de Noël de Salon-de-Provence, la Magie de Noël, réunit ses chalets gourmands place Morgan, une grande roue de 36 m et la foire aux santons. Du 28 novembre au 30 décembre 2026. Visuel d’illustration Ouvert · jusqu’au 30 déc. Sortie à la journée Authentique Familial Gourmand Moyen (30 à 100 chalets) Mis à jour le 27 novembre 2026 Où dormir près du Marché de Noël de Salon-de-Provence Hôtels, appart",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAEScQHEIkXXJF9sdX7DxcPVvVLaq-hD8egHa05Jrzjuv3uGDk2NIkKp7Tw0a5cGiG4y9KIN-N6LANEvGKLPdYgUB20Hoigv5atxHYUb2qAj-1RxcCJVIWy9_755lRfe2soxeIj6JtP4rFsvQUVOrV4NDG8S&gsessionid=3Hayv0jzR10r7UoxcJt1qDFJ_Lu9WEuTIksigEtbK9RYEdXp4LSZQg",
-   "organizer": null,
-   "city": "Salon-de-Provence",
-   "dept": "13",
-   "lat": 43.6377,
-   "lon": 5.06204,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-30",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "foire",
     "marché de noël"
    ],
    "fiable": false,
