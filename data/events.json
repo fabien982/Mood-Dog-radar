@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T21:20:36+00:00",
- "count": 53,
- "new_count": 0,
+ "updated": "2027-01-01T13:37:36+00:00",
+ "count": 41,
+ "new_count": 1,
  "sources": {
   "BOAMP": {
    "ok": true,
@@ -23,7 +23,7 @@
   },
   "Pages surveillées": {
    "ok": true,
-   "found": 8,
+   "found": 7,
    "errors": []
   }
  },
@@ -39,7 +39,7 @@
   {
    "id": "ac69cf7ccc98",
    "title": "La Crau (83) : Appel à projet Food Truck Parc du Béal | WikiFoodtruck",
-   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 31 décembre 2026 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-29 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
+   "summary": "La Crau : Appel à projet Food Truck Parc du Béal. Date limite : 29 janvier 2027 à 16h00. Emplacements, redevance, critères et pièces demandées. Accueil › Appels food truck › Provence-Alpes-Côte d'Azur › La Crau 📢 Appels à candidatures La Crau Appel à projet Food Truck Parc du Béal Mis à jour le 1er janvier 2027 Date limite : 29 janvier 2027 à 16h00 Ouvert, J-28 La Ville de La Crau (Var) cherche un food truck pour le Parc du Béal, en centre-ville, pour 3 ans à partir du 15 mars 2027. Dossier sur le profil acheteur de la Ville, réponse avant le 29 janvier 2027 à 16h. Voir l'appel officiel → Règl",
    "type": "Appel à candidatures",
    "source": "Page surveillée",
    "url": "https://wikifoodtruck.fr/appels-food-truck/la-crau-appel-a-projet-food-truck-parc-du-beal-2027",
@@ -76,7 +76,7 @@
    "score": 100,
    "found_at": "2026-12-19T19:04:43+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-31"
+   "lien_ok": "2027-01-01"
   },
   {
    "id": "c7913201862d",
@@ -115,7 +115,7 @@
    "score": 100,
    "found_at": "2026-11-15T12:42:53+00:00",
    "contact_checked": true,
-   "lien_ok": "2026-12-31"
+   "lien_ok": "2027-01-01"
   },
   {
    "id": "4e4177315de4",
@@ -667,154 +667,44 @@
    "contact_checked": true
   },
   {
-   "id": "68c88bcef407",
-   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE !",
-   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
-   "type": "Recherche un food truck",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESZAHEIkXXr3trABBWZoZY7ZNZxQ2Kk-aW0ah8Y20ErZdaMFLglvlvJ-yhMyKjB8G4PwUFmo9GBZEUfleSHxX0RjGtQlqoVX5OxflTpdlVAchaT28toGAE4hqGgZuanXKxwVITXr8&gsessionid=x9nZUJOgRu_2BBa0ggOHt3h3dWCAMs_X4amdRQmpncHmURzNnd76Xg",
-   "organizer": null,
-   "city": "Chaudon-Norante",
-   "dept": "04",
-   "lat": 43.97838,
-   "lon": 6.31346,
+   "id": "07178733324a",
+   "title": "Noël à Saint-Raphaël",
+   "summary": "05 Dec 2026 au 03 Jan 2027 Noël à Saint-Raphaël À compter du 5 décembre, Saint-Raphaël s’illuminera pour célébrer les fêtes de fin d’année. Saint-Raphaël",
+   "type": "Événement",
+   "source": "Page surveillée",
+   "url": "https://www.esterel-cotedazur.com/en/cards/noel-a-saint-raphael-5/",
+   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
+   "city": "Saint-Raphaël",
+   "dept": "83",
+   "lat": 43.44268,
+   "lon": 6.84991,
    "approx": false,
    "deadline": null,
-   "event_date": null,
+   "event_date": "2027-12-05",
    "published": null,
    "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.google.com/accounts/emailsignup/"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "food truck",
-    "food trucks",
-    "foodtruck",
-    "recherche"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "2838ab59b6f7",
-   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE !",
-   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
-   "type": "Recherche un food truck",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESZAHEIkXXfw5Q1uiMCF5E8dszORuJZwkcQIfUxyRQY4zGwAbejyNAwIpfcvQ_TtoOsLTNbAhdOrsI8MERMg4D4lezBLYhBvIh7NXX7mROY-jDrwEI6UDViGIQT1u5BKMxYt2apEk&gsessionid=Xna7q3MtE5DQ8hRJjTYnGfooMrujv1cAcqInawLLJCFXsZ6CrFlehA",
-   "organizer": null,
-   "city": "Chaudon-Norante",
-   "dept": "04",
-   "lat": 43.97838,
-   "lon": 6.31346,
-   "approx": false,
-   "deadline": null,
-   "event_date": null,
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.google.com/accounts/emailsignup/"
-    ]
-   },
-   "mode": "demandes",
-   "via": null,
-   "keywords": [
-    "food truck",
-    "food trucks",
-    "foodtruck",
-    "recherche"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
-   "id": "6cf6c3effa1a",
-   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE !",
-   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
-   "type": "Recherche un food truck",
-   "source": "Recherche web",
-   "url": "https://www.instagram.com/p/DfrW2nngYo3/",
-   "organizer": null,
-   "city": "Chaudon-Norante",
-   "dept": "04",
-   "lat": 43.97838,
-   "lon": 6.31346,
-   "approx": false,
-   "deadline": null,
-   "event_date": null,
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
+    "emails": [
+     "information@saint-raphael.com",
+     "mediatheque@ville-saintraphael.fr",
+     "contact@jaimesaintraphael.fr"
+    ],
+    "phones": [
+     "04 94 19 52 52",
+     "04 98 11 89 00",
+     "04 98 11 89 25"
+    ],
     "forms": []
    },
-   "mode": "demandes",
-   "via": "Instagram",
-   "keywords": [
-    "food truck",
-    "food trucks",
-    "foodtruck",
-    "recherche"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 85,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "2dc2668f6162",
-   "title": "@lefoudlagachette sur Instagram: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE !",
-   "summary": "9 likes, 0 comments - lefoudlagachette le November 13, 2026: \"🚨❄️ ON RECHERCHE DES FOOD TRUCKS SPÉCIAL HIVER ! 🧀🔥 Raclette 🧀, tartiflette 🥔, patates dans la meule, spécialités montagnardes… 🤤 On veut du CHAUD, du GOURMAND et du FROMAGE QUI COULE ! 🤩🔥 📍 Le Fou d’la Gâchette – La Valette-du-Var 🚚 Vous êtes food truck et proposez ce genre de spécialités ? On veut vous rencontrer pour nos prochains événements hivernaux ! 😍 📩 Contactez-nous en MP 📞 06 11 44 62 76 📢 PARTAGEZ AU MAX ! 🙏❤️ Et si vous connaissez une pépite, identifiez-la en commentaire ! 👇🤩 #FoodTruck #RechercheFoodTruck #LaValetteDuVa",
-   "type": "Recherche un food truck",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESZQHEIkXX8bC93PsFlXmnwa5q6dGRVlQUdV9gjHoxRNlSKaRPeCk88wo_8MgapSRAoWUKXwcF4Jcq9BuwC3jv3rnTHsgkIC2XBLiGOX_7iUqKBLYqk1PTrWtUWhphBaXNf_ic8VPY&gsessionid=_FKdipBiuHmicMlXTT9C-ATn4NBB3RHzwqf_5zyhGNEb03LA5f4wUA",
-   "organizer": null,
-   "city": "Chaudon-Norante",
-   "dept": "04",
-   "lat": 43.97838,
-   "lon": 6.31346,
-   "approx": false,
-   "deadline": null,
-   "event_date": null,
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.google.com/accounts/emailsignup/"
-    ]
-   },
-   "mode": "demandes",
+   "mode": "evenements",
    "via": null,
    "keywords": [
-    "food truck",
-    "food trucks",
-    "foodtruck",
-    "recherche"
+    "fêtes"
    ],
    "fiable": false,
    "hors_zone": null,
    "score": 85,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
+   "found_at": "2027-01-01T13:37:36+00:00",
+   "contact_checked": true
   },
   {
    "id": "e1586e0c02f0",
@@ -887,41 +777,6 @@
    "found_at": "2026-10-31T10:54:29+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-31"
-  },
-  {
-   "id": "324614b51133",
-   "title": "Mairie de La Grave - La Meije, Au Pays de la Meije",
-   "summary": "APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK APPEL À CANDIDATURES INSTALLATION D’UN FOOD-TRUCK AU CHAZELET HIVER 2026-2027A La commune de La Grave propose un emplacement pour un Food-Truck sur...",
-   "type": "Appel à candidatures",
-   "source": "Recherche web",
-   "url": "https://www.facebook.com/MairiedelaGrave/posts/appel-%C3%A0-candidatures-installation-dun-food-truck-appel-%C3%A0-candidatures-installati/1490599896514493/",
-   "organizer": null,
-   "city": "La Grave",
-   "dept": "05",
-   "lat": 45.05293,
-   "lon": 6.28743,
-   "approx": false,
-   "deadline": null,
-   "event_date": null,
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "demandes",
-   "via": "Facebook",
-   "keywords": [
-    "appel à candidatures",
-    "emplacement",
-    "food-truck"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 80,
-   "found_at": "2026-12-03T04:58:04+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-04"
   },
   {
    "id": "48f2a9fad6a1",
@@ -997,45 +852,6 @@
    "found_at": "2026-11-24T02:09:42+00:00",
    "contact_checked": true,
    "lien_ok": "2026-11-24"
-  },
-  {
-   "id": "f73891f2ddb8",
-   "title": "Le Marché à la Brocante Antibes 2026 : date, horaires - vide grenier, brocante, puces",
-   "summary": "Brocantes, vide-greniers et marchés aux puces, du 1 janvier au 31 décembre 2026, à Antibes (Alpes-Maritimes) - horaires, tarifs, renseignements. Ce marché de brocante regorge de surprises pour toute personne qui aime chiner. De la porcelaine aux Cannes Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Actu Artistes en tournée Publier sur JDS Vos idées sorties Grands événements Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gastronomie Je",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.jds.fr/cannes/foires-et-salons/brocantes/le-marche-a-la-brocante-1527265_A",
-   "organizer": null,
-   "city": "Antibes",
-   "dept": "06",
-   "lat": 43.58219,
-   "lon": 7.10325,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [
-     "04 92 90 50 00"
-    ],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter&dpt=06&list=1"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "brocante",
-    "concert",
-    "vide-greniers"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 80,
-   "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
   },
   {
    "id": "aebb439e20c1",
@@ -1227,46 +1043,6 @@
    "lien_ok": "2026-12-04"
   },
   {
-   "id": "e05f4ae78b4f",
-   "title": "Marché de Noël et animations de décembre au Plan de la Tour",
-   "summary": "🎄 Du 1er décembre au 31 décembre 2026, Le Plan de la Tour célèbre Noël avec marchés, spectacles, ateliers et rencontres avec le Père Noël. Traditions provençales garanties au Bureau du Plan de la Tour ! Je choisis ma ville Concert, spectacle, etc. Je publie sur le JDS Concert, spectacle, etc. Aujourd'hui Demain Ce week-end Agenda Sorties & loisirs Artistes en tournée Publier sur JDS Vos idées sorties Marché de Noël Activité & Expérience Activité & Expérience : voir tout Aventure Visites Nature Aquatique & nautique Pilotage Ateliers Bien-être Gastronomie Jeux Interactives & immersives Manifesta",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.jds.fr/actu/marche-de-noel-et-animations-de-decembre-au-plan-de-la-tour-1871588_A",
-   "organizer": null,
-   "city": "Plan-de-Cuques",
-   "dept": "13",
-   "lat": 43.34967,
-   "lon": 5.46331,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [
-     "leplandelatour@golfe-sainttropez-tourisme.fr"
-    ],
-    "phones": [
-     "04 94 43 28 27"
-    ],
-    "forms": [
-     "https://www.jds.fr/newsletter-archives/toutes-les-newsletter-jds-fr?origin=modal-newsletter"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "concert",
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 75,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
    "id": "a478645be8ed",
    "title": "draguignan petites annonces | 📢 RECHERCHE EMPLACEMENT POUR FOOD TRUCK – DRAGUIGNAN | Facebook",
    "summary": "📢 RECHERCHE EMPLACEMENT POUR FOOD TRUCK – DRAGUIGNAN Bonsoir à tous ! Je suis à la recherche d’un emplacement pour le lancement prochain de mon activité de food truck sur le secteur de Draguignan...",
@@ -1446,80 +1222,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "da9359f714be",
-   "title": "Bal du Nouvel An",
-   "summary": "31 Dec 2026 Bal du Nouvel An Célébrez la magie du réveillon au bal du Nouvel An de Roquebrune-sur-Argens. Roquebrune-sur-Argens",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/bal-du-nouvel-an/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Roquebrune-sur-Argens",
-   "dept": "83",
-   "lat": 43.42692,
-   "lon": 6.66176,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [
-     "cdf.roquebrune@orange.fr"
-    ],
-    "phones": [
-     "07 59 66 65 91",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "bal"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-17T11:39:01+00:00",
-   "contact_checked": true
-  },
-  {
-   "id": "d3eb8eb858f9",
-   "title": "Grande soirée du nouvel an",
-   "summary": "31 Dec 2026 Grande soirée du nouvel an Fréjus",
-   "type": "Événement",
-   "source": "Page surveillée",
-   "url": "https://www.esterel-cotedazur.com/en/cards/grande-soiree-du-nouvel-an/",
-   "organizer": "Agenda Estérel Côte d'Azur (Saint-Raphaël, Fréjus, Pays de Fayence)",
-   "city": "Saint-Raphaël",
-   "dept": "83",
-   "lat": 43.44268,
-   "lon": 6.84991,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
-    "phones": [
-     "04 94 51 83 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "soirée"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 70,
-   "found_at": "2026-12-19T10:44:21+00:00",
-   "contact_checked": true
-  },
-  {
    "id": "64a40f789272",
    "title": "Atelier Kids : masque et musique",
    "summary": "09 Feb 2027 au 02 Mar 2027 Atelier Kids : masque et musique À l’occasion des vacances d’hiver et de la période du carnaval, les 10, 17 et 24 février ainsi que le 3 mars 2027, place à la créativité avec des ateliers ludiques spécialement pensés pour les enfants de 5 à 10 ans. Roquebrune-sur-Argens",
@@ -1666,44 +1368,6 @@
    "lien_ok": "2026-12-01"
   },
   {
-   "id": "84fcbf0d22f4",
-   "title": "Grande soirée du nouvel an | Estérel Côte d'Azur",
-   "summary": "Galerie Description **Grande soirée du Nouvel An : Fréjus vous donne rendez-vous pour un réveillon spectaculaire !** Le **31 décembre**, retrouvons-nous sur la place Formigé pour terminer l’année en beauté et accueillir **2027** dans une ambiance survoltée ! **Show danseurs, robot LED et effets spéciaux** : préparez-vous à une soirée pleine d’énergie et de surprises au cœur historique de Fréjus. Entre amis ou en famille, venez danser, faire la fête et partager le grand compte à rebours de minuit ! **Du 31 décembre 2026 à 18h au 1er janvier 2027 à 2h** **Place Formigé – Cœur historique de Fréju",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.google.com/goto?url=CAESgAEBxCJF13HVdkzPaJWxGUyxLNRSPGHMMWV4-fuwortcnV_kV7tiHg05pKTdxZ-O4es0desYcxpIW9lvr34KRBpeAQEssou1TaPueBOw1CkECaPKiw54oNEO_1uwDZaeog35v0R03b1bxBI1m_RAa8oiHMO0JfyuWFV0XJv4x8SR9Q&gsessionid=2yyALrKS7TamqULpSYzJV_9YzjagB-kS5feeU4F_8S0THvCD7QBSRw",
-   "organizer": null,
-   "city": "Fréjus",
-   "dept": "83",
-   "lat": 43.44566,
-   "lon": 6.77051,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
-    "phones": [
-     "04 94 51 83 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-12-01T05:44:31+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-12-01"
-  },
-  {
    "id": "12f288bb2081",
    "title": "Aix en provence - Festival d'Aix - Le Festival International d'Art Lyrique d'Aix-en-Provence - Edition 2027 - Festival d'Aix-en-Provence - The Place TO be",
    "summary": "Avec The Place TO be, trouvez toutes les informations concernant Festival d'Aix - Le Festival International d'Art Lyrique d'Aix-en-Provence - Edition 2027 - Festival d'Aix-en-Provence à Aix en provence Du 01/07/2027 au 20/07/2027 Billetterie Page Web Tarif : 35€ Convient aux enfants : oui Festival international d’art lyrique d’Aix-en-Provence 2027 Du 1 er au 20 juillet 2027 Le rendez-vous estival des amateurs d’opéra et de musique classique en Provence Lieu : Aix-en-Provence – les lieux et horaires de chaque représentation seront précisés dans la programmation 2027. Programme et tarifs : à ven",
@@ -1808,44 +1472,6 @@
    "lien_ok": "2026-11-24"
   },
   {
-   "id": "748438714965",
-   "title": "Grande soirée du nouvel an | Estérel Côte d'Azur",
-   "summary": "Galerie Description **Grande soirée du Nouvel An : Fréjus vous donne rendez-vous pour un réveillon spectaculaire !** Le **31 décembre**, retrouvons-nous sur la place Formigé pour terminer l’année en beauté et accueillir **2027** dans une ambiance survoltée ! **Show danseurs, robot LED et effets spéciaux** : préparez-vous à une soirée pleine d’énergie et de surprises au cœur historique de Fréjus. Entre amis ou en famille, venez danser, faire la fête et partager le grand compte à rebours de minuit ! **Du 31 décembre 2026 à 18h au 1er janvier 2027 à 2h** **Place Formigé – Cœur historique de Fréju",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.esterel-cotedazur.com/fiches/grande-soiree-du-nouvel-an/",
-   "organizer": null,
-   "city": "Fréjus",
-   "dept": "83",
-   "lat": 43.44566,
-   "lon": 6.77051,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [
-     "tourisme@frejus.fr"
-    ],
-    "phones": [
-     "04 94 51 83 83",
-     "04 94 19 10 60"
-    ],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "fête"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 60,
-   "found_at": "2026-11-24T02:09:42+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-11-24"
-  },
-  {
    "id": "71f31f5fb5a4",
    "title": "Babel Minots sur Instagram: \"Sortez vos agendas ! Babel Minots est de retour avec les beaux jours, rendez-vous du 17 au 26 mars 2027 à Marseille pour la 13e édition du festival ! ☀️ Côté pro, nous vous accueillerons du 1",
    "summary": "18 likes, 1 comments - babelminots le November 6, 2026: \"Sortez vos agendas ! Babel Minots est de retour avec les beaux jours, rendez-vous du 17 au 26 mars 2027 à Marseille pour la 13e édition du festival ! ☀️ Côté pro, nous vous accueillerons du 17 au 19 mars pour trois jours de rencontres et d’échanges autour du futur de nos minots ! 👀 Comme vous le savez, le festival vous donne également rendez-vous au-delà des frontières phocéennes avec : Babel Mômes du 22 au 29 mars 2027 en Seine-Saint-Denis et dans le Grand Paris Ty’ Babel du 24 au 28 mars 2027 à Saint-Nazaire Rendez-vous très bientôt po",
@@ -1914,39 +1540,6 @@
    "lien_ok": "2026-10-28"
   },
   {
-   "id": "18b1f1109381",
-   "title": "Marché de Noël d’Aix-en-Provence 2026 : dates, horaires, programme",
-   "summary": "Marché de Noël d’Aix-en-Provence, cours Mirabeau, du 13 novembre au 31 décembre 2026 : une cinquantaine de chalets, santons, calissons et vin chaud. © Ouvre le 13 novembre Marché de Noël d’Aix-en-Provence Le marché de Noël d’Aix-en-Provence, « Les Chalets », s’étend sur le cours Mirabeau du 13 novembre au 31 décembre 2026, sous les platanes décorés et les façades du XVIIe siècle. Une cinquantaine de chalets dédiés à la tradition provençale : santons, calissons, vin chaud aux épices méditerranéennes. Une autre idée du Noël français, sans neige mais avec le soleil. Vaut le week-end Authentique F",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://marches-de-noel.fr/marches/aix-en-provence/",
-   "organizer": null,
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": []
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-10-21T05:39:46+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
    "id": "740060015f96",
    "title": "Marseille - Guide Salon et Foire sur Marseille et les Bouches du Rhône fin 2026 et 2027 - Salon et Foire Marseille et Alentours - The Place TO be",
    "summary": "Avec The Place TO be, trouvez toutes les informations concernant Guide Salon et Foire sur Marseille et les Bouches du Rhône fin 2026 et 2027 - Salon et Foire Marseille et Alentours à Marseille Du 23/10/2026 au 31/12/2027 Tarif : Gratuit Convient aux enfants : oui Salons et foires à Marseille et dans les Bouches-du-Rhône : le guide 2026 et 2027 Quels salons et quelles foires découvrir à Marseille, Aix-en-Provence, Aubagne, Istres ou La Ciotat ? Art, gastronomie, mariage, maison, bien-être, pop culture ou minéraux : retrouvez les rendez-vous à venir dans les Bouches-du-Rhône, ainsi que quelques",
@@ -1978,41 +1571,6 @@
    "hors_zone": null,
    "score": 55,
    "found_at": "2026-10-28T05:49:20+00:00",
-   "contact_checked": true,
-   "lien_ok": "2026-10-28"
-  },
-  {
-   "id": "63bc22b9321b",
-   "title": "Marché de Noël Aix-en-Provence 2026 : dates, santons | Mira",
-   "summary": "Quand ouvre le marché de Noël d'Aix-en-Provence en 2026 ? Du 13 novembre au 31 décembre, cours Mirabeau, de 10 h à 20 h : santons, manèges et parkings. Marché de Noël 2026 Dates 2026 confirmées Marché de Noël d'Aix-en-Provence 2026 en famille : dates, horaires et sorties VEN. 13 NOV. JEU. 31 DÉC. 49 jours de marché Du 13 nov. au 31 déc. 2026 · entrée gratuite Mis à jour le 28 octobre 2026 · lieux vérifiés, événements sourcés sur les sites officiels et les agendas publics Infos pratiques Dates 2026 confirmées Marché de Noël d'Aix-en-Provence 2026, cours Mirabeau : dates, horaires et plan Dates",
-   "type": "Événement",
-   "source": "Recherche web",
-   "url": "https://www.miraparent.com/sorties/aix-en-provence/noel/",
-   "organizer": null,
-   "city": "Aix-en-Provence",
-   "dept": "13",
-   "lat": 43.54137,
-   "lon": 5.40612,
-   "approx": false,
-   "deadline": null,
-   "event_date": "2026-12-31",
-   "published": null,
-   "contact": {
-    "emails": [],
-    "phones": [],
-    "forms": [
-     "https://www.aixenprovence.fr/Appel-a-candidatures-Marche-de-Noel-2026"
-    ]
-   },
-   "mode": "evenements",
-   "via": null,
-   "keywords": [
-    "marché de noël"
-   ],
-   "fiable": false,
-   "hors_zone": null,
-   "score": 55,
-   "found_at": "2026-09-30T10:17:04+00:00",
    "contact_checked": true,
    "lien_ok": "2026-10-28"
   }
